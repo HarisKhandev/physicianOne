@@ -68,7 +68,7 @@
       "reception": "+92 42 111 000 200",
       "email": "reception@midcityhospi.pk",
       "image": {
-        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "src": "/images/midcity.webp",
         "alt": "Mid City Hospital building"
       },
       "map": {
@@ -126,7 +126,7 @@
       "reception": "+92 42 3575 0000",
       "email": "reception@niazimedical.pk",
       "image": {
-        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "src": "/images/niazi.jpg",
         "alt": "Niazi Medical Center building"
       },
       "map": {
@@ -504,7 +504,7 @@
       "reception": "+92 42 9920 4100",
       "email": "reception@mayohospital.pk",
       "image": {
-        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "src": "/images/mayoHospital.jpg",
         "alt": "Mayo Hospital building"
       },
       "map": {

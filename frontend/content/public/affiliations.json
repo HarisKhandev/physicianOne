@@ -6,13 +6,13 @@
       "location": "Anarkali, Lahore",
       "address": "Mayo Hospital, Anarkali, Lahore, Punjab 54000, Pakistan",
       "phone": "+92 42 9920 4100",
-      "hours": "Clinical practice — contact for current OPD availability",
+      "hours": "OPD & emergency — contact for current availability",
       "role": "Senior Registrar, Internal Medicine",
       "period": "2011 — 2025",
-      "affiliationType": "Clinical Hospital",
-      "description": "Eight years as Senior Registrar managing acute and chronic conditions, endoscopies, biopsies, emergency and ICU care. Earlier roles as Registrar, Post Graduate Trainee, and House Officer.",
+      "affiliationType": "Tertiary Care Hospital",
+      "description": "Pakistan's largest public teaching hospital — eight years as Senior Registrar managing acute and chronic conditions, endoscopies, biopsies, emergency and ICU care.",
       "image": {
-        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "src": "/images/mayoHospital.jpg",
         "alt": "Mayo Hospital, Lahore"
       },
       "departments": [
@@ -22,6 +22,14 @@
         "Pulmonology",
         "Neurology",
         "Cardiology"
+      ],
+      "facilities": [
+        "24/7 Emergency",
+        "ICU & Critical Care",
+        "Endoscopy Suite",
+        "Laboratory",
+        "Radiology",
+        "Blood Bank"
       ]
     },
     {
@@ -31,21 +39,90 @@
       "address": "Rashid Latif Medical College, Lahore, Punjab, Pakistan",
       "phone": "+92 333 876 4248",
       "email": "mohsinchaudhry85@gmail.com",
-      "hours": "Academic sessions during undergraduate and postgraduate teaching terms",
+      "hours": "Academic sessions during undergraduate and postgraduate terms",
       "role": "Associate Professor, Dept. of Medicine",
       "period": "2025 — Present",
       "affiliationType": "Academic Institution",
-      "description": "Undergraduate and postgraduate teaching, bedside clinical training, curriculum development, student assessment, OSCEs, and departmental academic leadership. Previously Assistant Professor (2025–2026).",
+      "description": "Undergraduate and postgraduate teaching, bedside clinical training, curriculum development, student assessment, OSCEs, and departmental academic leadership.",
       "image": {
-        "src": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=800&h=500&fit=crop",
+        "src": "/images/rashidLateef.jpg",
         "alt": "Rashid Latif Medical College, Lahore"
       },
       "departments": [
         "Dept. of Medicine",
-        "Undergraduate MBBS Teaching",
+        "Undergraduate MBBS",
         "Postgraduate Training",
         "Medical Education",
         "Clinical Skills & OSCE"
+      ],
+      "facilities": [
+        "Teaching Hospital",
+        "Simulation Lab",
+        "Medical Library",
+        "OSCE Centre",
+        "Research Wing",
+        "Student Clinic"
+      ]
+    },
+    {
+      "id": "aff-003",
+      "name": "Niazi Medical Center",
+      "location": "Gulberg III, Lahore",
+      "address": "Gulberg III, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 3575 0000",
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "role": "Consultant Physician — Internal Medicine",
+      "period": "Ongoing",
+      "affiliationType": "Private Hospital",
+      "description": "Private multi-specialty practice offering consultant OPD services in internal medicine, diabetes, and gastroenterology with on-site diagnostics.",
+      "image": {
+        "src": "/images/niazi.jpg",
+        "alt": "Niazi Medical Center, Lahore"
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "facilities": [
+        "OPD Clinics",
+        "Diagnostic Lab",
+        "Pharmacy",
+        "Ultrasound",
+        "ECG",
+        "Parking"
+      ]
+    },
+    {
+      "id": "aff-004",
+      "name": "Mid City Hospital",
+      "location": "Jail Road, Lahore",
+      "address": "Jail Road, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 000 200",
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "role": "Consultant Physician — Internal Medicine",
+      "period": "Ongoing",
+      "affiliationType": "Private Hospital",
+      "description": "Modern private hospital on Jail Road — consultant practice with comprehensive inpatient and outpatient facilities for families across Lahore.",
+      "image": {
+        "src": "/images/midcity.webp",
+        "alt": "Mid City Hospital, Lahore"
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Multi-specialty OPD",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Emergency",
+        "In-patient Wards"
       ]
     }
   ]
