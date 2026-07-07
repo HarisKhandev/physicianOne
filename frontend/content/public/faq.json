@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "faq1",
+      "question": "How do I book an appointment with Dr. Mohsin Masud?",
+      "answer": "Use the online booking portal on this website, call Dr. Masud at +92 333 876 4248, or contact the reception at your preferred hospital. WhatsApp booking is also available."
+    },
+    {
+      "id": "faq2",
+      "question": "Which hospitals does Dr. Masud visit?",
+      "answer": "Dr. Mohsin Masud is clinically affiliated with Mayo Hospital, Lahore, where he served eight years as Senior Registrar. He is currently Associate Professor of Medicine at Rashid Latif Medical College. Contact +92 333 876 4248 for appointment availability."
+    },
+    {
+      "id": "faq3",
+      "question": "What are the consultation fees?",
+      "answer": "First consultation typically ranges from Rs. 1,000–4,000 depending on the hospital. See the fees section for a complete list. Fees are in PKR."
+    },
+    {
+      "id": "faq4",
+      "question": "Does Dr. Masud offer teleconsultations?",
+      "answer": "Yes. Follow-up teleconsultations are available for existing patients. Book through the patient portal and you will receive a secure video link."
+    },
+    {
+      "id": "faq5",
+      "question": "What conditions does Dr. Masud specialise in?",
+      "answer": "Dr. Mohsin Masud specialises in internal medicine, gastroenterology (GERD, ulcers, hepatitis, fatty liver, endoscopy), diabetes, ICU and critical care, and complex multi-system disease management."
+    },
+    {
+      "id": "faq6",
+      "question": "Is PhysicianOne only for patients?",
+      "answer": "No. PhysicianOne also offers medical education for students — lectures, MCQs, assignments, and certificates under Dr. Masud's teaching programme at Rashid Latif Medical College."
+    }
+  ]
+}

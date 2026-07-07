@@ -1,0 +1,1 @@
+export { StudentAnnouncements } from './StudentViews';

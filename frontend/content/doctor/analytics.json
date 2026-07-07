@@ -1,0 +1,214 @@
+{
+  "overview": {
+    "appointmentsToday": 12,
+    "appointmentsWeek": 68,
+    "noShowRate": 3.8,
+    "patientSatisfaction": 4.9,
+    "activePatients": 1842,
+    "pendingTasks": 15,
+    "revenueMonthPKR": 485000,
+    "studentsEnrolled": 40,
+    "studentAvgScore": 78,
+    "lectureAttendance": 86
+  },
+  "appointmentTrend": [
+    {
+      "month": "Jan",
+      "value": 142
+    },
+    {
+      "month": "Feb",
+      "value": 156
+    },
+    {
+      "month": "Mar",
+      "value": 168
+    },
+    {
+      "month": "Apr",
+      "value": 175
+    },
+    {
+      "month": "May",
+      "value": 189
+    },
+    {
+      "month": "Jun",
+      "value": 204
+    }
+  ],
+  "revenueTrendPKR": [
+    {
+      "month": "Jan",
+      "value": 380000
+    },
+    {
+      "month": "Feb",
+      "value": 395000
+    },
+    {
+      "month": "Mar",
+      "value": 410000
+    },
+    {
+      "month": "Apr",
+      "value": 425000
+    },
+    {
+      "month": "May",
+      "value": 460000
+    },
+    {
+      "month": "Jun",
+      "value": 485000
+    }
+  ],
+  "hospitalUtilization": [
+    {
+      "hospital": "Hameed Latif",
+      "utilization": 72
+    },
+    {
+      "hospital": "Mid City",
+      "utilization": 75
+    },
+    {
+      "hospital": "Niazi Medical",
+      "utilization": 78
+    },
+    {
+      "hospital": "Doctors Hospital",
+      "utilization": 81
+    },
+    {
+      "hospital": "Farooq Hospital",
+      "utilization": 84
+    },
+    {
+      "hospital": "National Hospital",
+      "utilization": 87
+    }
+  ],
+  "appointmentTypes": [
+    {
+      "type": "Follow-up",
+      "count": 52
+    },
+    {
+      "type": "New Consultation",
+      "count": 34
+    },
+    {
+      "type": "Urgent",
+      "count": 12
+    },
+    {
+      "type": "Telehealth",
+      "count": 18
+    },
+    {
+      "type": "Clinic Visit",
+      "count": 28
+    }
+  ],
+  "diseaseDistribution": [
+    {
+      "disease": "Diabetes",
+      "count": 420
+    },
+    {
+      "disease": "Hypertension",
+      "count": 380
+    },
+    {
+      "disease": "GERD",
+      "count": 145
+    },
+    {
+      "disease": "Fatty Liver",
+      "count": 198
+    },
+    {
+      "disease": "IBS",
+      "count": 87
+    },
+    {
+      "disease": "Hepatitis",
+      "count": 62
+    }
+  ],
+  "ageGroups": [
+    {
+      "group": "0-18",
+      "count": 85
+    },
+    {
+      "group": "19-35",
+      "count": 312
+    },
+    {
+      "group": "36-50",
+      "count": 498
+    },
+    {
+      "group": "51-65",
+      "count": 620
+    },
+    {
+      "group": "65+",
+      "count": 327
+    }
+  ],
+  "studentPerformance": [
+    {
+      "month": "Jan",
+      "avgScore": 72
+    },
+    {
+      "month": "Feb",
+      "avgScore": 74
+    },
+    {
+      "month": "Mar",
+      "avgScore": 76
+    },
+    {
+      "month": "Apr",
+      "avgScore": 77
+    },
+    {
+      "month": "May",
+      "avgScore": 78
+    },
+    {
+      "month": "Jun",
+      "avgScore": 80
+    }
+  ],
+  "monthlyTrends": {
+    "patients": [
+      1200,
+      1250,
+      1320,
+      1380,
+      1450,
+      1520
+    ],
+    "appointments": [
+      142,
+      156,
+      168,
+      175,
+      189,
+      204
+    ],
+    "revenue": [
+      380000,
+      395000,
+      410000,
+      425000,
+      460000,
+      485000
+    ]
+  }
+}

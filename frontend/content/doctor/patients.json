@@ -1,0 +1,5409 @@
+{
+  "items": [
+    {
+      "id": "pat-001",
+      "patientId": "PO-2026-001",
+      "name": "Muhammad Sheikh",
+      "age": 8,
+      "gender": "Female",
+      "phone": "+92 300 100 0000",
+      "email": "muhammad.sheikh0@email.pk",
+      "cnic": "35201-1000000-0",
+      "city": "Lahore",
+      "address": "House 10, Block A, Lahore",
+      "bloodGroup": "A+",
+      "heightCm": 145,
+      "weightKg": 48,
+      "bmi": 22.8,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Sana Sheikh",
+        "relation": "Spouse",
+        "phone": "+92 318 139 5950"
+      },
+      "lastVisit": "2026-06-29",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "inactive",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-29",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-30",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-002",
+      "patientId": "PO-2026-002",
+      "name": "Ahmed Raza",
+      "age": 15,
+      "gender": "Male",
+      "phone": "+92 301 100 7919",
+      "email": "ahmed.raza1@email.pk",
+      "cnic": "35202-1000137-1",
+      "city": "Kasur",
+      "address": "House 11, Block B, Kasur",
+      "bloodGroup": "A-",
+      "heightCm": 146,
+      "weightKg": 49,
+      "bmi": 23,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Bilal Raza",
+        "relation": "Sibling",
+        "phone": "+92 319 140 3869"
+      },
+      "lastVisit": "2026-06-28",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-28",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-29",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-003",
+      "patientId": "PO-2026-003",
+      "name": "Fatima Iqbal",
+      "age": 22,
+      "gender": "Male",
+      "phone": "+92 302 101 5838",
+      "email": "fatima.iqbal2@email.pk",
+      "cnic": "35203-1000274-2",
+      "city": "Sheikhupura",
+      "address": "House 12, Block C, Sheikhupura",
+      "bloodGroup": "B+",
+      "heightCm": 147,
+      "weightKg": 50,
+      "bmi": 23.1,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hina Iqbal",
+        "relation": "Spouse",
+        "phone": "+92 320 141 1788"
+      },
+      "lastVisit": "2026-06-27",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-27",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-28",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-004",
+      "patientId": "PO-2026-004",
+      "name": "Ayesha Hussain",
+      "age": 29,
+      "gender": "Female",
+      "phone": "+92 303 102 3757",
+      "email": "ayesha.hussain3@email.pk",
+      "cnic": "35204-1000411-3",
+      "city": "Faisalabad",
+      "address": "House 13, Block D, Faisalabad",
+      "bloodGroup": "B-",
+      "heightCm": 148,
+      "weightKg": 51,
+      "bmi": 23.3,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ali Hussain",
+        "relation": "Sibling",
+        "phone": "+92 321 141 9707"
+      },
+      "lastVisit": "2026-06-26",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-26",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-27",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-005",
+      "patientId": "PO-2026-005",
+      "name": "Hassan Abbas",
+      "age": 36,
+      "gender": "Male",
+      "phone": "+92 304 103 1676",
+      "email": "hassan.abbas4@email.pk",
+      "cnic": "35205-1000548-4",
+      "city": "Islamabad",
+      "address": "House 14, Block E, Islamabad",
+      "bloodGroup": "O+",
+      "heightCm": 149,
+      "weightKg": 52,
+      "bmi": 23.4,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Maryam Abbas",
+        "relation": "Spouse",
+        "phone": "+92 322 142 7626"
+      },
+      "lastVisit": "2026-06-25",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-25",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-26",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-006",
+      "patientId": "PO-2026-006",
+      "name": "Zainab Qureshi",
+      "age": 43,
+      "gender": "Male",
+      "phone": "+92 305 103 9595",
+      "email": "zainab.qureshi5@email.pk",
+      "cnic": "35206-1000685-5",
+      "city": "Rawalpindi",
+      "address": "House 15, Block F, Rawalpindi",
+      "bloodGroup": "O-",
+      "heightCm": 150,
+      "weightKg": 53,
+      "bmi": 23.6,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Omar Qureshi",
+        "relation": "Sibling",
+        "phone": "+92 323 143 5545"
+      },
+      "lastVisit": "2026-06-24",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-24",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-25",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-007",
+      "patientId": "PO-2026-007",
+      "name": "Usman Chaudhry",
+      "age": 50,
+      "gender": "Female",
+      "phone": "+92 306 104 7514",
+      "email": "usman.chaudhry6@email.pk",
+      "cnic": "35207-1000822-6",
+      "city": "Multan",
+      "address": "House 16, Block A, Multan",
+      "bloodGroup": "AB+",
+      "heightCm": 151,
+      "weightKg": 54,
+      "bmi": 23.7,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Sadia Chaudhry",
+        "relation": "Spouse",
+        "phone": "+92 324 144 3464"
+      },
+      "lastVisit": "2026-06-23",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-23",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-24",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-008",
+      "patientId": "PO-2026-008",
+      "name": "Sana Siddiqui",
+      "age": 57,
+      "gender": "Male",
+      "phone": "+92 307 105 5433",
+      "email": "sana.siddiqui7@email.pk",
+      "cnic": "35208-1000959-7",
+      "city": "Sahiwal",
+      "address": "House 17, Block B, Sahiwal",
+      "bloodGroup": "AB-",
+      "heightCm": 152,
+      "weightKg": 55,
+      "bmi": 23.8,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Imran Siddiqui",
+        "relation": "Sibling",
+        "phone": "+92 325 145 1383"
+      },
+      "lastVisit": "2026-06-22",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-22",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-23",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-009",
+      "patientId": "PO-2026-009",
+      "name": "Bilal Mirza",
+      "age": 64,
+      "gender": "Male",
+      "phone": "+92 308 106 3352",
+      "email": "bilal.mirza8@email.pk",
+      "cnic": "35209-1001096-8",
+      "city": "Okara",
+      "address": "House 18, Block C, Okara",
+      "bloodGroup": "A+",
+      "heightCm": 153,
+      "weightKg": 56,
+      "bmi": 23.9,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Nadia Mirza",
+        "relation": "Spouse",
+        "phone": "+92 330 145 9302"
+      },
+      "lastVisit": "2026-06-21",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-21",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-22",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-010",
+      "patientId": "PO-2026-010",
+      "name": "Hina Akhtar",
+      "age": 71,
+      "gender": "Female",
+      "phone": "+92 309 107 1271",
+      "email": "hina.akhtar9@email.pk",
+      "cnic": "35210-1001233-0",
+      "city": "Gujranwala",
+      "address": "House 19, Block D, Gujranwala",
+      "bloodGroup": "A-",
+      "heightCm": 154,
+      "weightKg": 57,
+      "bmi": 24,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Kamran Akhtar",
+        "relation": "Sibling",
+        "phone": "+92 331 146 7221"
+      },
+      "lastVisit": "2026-06-20",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-20",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-21",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-011",
+      "patientId": "PO-2026-011",
+      "name": "Ali Yousaf",
+      "age": 78,
+      "gender": "Male",
+      "phone": "+92 310 107 9190",
+      "email": "ali.yousaf0@email.pk",
+      "cnic": "35211-1001370-1",
+      "city": "Sialkot",
+      "address": "House 20, Block E, Sialkot",
+      "bloodGroup": "B+",
+      "heightCm": 155,
+      "weightKg": 58,
+      "bmi": 24.1,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Rabia Yousaf",
+        "relation": "Spouse",
+        "phone": "+92 332 147 5140"
+      },
+      "lastVisit": "2026-06-19",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-19",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-20",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-012",
+      "patientId": "PO-2026-012",
+      "name": "Maryam Nawaz",
+      "age": 13,
+      "gender": "Male",
+      "phone": "+92 311 108 7109",
+      "email": "maryam.nawaz1@email.pk",
+      "cnic": "35212-1001507-2",
+      "city": "Bahawalpur",
+      "address": "House 21, Block F, Bahawalpur",
+      "bloodGroup": "B-",
+      "heightCm": 156,
+      "weightKg": 59,
+      "bmi": 24.2,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Tariq Nawaz",
+        "relation": "Sibling",
+        "phone": "+92 333 148 3059"
+      },
+      "lastVisit": "2026-06-18",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-18",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-19",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-013",
+      "patientId": "PO-2026-013",
+      "name": "Omar Bashir",
+      "age": 20,
+      "gender": "Female",
+      "phone": "+92 312 109 5028",
+      "email": "omar.bashir2@email.pk",
+      "cnic": "35213-1001644-3",
+      "city": "Lahore",
+      "address": "House 22, Block A, Lahore",
+      "bloodGroup": "O+",
+      "heightCm": 157,
+      "weightKg": 60,
+      "bmi": 24.3,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Amna Bashir",
+        "relation": "Spouse",
+        "phone": "+92 334 149 0978"
+      },
+      "lastVisit": "2026-06-17",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-17",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-18",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-014",
+      "patientId": "PO-2026-014",
+      "name": "Sadia Tahir",
+      "age": 27,
+      "gender": "Male",
+      "phone": "+92 313 110 2947",
+      "email": "sadia.tahir3@email.pk",
+      "cnic": "35214-1001781-4",
+      "city": "Kasur",
+      "address": "House 23, Block B, Kasur",
+      "bloodGroup": "O-",
+      "heightCm": 158,
+      "weightKg": 61,
+      "bmi": 24.4,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Muhammad Tahir",
+        "relation": "Sibling",
+        "phone": "+92 335 149 8897"
+      },
+      "lastVisit": "2026-06-16",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-16",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-17",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-015",
+      "patientId": "PO-2026-015",
+      "name": "Imran Javed",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+92 314 111 0866",
+      "email": "imran.javed4@email.pk",
+      "cnic": "35215-1001918-5",
+      "city": "Sheikhupura",
+      "address": "House 24, Block C, Sheikhupura",
+      "bloodGroup": "AB+",
+      "heightCm": 159,
+      "weightKg": 62,
+      "bmi": 24.5,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ahmed Javed",
+        "relation": "Spouse",
+        "phone": "+92 300 150 6816"
+      },
+      "lastVisit": "2026-06-15",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-15",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-16",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-016",
+      "patientId": "PO-2026-016",
+      "name": "Nadia Aslam",
+      "age": 41,
+      "gender": "Female",
+      "phone": "+92 315 111 8785",
+      "email": "nadia.aslam5@email.pk",
+      "cnic": "35216-1002055-6",
+      "city": "Faisalabad",
+      "address": "House 25, Block D, Faisalabad",
+      "bloodGroup": "AB-",
+      "heightCm": 160,
+      "weightKg": 63,
+      "bmi": 24.6,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Fatima Aslam",
+        "relation": "Sibling",
+        "phone": "+92 301 151 4735"
+      },
+      "lastVisit": "2026-06-14",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-14",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-15",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-017",
+      "patientId": "PO-2026-017",
+      "name": "Kamran Farooq",
+      "age": 48,
+      "gender": "Male",
+      "phone": "+92 316 112 6704",
+      "email": "kamran.farooq6@email.pk",
+      "cnic": "35217-1002192-7",
+      "city": "Islamabad",
+      "address": "House 26, Block E, Islamabad",
+      "bloodGroup": "A+",
+      "heightCm": 161,
+      "weightKg": 64,
+      "bmi": 24.7,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Ayesha Farooq",
+        "relation": "Spouse",
+        "phone": "+92 302 152 2654"
+      },
+      "lastVisit": "2026-06-13",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-13",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-14",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-018",
+      "patientId": "PO-2026-018",
+      "name": "Rabia Khan",
+      "age": 55,
+      "gender": "Male",
+      "phone": "+92 317 113 4623",
+      "email": "rabia.khan7@email.pk",
+      "cnic": "35218-1002329-8",
+      "city": "Rawalpindi",
+      "address": "House 27, Block F, Rawalpindi",
+      "bloodGroup": "A-",
+      "heightCm": 162,
+      "weightKg": 65,
+      "bmi": 24.8,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hassan Khan",
+        "relation": "Sibling",
+        "phone": "+92 303 153 0573"
+      },
+      "lastVisit": "2026-06-12",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-12",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-13",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-019",
+      "patientId": "PO-2026-019",
+      "name": "Tariq Malik",
+      "age": 62,
+      "gender": "Female",
+      "phone": "+92 318 114 2542",
+      "email": "tariq.malik8@email.pk",
+      "cnic": "35219-1002466-0",
+      "city": "Multan",
+      "address": "House 28, Block A, Multan",
+      "bloodGroup": "B+",
+      "heightCm": 163,
+      "weightKg": 66,
+      "bmi": 24.8,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Zainab Malik",
+        "relation": "Spouse",
+        "phone": "+92 304 153 8492"
+      },
+      "lastVisit": "2026-06-11",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-11",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-12",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-020",
+      "patientId": "PO-2026-020",
+      "name": "Amna Butt",
+      "age": 69,
+      "gender": "Male",
+      "phone": "+92 319 115 0461",
+      "email": "amna.butt9@email.pk",
+      "cnic": "35220-1002603-1",
+      "city": "Sahiwal",
+      "address": "House 29, Block B, Sahiwal",
+      "bloodGroup": "B-",
+      "heightCm": 164,
+      "weightKg": 67,
+      "bmi": 24.9,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Usman Butt",
+        "relation": "Sibling",
+        "phone": "+92 305 154 6411"
+      },
+      "lastVisit": "2026-06-10",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-10",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-11",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-021",
+      "patientId": "PO-2026-021",
+      "name": "Muhammad Sheikh",
+      "age": 76,
+      "gender": "Male",
+      "phone": "+92 320 115 8380",
+      "email": "muhammad.sheikh0@email.pk",
+      "cnic": "35221-1002740-2",
+      "city": "Okara",
+      "address": "House 30, Block C, Okara",
+      "bloodGroup": "O+",
+      "heightCm": 165,
+      "weightKg": 68,
+      "bmi": 25,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Sana Sheikh",
+        "relation": "Spouse",
+        "phone": "+92 306 155 4330"
+      },
+      "lastVisit": "2026-06-09",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-09",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-10",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-022",
+      "patientId": "PO-2026-022",
+      "name": "Ahmed Raza",
+      "age": 11,
+      "gender": "Female",
+      "phone": "+92 321 116 6299",
+      "email": "ahmed.raza1@email.pk",
+      "cnic": "35222-1002877-3",
+      "city": "Gujranwala",
+      "address": "House 31, Block D, Gujranwala",
+      "bloodGroup": "O-",
+      "heightCm": 166,
+      "weightKg": 69,
+      "bmi": 25,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Bilal Raza",
+        "relation": "Sibling",
+        "phone": "+92 307 156 2249"
+      },
+      "lastVisit": "2026-06-08",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-08",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-09",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-023",
+      "patientId": "PO-2026-023",
+      "name": "Fatima Iqbal",
+      "age": 18,
+      "gender": "Male",
+      "phone": "+92 322 117 4218",
+      "email": "fatima.iqbal2@email.pk",
+      "cnic": "35223-1003014-4",
+      "city": "Sialkot",
+      "address": "House 32, Block E, Sialkot",
+      "bloodGroup": "AB+",
+      "heightCm": 167,
+      "weightKg": 70,
+      "bmi": 25.1,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hina Iqbal",
+        "relation": "Spouse",
+        "phone": "+92 308 157 0168"
+      },
+      "lastVisit": "2026-06-07",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-07",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-08",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-024",
+      "patientId": "PO-2026-024",
+      "name": "Ayesha Hussain",
+      "age": 25,
+      "gender": "Male",
+      "phone": "+92 323 118 2137",
+      "email": "ayesha.hussain3@email.pk",
+      "cnic": "35224-1003151-5",
+      "city": "Bahawalpur",
+      "address": "House 33, Block F, Bahawalpur",
+      "bloodGroup": "AB-",
+      "heightCm": 168,
+      "weightKg": 71,
+      "bmi": 25.2,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ali Hussain",
+        "relation": "Sibling",
+        "phone": "+92 309 157 8087"
+      },
+      "lastVisit": "2026-06-06",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-06",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-07",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-025",
+      "patientId": "PO-2026-025",
+      "name": "Hassan Abbas",
+      "age": 32,
+      "gender": "Female",
+      "phone": "+92 324 119 0056",
+      "email": "hassan.abbas4@email.pk",
+      "cnic": "35225-1003288-6",
+      "city": "Lahore",
+      "address": "House 34, Block A, Lahore",
+      "bloodGroup": "A+",
+      "heightCm": 169,
+      "weightKg": 72,
+      "bmi": 25.2,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Maryam Abbas",
+        "relation": "Spouse",
+        "phone": "+92 310 158 6006"
+      },
+      "lastVisit": "2026-06-05",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-05",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-06",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-026",
+      "patientId": "PO-2026-026",
+      "name": "Zainab Qureshi",
+      "age": 39,
+      "gender": "Male",
+      "phone": "+92 325 119 7975",
+      "email": "zainab.qureshi5@email.pk",
+      "cnic": "35226-1003425-7",
+      "city": "Kasur",
+      "address": "House 35, Block B, Kasur",
+      "bloodGroup": "A-",
+      "heightCm": 170,
+      "weightKg": 73,
+      "bmi": 25.3,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Omar Qureshi",
+        "relation": "Sibling",
+        "phone": "+92 311 159 3925"
+      },
+      "lastVisit": "2026-06-04",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-04",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-05",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-027",
+      "patientId": "PO-2026-027",
+      "name": "Usman Chaudhry",
+      "age": 46,
+      "gender": "Male",
+      "phone": "+92 330 120 5894",
+      "email": "usman.chaudhry6@email.pk",
+      "cnic": "35227-1003562-8",
+      "city": "Sheikhupura",
+      "address": "House 36, Block C, Sheikhupura",
+      "bloodGroup": "B+",
+      "heightCm": 171,
+      "weightKg": 74,
+      "bmi": 25.3,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Sadia Chaudhry",
+        "relation": "Spouse",
+        "phone": "+92 312 160 1844"
+      },
+      "lastVisit": "2026-06-03",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-03",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-04",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-028",
+      "patientId": "PO-2026-028",
+      "name": "Sana Siddiqui",
+      "age": 53,
+      "gender": "Female",
+      "phone": "+92 331 121 3813",
+      "email": "sana.siddiqui7@email.pk",
+      "cnic": "35228-1003699-0",
+      "city": "Faisalabad",
+      "address": "House 37, Block D, Faisalabad",
+      "bloodGroup": "B-",
+      "heightCm": 172,
+      "weightKg": 75,
+      "bmi": 25.4,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Imran Siddiqui",
+        "relation": "Sibling",
+        "phone": "+92 313 160 9763"
+      },
+      "lastVisit": "2026-06-02",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-02",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-03",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-029",
+      "patientId": "PO-2026-029",
+      "name": "Bilal Mirza",
+      "age": 60,
+      "gender": "Male",
+      "phone": "+92 332 122 1732",
+      "email": "bilal.mirza8@email.pk",
+      "cnic": "35229-1003836-1",
+      "city": "Islamabad",
+      "address": "House 38, Block E, Islamabad",
+      "bloodGroup": "O+",
+      "heightCm": 173,
+      "weightKg": 76,
+      "bmi": 25.4,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Nadia Mirza",
+        "relation": "Spouse",
+        "phone": "+92 314 161 7682"
+      },
+      "lastVisit": "2026-06-01",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-01",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-02",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-030",
+      "patientId": "PO-2026-030",
+      "name": "Hina Akhtar",
+      "age": 67,
+      "gender": "Male",
+      "phone": "+92 333 122 9651",
+      "email": "hina.akhtar9@email.pk",
+      "cnic": "35230-1003973-2",
+      "city": "Rawalpindi",
+      "address": "House 39, Block F, Rawalpindi",
+      "bloodGroup": "O-",
+      "heightCm": 174,
+      "weightKg": 77,
+      "bmi": 25.4,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Kamran Akhtar",
+        "relation": "Sibling",
+        "phone": "+92 315 162 5601"
+      },
+      "lastVisit": "2026-05-31",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-31",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-01",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-031",
+      "patientId": "PO-2026-031",
+      "name": "Ali Yousaf",
+      "age": 74,
+      "gender": "Female",
+      "phone": "+92 334 123 7570",
+      "email": "ali.yousaf0@email.pk",
+      "cnic": "35231-1004110-3",
+      "city": "Multan",
+      "address": "House 40, Block A, Multan",
+      "bloodGroup": "AB+",
+      "heightCm": 175,
+      "weightKg": 78,
+      "bmi": 25.5,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Rabia Yousaf",
+        "relation": "Spouse",
+        "phone": "+92 316 163 3520"
+      },
+      "lastVisit": "2026-05-30",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-30",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-04-30",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-032",
+      "patientId": "PO-2026-032",
+      "name": "Maryam Nawaz",
+      "age": 9,
+      "gender": "Male",
+      "phone": "+92 335 124 5489",
+      "email": "maryam.nawaz1@email.pk",
+      "cnic": "35232-1004247-4",
+      "city": "Sahiwal",
+      "address": "House 41, Block B, Sahiwal",
+      "bloodGroup": "AB-",
+      "heightCm": 176,
+      "weightKg": 79,
+      "bmi": 25.5,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Tariq Nawaz",
+        "relation": "Sibling",
+        "phone": "+92 317 164 1439"
+      },
+      "lastVisit": "2026-05-29",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-29",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-04-29",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-033",
+      "patientId": "PO-2026-033",
+      "name": "Omar Bashir",
+      "age": 16,
+      "gender": "Male",
+      "phone": "+92 300 125 3408",
+      "email": "omar.bashir2@email.pk",
+      "cnic": "35233-1004384-5",
+      "city": "Okara",
+      "address": "House 42, Block C, Okara",
+      "bloodGroup": "A+",
+      "heightCm": 177,
+      "weightKg": 80,
+      "bmi": 25.5,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Amna Bashir",
+        "relation": "Spouse",
+        "phone": "+92 318 164 9358"
+      },
+      "lastVisit": "2026-05-28",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-28",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-04-28",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-034",
+      "patientId": "PO-2026-034",
+      "name": "Sadia Tahir",
+      "age": 23,
+      "gender": "Female",
+      "phone": "+92 301 126 1327",
+      "email": "sadia.tahir3@email.pk",
+      "cnic": "35234-1004521-6",
+      "city": "Gujranwala",
+      "address": "House 43, Block D, Gujranwala",
+      "bloodGroup": "A-",
+      "heightCm": 178,
+      "weightKg": 81,
+      "bmi": 25.6,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Muhammad Tahir",
+        "relation": "Sibling",
+        "phone": "+92 319 165 7277"
+      },
+      "lastVisit": "2026-05-27",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-27",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-04-27",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-035",
+      "patientId": "PO-2026-035",
+      "name": "Imran Javed",
+      "age": 30,
+      "gender": "Male",
+      "phone": "+92 302 126 9246",
+      "email": "imran.javed4@email.pk",
+      "cnic": "35235-1004658-7",
+      "city": "Sialkot",
+      "address": "House 44, Block E, Sialkot",
+      "bloodGroup": "B+",
+      "heightCm": 179,
+      "weightKg": 82,
+      "bmi": 25.6,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ahmed Javed",
+        "relation": "Spouse",
+        "phone": "+92 320 166 5196"
+      },
+      "lastVisit": "2026-05-26",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-26",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-04-26",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-036",
+      "patientId": "PO-2026-036",
+      "name": "Nadia Aslam",
+      "age": 37,
+      "gender": "Male",
+      "phone": "+92 303 127 7165",
+      "email": "nadia.aslam5@email.pk",
+      "cnic": "35236-1004795-8",
+      "city": "Bahawalpur",
+      "address": "House 45, Block F, Bahawalpur",
+      "bloodGroup": "B-",
+      "heightCm": 180,
+      "weightKg": 83,
+      "bmi": 25.6,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Fatima Aslam",
+        "relation": "Sibling",
+        "phone": "+92 321 167 3115"
+      },
+      "lastVisit": "2026-05-25",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-25",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-04-25",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-037",
+      "patientId": "PO-2026-037",
+      "name": "Kamran Farooq",
+      "age": 44,
+      "gender": "Female",
+      "phone": "+92 304 128 5084",
+      "email": "kamran.farooq6@email.pk",
+      "cnic": "35237-1004932-0",
+      "city": "Lahore",
+      "address": "House 46, Block A, Lahore",
+      "bloodGroup": "O+",
+      "heightCm": 181,
+      "weightKg": 84,
+      "bmi": 25.6,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Ayesha Farooq",
+        "relation": "Spouse",
+        "phone": "+92 322 168 1034"
+      },
+      "lastVisit": "2026-05-24",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "inactive",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-05-24",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-04-24",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-038",
+      "patientId": "PO-2026-038",
+      "name": "Rabia Khan",
+      "age": 51,
+      "gender": "Male",
+      "phone": "+92 305 129 3003",
+      "email": "rabia.khan7@email.pk",
+      "cnic": "35238-1005069-1",
+      "city": "Kasur",
+      "address": "House 47, Block B, Kasur",
+      "bloodGroup": "O-",
+      "heightCm": 182,
+      "weightKg": 85,
+      "bmi": 25.7,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hassan Khan",
+        "relation": "Sibling",
+        "phone": "+92 323 168 8953"
+      },
+      "lastVisit": "2026-05-23",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-23",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-04-23",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-039",
+      "patientId": "PO-2026-039",
+      "name": "Tariq Malik",
+      "age": 58,
+      "gender": "Male",
+      "phone": "+92 306 130 0922",
+      "email": "tariq.malik8@email.pk",
+      "cnic": "35239-1005206-2",
+      "city": "Sheikhupura",
+      "address": "House 48, Block C, Sheikhupura",
+      "bloodGroup": "AB+",
+      "heightCm": 183,
+      "weightKg": 86,
+      "bmi": 25.7,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Zainab Malik",
+        "relation": "Spouse",
+        "phone": "+92 324 169 6872"
+      },
+      "lastVisit": "2026-05-22",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-22",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-04-22",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-040",
+      "patientId": "PO-2026-040",
+      "name": "Amna Butt",
+      "age": 65,
+      "gender": "Female",
+      "phone": "+92 307 130 8841",
+      "email": "amna.butt9@email.pk",
+      "cnic": "35240-1005343-3",
+      "city": "Faisalabad",
+      "address": "House 49, Block D, Faisalabad",
+      "bloodGroup": "AB-",
+      "heightCm": 184,
+      "weightKg": 87,
+      "bmi": 25.7,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Usman Butt",
+        "relation": "Sibling",
+        "phone": "+92 325 170 4791"
+      },
+      "lastVisit": "2026-05-21",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-21",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-04-21",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-041",
+      "patientId": "PO-2026-041",
+      "name": "Muhammad Sheikh",
+      "age": 72,
+      "gender": "Male",
+      "phone": "+92 308 131 6760",
+      "email": "muhammad.sheikh0@email.pk",
+      "cnic": "35241-1005480-4",
+      "city": "Islamabad",
+      "address": "House 50, Block E, Islamabad",
+      "bloodGroup": "A+",
+      "heightCm": 185,
+      "weightKg": 88,
+      "bmi": 25.7,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Sana Sheikh",
+        "relation": "Spouse",
+        "phone": "+92 330 171 2710"
+      },
+      "lastVisit": "2026-05-20",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-20",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-04-20",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-042",
+      "patientId": "PO-2026-042",
+      "name": "Ahmed Raza",
+      "age": 79,
+      "gender": "Male",
+      "phone": "+92 309 132 4679",
+      "email": "ahmed.raza1@email.pk",
+      "cnic": "35242-1005617-5",
+      "city": "Rawalpindi",
+      "address": "House 51, Block F, Rawalpindi",
+      "bloodGroup": "A-",
+      "heightCm": 186,
+      "weightKg": 89,
+      "bmi": 25.7,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Bilal Raza",
+        "relation": "Sibling",
+        "phone": "+92 331 172 0629"
+      },
+      "lastVisit": "2026-05-19",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-19",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-04-19",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-043",
+      "patientId": "PO-2026-043",
+      "name": "Fatima Iqbal",
+      "age": 14,
+      "gender": "Female",
+      "phone": "+92 310 133 2598",
+      "email": "fatima.iqbal2@email.pk",
+      "cnic": "35243-1005754-6",
+      "city": "Multan",
+      "address": "House 52, Block A, Multan",
+      "bloodGroup": "B+",
+      "heightCm": 187,
+      "weightKg": 90,
+      "bmi": 25.7,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hina Iqbal",
+        "relation": "Spouse",
+        "phone": "+92 332 172 8548"
+      },
+      "lastVisit": "2026-05-18",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-18",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-04-18",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-044",
+      "patientId": "PO-2026-044",
+      "name": "Ayesha Hussain",
+      "age": 21,
+      "gender": "Male",
+      "phone": "+92 311 134 0517",
+      "email": "ayesha.hussain3@email.pk",
+      "cnic": "35244-1005891-7",
+      "city": "Sahiwal",
+      "address": "House 53, Block B, Sahiwal",
+      "bloodGroup": "B-",
+      "heightCm": 188,
+      "weightKg": 91,
+      "bmi": 25.7,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ali Hussain",
+        "relation": "Sibling",
+        "phone": "+92 333 173 6467"
+      },
+      "lastVisit": "2026-05-17",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-17",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-04-17",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-045",
+      "patientId": "PO-2026-045",
+      "name": "Hassan Abbas",
+      "age": 28,
+      "gender": "Male",
+      "phone": "+92 312 134 8436",
+      "email": "hassan.abbas4@email.pk",
+      "cnic": "35245-1006028-8",
+      "city": "Okara",
+      "address": "House 54, Block C, Okara",
+      "bloodGroup": "O+",
+      "heightCm": 189,
+      "weightKg": 92,
+      "bmi": 25.8,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Maryam Abbas",
+        "relation": "Spouse",
+        "phone": "+92 334 174 4386"
+      },
+      "lastVisit": "2026-05-16",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-16",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-04-16",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-046",
+      "patientId": "PO-2026-046",
+      "name": "Zainab Qureshi",
+      "age": 35,
+      "gender": "Female",
+      "phone": "+92 313 135 6355",
+      "email": "zainab.qureshi5@email.pk",
+      "cnic": "35246-1006165-0",
+      "city": "Gujranwala",
+      "address": "House 55, Block D, Gujranwala",
+      "bloodGroup": "O-",
+      "heightCm": 145,
+      "weightKg": 93,
+      "bmi": 44.2,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Omar Qureshi",
+        "relation": "Sibling",
+        "phone": "+92 335 175 2305"
+      },
+      "lastVisit": "2026-05-15",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-05-15",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-04-15",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-047",
+      "patientId": "PO-2026-047",
+      "name": "Usman Chaudhry",
+      "age": 42,
+      "gender": "Male",
+      "phone": "+92 314 136 4274",
+      "email": "usman.chaudhry6@email.pk",
+      "cnic": "35247-1006302-1",
+      "city": "Sialkot",
+      "address": "House 56, Block E, Sialkot",
+      "bloodGroup": "AB+",
+      "heightCm": 146,
+      "weightKg": 94,
+      "bmi": 44.1,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Sadia Chaudhry",
+        "relation": "Spouse",
+        "phone": "+92 300 176 0224"
+      },
+      "lastVisit": "2026-05-14",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-14",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-04-14",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-048",
+      "patientId": "PO-2026-048",
+      "name": "Sana Siddiqui",
+      "age": 49,
+      "gender": "Male",
+      "phone": "+92 315 137 2193",
+      "email": "sana.siddiqui7@email.pk",
+      "cnic": "35248-1006439-2",
+      "city": "Bahawalpur",
+      "address": "House 57, Block F, Bahawalpur",
+      "bloodGroup": "AB-",
+      "heightCm": 147,
+      "weightKg": 95,
+      "bmi": 44,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Imran Siddiqui",
+        "relation": "Sibling",
+        "phone": "+92 301 176 8143"
+      },
+      "lastVisit": "2026-05-13",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-13",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-04-13",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-049",
+      "patientId": "PO-2026-049",
+      "name": "Bilal Mirza",
+      "age": 56,
+      "gender": "Female",
+      "phone": "+92 316 138 0112",
+      "email": "bilal.mirza8@email.pk",
+      "cnic": "35249-1006576-3",
+      "city": "Lahore",
+      "address": "House 58, Block A, Lahore",
+      "bloodGroup": "A+",
+      "heightCm": 148,
+      "weightKg": 96,
+      "bmi": 43.8,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Nadia Mirza",
+        "relation": "Spouse",
+        "phone": "+92 302 177 6062"
+      },
+      "lastVisit": "2026-05-12",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-12",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-050",
+      "patientId": "PO-2026-050",
+      "name": "Hina Akhtar",
+      "age": 63,
+      "gender": "Male",
+      "phone": "+92 317 138 8031",
+      "email": "hina.akhtar9@email.pk",
+      "cnic": "35250-1006713-4",
+      "city": "Kasur",
+      "address": "House 59, Block B, Kasur",
+      "bloodGroup": "A-",
+      "heightCm": 149,
+      "weightKg": 97,
+      "bmi": 43.7,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Kamran Akhtar",
+        "relation": "Sibling",
+        "phone": "+92 303 178 3981"
+      },
+      "lastVisit": "2026-05-11",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-11",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-051",
+      "patientId": "PO-2026-051",
+      "name": "Ali Yousaf",
+      "age": 70,
+      "gender": "Male",
+      "phone": "+92 318 139 5950",
+      "email": "ali.yousaf0@email.pk",
+      "cnic": "35251-1006850-5",
+      "city": "Sheikhupura",
+      "address": "House 60, Block C, Sheikhupura",
+      "bloodGroup": "B+",
+      "heightCm": 150,
+      "weightKg": 98,
+      "bmi": 43.6,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Rabia Yousaf",
+        "relation": "Spouse",
+        "phone": "+92 304 179 1900"
+      },
+      "lastVisit": "2026-05-10",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-10",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-052",
+      "patientId": "PO-2026-052",
+      "name": "Maryam Nawaz",
+      "age": 77,
+      "gender": "Female",
+      "phone": "+92 319 140 3869",
+      "email": "maryam.nawaz1@email.pk",
+      "cnic": "35252-1006987-6",
+      "city": "Faisalabad",
+      "address": "House 61, Block D, Faisalabad",
+      "bloodGroup": "B-",
+      "heightCm": 151,
+      "weightKg": 99,
+      "bmi": 43.4,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Tariq Nawaz",
+        "relation": "Sibling",
+        "phone": "+92 305 179 9819"
+      },
+      "lastVisit": "2026-05-09",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-09",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-053",
+      "patientId": "PO-2026-053",
+      "name": "Omar Bashir",
+      "age": 12,
+      "gender": "Male",
+      "phone": "+92 320 141 1788",
+      "email": "omar.bashir2@email.pk",
+      "cnic": "35253-1007124-7",
+      "city": "Islamabad",
+      "address": "House 62, Block E, Islamabad",
+      "bloodGroup": "O+",
+      "heightCm": 152,
+      "weightKg": 100,
+      "bmi": 43.3,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Amna Bashir",
+        "relation": "Spouse",
+        "phone": "+92 306 180 7738"
+      },
+      "lastVisit": "2026-05-08",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-08",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-054",
+      "patientId": "PO-2026-054",
+      "name": "Sadia Tahir",
+      "age": 19,
+      "gender": "Male",
+      "phone": "+92 321 141 9707",
+      "email": "sadia.tahir3@email.pk",
+      "cnic": "35254-1007261-8",
+      "city": "Rawalpindi",
+      "address": "House 63, Block F, Rawalpindi",
+      "bloodGroup": "O-",
+      "heightCm": 153,
+      "weightKg": 101,
+      "bmi": 43.1,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Muhammad Tahir",
+        "relation": "Sibling",
+        "phone": "+92 307 181 5657"
+      },
+      "lastVisit": "2026-05-07",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-07",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-055",
+      "patientId": "PO-2026-055",
+      "name": "Imran Javed",
+      "age": 26,
+      "gender": "Female",
+      "phone": "+92 322 142 7626",
+      "email": "imran.javed4@email.pk",
+      "cnic": "35255-1007398-0",
+      "city": "Multan",
+      "address": "House 64, Block A, Multan",
+      "bloodGroup": "AB+",
+      "heightCm": 154,
+      "weightKg": 102,
+      "bmi": 43,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ahmed Javed",
+        "relation": "Spouse",
+        "phone": "+92 308 182 3576"
+      },
+      "lastVisit": "2026-05-06",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-05-06",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-056",
+      "patientId": "PO-2026-056",
+      "name": "Nadia Aslam",
+      "age": 33,
+      "gender": "Male",
+      "phone": "+92 323 143 5545",
+      "email": "nadia.aslam5@email.pk",
+      "cnic": "35256-1007535-1",
+      "city": "Sahiwal",
+      "address": "House 65, Block B, Sahiwal",
+      "bloodGroup": "AB-",
+      "heightCm": 155,
+      "weightKg": 48,
+      "bmi": 20,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Fatima Aslam",
+        "relation": "Sibling",
+        "phone": "+92 309 183 1495"
+      },
+      "lastVisit": "2026-05-05",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-05",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-057",
+      "patientId": "PO-2026-057",
+      "name": "Kamran Farooq",
+      "age": 40,
+      "gender": "Male",
+      "phone": "+92 324 144 3464",
+      "email": "kamran.farooq6@email.pk",
+      "cnic": "35257-1007672-2",
+      "city": "Okara",
+      "address": "House 66, Block C, Okara",
+      "bloodGroup": "A+",
+      "heightCm": 156,
+      "weightKg": 49,
+      "bmi": 20.1,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Ayesha Farooq",
+        "relation": "Spouse",
+        "phone": "+92 310 183 9414"
+      },
+      "lastVisit": "2026-05-04",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-04",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-058",
+      "patientId": "PO-2026-058",
+      "name": "Rabia Khan",
+      "age": 47,
+      "gender": "Female",
+      "phone": "+92 325 145 1383",
+      "email": "rabia.khan7@email.pk",
+      "cnic": "35258-1007809-3",
+      "city": "Gujranwala",
+      "address": "House 67, Block D, Gujranwala",
+      "bloodGroup": "A-",
+      "heightCm": 157,
+      "weightKg": 50,
+      "bmi": 20.3,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hassan Khan",
+        "relation": "Sibling",
+        "phone": "+92 311 184 7333"
+      },
+      "lastVisit": "2026-05-03",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-03",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-059",
+      "patientId": "PO-2026-059",
+      "name": "Tariq Malik",
+      "age": 54,
+      "gender": "Male",
+      "phone": "+92 330 145 9302",
+      "email": "tariq.malik8@email.pk",
+      "cnic": "35259-1007946-4",
+      "city": "Sialkot",
+      "address": "House 68, Block E, Sialkot",
+      "bloodGroup": "B+",
+      "heightCm": 158,
+      "weightKg": 51,
+      "bmi": 20.4,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Zainab Malik",
+        "relation": "Spouse",
+        "phone": "+92 312 185 5252"
+      },
+      "lastVisit": "2026-05-02",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-02",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-060",
+      "patientId": "PO-2026-060",
+      "name": "Amna Butt",
+      "age": 61,
+      "gender": "Male",
+      "phone": "+92 331 146 7221",
+      "email": "amna.butt9@email.pk",
+      "cnic": "35260-1008083-5",
+      "city": "Bahawalpur",
+      "address": "House 69, Block F, Bahawalpur",
+      "bloodGroup": "B-",
+      "heightCm": 159,
+      "weightKg": 52,
+      "bmi": 20.6,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Usman Butt",
+        "relation": "Sibling",
+        "phone": "+92 313 186 3171"
+      },
+      "lastVisit": "2026-05-01",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-01",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-061",
+      "patientId": "PO-2026-061",
+      "name": "Muhammad Sheikh",
+      "age": 68,
+      "gender": "Female",
+      "phone": "+92 332 147 5140",
+      "email": "muhammad.sheikh0@email.pk",
+      "cnic": "35261-1008220-6",
+      "city": "Lahore",
+      "address": "House 70, Block A, Lahore",
+      "bloodGroup": "O+",
+      "heightCm": 160,
+      "weightKg": 53,
+      "bmi": 20.7,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Sana Sheikh",
+        "relation": "Spouse",
+        "phone": "+92 314 187 1090"
+      },
+      "lastVisit": "2026-06-29",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-29",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-30",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-062",
+      "patientId": "PO-2026-062",
+      "name": "Ahmed Raza",
+      "age": 75,
+      "gender": "Male",
+      "phone": "+92 333 148 3059",
+      "email": "ahmed.raza1@email.pk",
+      "cnic": "35262-1008357-7",
+      "city": "Kasur",
+      "address": "House 71, Block B, Kasur",
+      "bloodGroup": "O-",
+      "heightCm": 161,
+      "weightKg": 54,
+      "bmi": 20.8,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Bilal Raza",
+        "relation": "Sibling",
+        "phone": "+92 315 187 9009"
+      },
+      "lastVisit": "2026-06-28",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-28",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-29",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-063",
+      "patientId": "PO-2026-063",
+      "name": "Fatima Iqbal",
+      "age": 10,
+      "gender": "Male",
+      "phone": "+92 334 149 0978",
+      "email": "fatima.iqbal2@email.pk",
+      "cnic": "35263-1008494-8",
+      "city": "Sheikhupura",
+      "address": "House 72, Block C, Sheikhupura",
+      "bloodGroup": "AB+",
+      "heightCm": 162,
+      "weightKg": 55,
+      "bmi": 21,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hina Iqbal",
+        "relation": "Spouse",
+        "phone": "+92 316 188 6928"
+      },
+      "lastVisit": "2026-06-27",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-27",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-28",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-064",
+      "patientId": "PO-2026-064",
+      "name": "Ayesha Hussain",
+      "age": 17,
+      "gender": "Female",
+      "phone": "+92 335 149 8897",
+      "email": "ayesha.hussain3@email.pk",
+      "cnic": "35264-1008631-0",
+      "city": "Faisalabad",
+      "address": "House 73, Block D, Faisalabad",
+      "bloodGroup": "AB-",
+      "heightCm": 163,
+      "weightKg": 56,
+      "bmi": 21.1,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ali Hussain",
+        "relation": "Sibling",
+        "phone": "+92 317 189 4847"
+      },
+      "lastVisit": "2026-06-26",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-26",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-27",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-065",
+      "patientId": "PO-2026-065",
+      "name": "Hassan Abbas",
+      "age": 24,
+      "gender": "Male",
+      "phone": "+92 300 150 6816",
+      "email": "hassan.abbas4@email.pk",
+      "cnic": "35265-1008768-1",
+      "city": "Islamabad",
+      "address": "House 74, Block E, Islamabad",
+      "bloodGroup": "A+",
+      "heightCm": 164,
+      "weightKg": 57,
+      "bmi": 21.2,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Maryam Abbas",
+        "relation": "Spouse",
+        "phone": "+92 318 190 2766"
+      },
+      "lastVisit": "2026-06-25",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-25",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-26",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-066",
+      "patientId": "PO-2026-066",
+      "name": "Zainab Qureshi",
+      "age": 31,
+      "gender": "Male",
+      "phone": "+92 301 151 4735",
+      "email": "zainab.qureshi5@email.pk",
+      "cnic": "35266-1008905-2",
+      "city": "Rawalpindi",
+      "address": "House 75, Block F, Rawalpindi",
+      "bloodGroup": "A-",
+      "heightCm": 165,
+      "weightKg": 58,
+      "bmi": 21.3,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Omar Qureshi",
+        "relation": "Sibling",
+        "phone": "+92 319 191 0685"
+      },
+      "lastVisit": "2026-06-24",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-24",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-25",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-067",
+      "patientId": "PO-2026-067",
+      "name": "Usman Chaudhry",
+      "age": 38,
+      "gender": "Female",
+      "phone": "+92 302 152 2654",
+      "email": "usman.chaudhry6@email.pk",
+      "cnic": "35267-1009042-3",
+      "city": "Multan",
+      "address": "House 76, Block A, Multan",
+      "bloodGroup": "B+",
+      "heightCm": 166,
+      "weightKg": 59,
+      "bmi": 21.4,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Sadia Chaudhry",
+        "relation": "Spouse",
+        "phone": "+92 320 191 8604"
+      },
+      "lastVisit": "2026-06-23",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-23",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-24",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-068",
+      "patientId": "PO-2026-068",
+      "name": "Sana Siddiqui",
+      "age": 45,
+      "gender": "Male",
+      "phone": "+92 303 153 0573",
+      "email": "sana.siddiqui7@email.pk",
+      "cnic": "35268-1009179-4",
+      "city": "Sahiwal",
+      "address": "House 77, Block B, Sahiwal",
+      "bloodGroup": "B-",
+      "heightCm": 167,
+      "weightKg": 60,
+      "bmi": 21.5,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Imran Siddiqui",
+        "relation": "Sibling",
+        "phone": "+92 321 192 6523"
+      },
+      "lastVisit": "2026-06-22",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-22",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-23",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-069",
+      "patientId": "PO-2026-069",
+      "name": "Bilal Mirza",
+      "age": 52,
+      "gender": "Male",
+      "phone": "+92 304 153 8492",
+      "email": "bilal.mirza8@email.pk",
+      "cnic": "35269-1009316-5",
+      "city": "Okara",
+      "address": "House 78, Block C, Okara",
+      "bloodGroup": "O+",
+      "heightCm": 168,
+      "weightKg": 61,
+      "bmi": 21.6,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Nadia Mirza",
+        "relation": "Spouse",
+        "phone": "+92 322 193 4442"
+      },
+      "lastVisit": "2026-06-21",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-21",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-22",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-070",
+      "patientId": "PO-2026-070",
+      "name": "Hina Akhtar",
+      "age": 59,
+      "gender": "Female",
+      "phone": "+92 305 154 6411",
+      "email": "hina.akhtar9@email.pk",
+      "cnic": "35270-1009453-6",
+      "city": "Gujranwala",
+      "address": "House 79, Block D, Gujranwala",
+      "bloodGroup": "O-",
+      "heightCm": 169,
+      "weightKg": 62,
+      "bmi": 21.7,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Kamran Akhtar",
+        "relation": "Sibling",
+        "phone": "+92 323 194 2361"
+      },
+      "lastVisit": "2026-06-20",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-20",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-21",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-071",
+      "patientId": "PO-2026-071",
+      "name": "Ali Yousaf",
+      "age": 66,
+      "gender": "Male",
+      "phone": "+92 306 155 4330",
+      "email": "ali.yousaf0@email.pk",
+      "cnic": "35271-1009590-7",
+      "city": "Sialkot",
+      "address": "House 80, Block E, Sialkot",
+      "bloodGroup": "AB+",
+      "heightCm": 170,
+      "weightKg": 63,
+      "bmi": 21.8,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Rabia Yousaf",
+        "relation": "Spouse",
+        "phone": "+92 324 195 0280"
+      },
+      "lastVisit": "2026-06-19",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-19",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-20",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-072",
+      "patientId": "PO-2026-072",
+      "name": "Maryam Nawaz",
+      "age": 73,
+      "gender": "Male",
+      "phone": "+92 307 156 2249",
+      "email": "maryam.nawaz1@email.pk",
+      "cnic": "35272-1009727-8",
+      "city": "Bahawalpur",
+      "address": "House 81, Block F, Bahawalpur",
+      "bloodGroup": "AB-",
+      "heightCm": 171,
+      "weightKg": 64,
+      "bmi": 21.9,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Tariq Nawaz",
+        "relation": "Sibling",
+        "phone": "+92 325 195 8199"
+      },
+      "lastVisit": "2026-06-18",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-18",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-19",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-073",
+      "patientId": "PO-2026-073",
+      "name": "Omar Bashir",
+      "age": 8,
+      "gender": "Female",
+      "phone": "+92 308 157 0168",
+      "email": "omar.bashir2@email.pk",
+      "cnic": "35273-1009864-0",
+      "city": "Lahore",
+      "address": "House 82, Block A, Lahore",
+      "bloodGroup": "A+",
+      "heightCm": 172,
+      "weightKg": 65,
+      "bmi": 22,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Amna Bashir",
+        "relation": "Spouse",
+        "phone": "+92 330 196 6118"
+      },
+      "lastVisit": "2026-06-17",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "inactive",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-17",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-18",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-074",
+      "patientId": "PO-2026-074",
+      "name": "Sadia Tahir",
+      "age": 15,
+      "gender": "Male",
+      "phone": "+92 309 157 8087",
+      "email": "sadia.tahir3@email.pk",
+      "cnic": "35274-1010001-1",
+      "city": "Kasur",
+      "address": "House 83, Block B, Kasur",
+      "bloodGroup": "A-",
+      "heightCm": 173,
+      "weightKg": 66,
+      "bmi": 22.1,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Muhammad Tahir",
+        "relation": "Sibling",
+        "phone": "+92 331 197 4037"
+      },
+      "lastVisit": "2026-06-16",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-16",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-17",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-075",
+      "patientId": "PO-2026-075",
+      "name": "Imran Javed",
+      "age": 22,
+      "gender": "Male",
+      "phone": "+92 310 158 6006",
+      "email": "imran.javed4@email.pk",
+      "cnic": "35275-1010138-2",
+      "city": "Sheikhupura",
+      "address": "House 84, Block C, Sheikhupura",
+      "bloodGroup": "B+",
+      "heightCm": 174,
+      "weightKg": 67,
+      "bmi": 22.1,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ahmed Javed",
+        "relation": "Spouse",
+        "phone": "+92 332 198 1956"
+      },
+      "lastVisit": "2026-06-15",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-15",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-16",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-076",
+      "patientId": "PO-2026-076",
+      "name": "Nadia Aslam",
+      "age": 29,
+      "gender": "Female",
+      "phone": "+92 311 159 3925",
+      "email": "nadia.aslam5@email.pk",
+      "cnic": "35276-1010275-3",
+      "city": "Faisalabad",
+      "address": "House 85, Block D, Faisalabad",
+      "bloodGroup": "B-",
+      "heightCm": 175,
+      "weightKg": 68,
+      "bmi": 22.2,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Fatima Aslam",
+        "relation": "Sibling",
+        "phone": "+92 333 198 9875"
+      },
+      "lastVisit": "2026-06-14",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-14",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-15",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-077",
+      "patientId": "PO-2026-077",
+      "name": "Kamran Farooq",
+      "age": 36,
+      "gender": "Male",
+      "phone": "+92 312 160 1844",
+      "email": "kamran.farooq6@email.pk",
+      "cnic": "35277-1010412-4",
+      "city": "Islamabad",
+      "address": "House 86, Block E, Islamabad",
+      "bloodGroup": "O+",
+      "heightCm": 176,
+      "weightKg": 69,
+      "bmi": 22.3,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Ayesha Farooq",
+        "relation": "Spouse",
+        "phone": "+92 334 199 7794"
+      },
+      "lastVisit": "2026-06-13",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-13",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-14",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-078",
+      "patientId": "PO-2026-078",
+      "name": "Rabia Khan",
+      "age": 43,
+      "gender": "Male",
+      "phone": "+92 313 160 9763",
+      "email": "rabia.khan7@email.pk",
+      "cnic": "35278-1010549-5",
+      "city": "Rawalpindi",
+      "address": "House 87, Block F, Rawalpindi",
+      "bloodGroup": "O-",
+      "heightCm": 177,
+      "weightKg": 70,
+      "bmi": 22.3,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hassan Khan",
+        "relation": "Sibling",
+        "phone": "+92 335 200 5713"
+      },
+      "lastVisit": "2026-06-12",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-12",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-13",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-079",
+      "patientId": "PO-2026-079",
+      "name": "Tariq Malik",
+      "age": 50,
+      "gender": "Female",
+      "phone": "+92 314 161 7682",
+      "email": "tariq.malik8@email.pk",
+      "cnic": "35279-1010686-6",
+      "city": "Multan",
+      "address": "House 88, Block A, Multan",
+      "bloodGroup": "AB+",
+      "heightCm": 178,
+      "weightKg": 71,
+      "bmi": 22.4,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Zainab Malik",
+        "relation": "Spouse",
+        "phone": "+92 300 201 3632"
+      },
+      "lastVisit": "2026-06-11",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-11",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-12",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-080",
+      "patientId": "PO-2026-080",
+      "name": "Amna Butt",
+      "age": 57,
+      "gender": "Male",
+      "phone": "+92 315 162 5601",
+      "email": "amna.butt9@email.pk",
+      "cnic": "35280-1010823-7",
+      "city": "Sahiwal",
+      "address": "House 89, Block B, Sahiwal",
+      "bloodGroup": "AB-",
+      "heightCm": 179,
+      "weightKg": 72,
+      "bmi": 22.5,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Usman Butt",
+        "relation": "Sibling",
+        "phone": "+92 301 202 1551"
+      },
+      "lastVisit": "2026-06-10",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-10",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-11",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-081",
+      "patientId": "PO-2026-081",
+      "name": "Muhammad Sheikh",
+      "age": 64,
+      "gender": "Male",
+      "phone": "+92 316 163 3520",
+      "email": "muhammad.sheikh0@email.pk",
+      "cnic": "35281-1010960-8",
+      "city": "Okara",
+      "address": "House 90, Block C, Okara",
+      "bloodGroup": "A+",
+      "heightCm": 180,
+      "weightKg": 73,
+      "bmi": 22.5,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Sana Sheikh",
+        "relation": "Spouse",
+        "phone": "+92 302 202 9470"
+      },
+      "lastVisit": "2026-06-09",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-09",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-05-10",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-082",
+      "patientId": "PO-2026-082",
+      "name": "Ahmed Raza",
+      "age": 71,
+      "gender": "Female",
+      "phone": "+92 317 164 1439",
+      "email": "ahmed.raza1@email.pk",
+      "cnic": "35282-1011097-0",
+      "city": "Gujranwala",
+      "address": "House 91, Block D, Gujranwala",
+      "bloodGroup": "A-",
+      "heightCm": 181,
+      "weightKg": 74,
+      "bmi": 22.6,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Bilal Raza",
+        "relation": "Sibling",
+        "phone": "+92 303 203 7389"
+      },
+      "lastVisit": "2026-06-08",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-06-08",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-05-09",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-083",
+      "patientId": "PO-2026-083",
+      "name": "Fatima Iqbal",
+      "age": 78,
+      "gender": "Male",
+      "phone": "+92 318 164 9358",
+      "email": "fatima.iqbal2@email.pk",
+      "cnic": "35283-1011234-1",
+      "city": "Sialkot",
+      "address": "House 92, Block E, Sialkot",
+      "bloodGroup": "B+",
+      "heightCm": 182,
+      "weightKg": 75,
+      "bmi": 22.6,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hina Iqbal",
+        "relation": "Spouse",
+        "phone": "+92 304 204 5308"
+      },
+      "lastVisit": "2026-06-07",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-07",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-05-08",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-084",
+      "patientId": "PO-2026-084",
+      "name": "Ayesha Hussain",
+      "age": 13,
+      "gender": "Male",
+      "phone": "+92 319 165 7277",
+      "email": "ayesha.hussain3@email.pk",
+      "cnic": "35284-1011371-2",
+      "city": "Bahawalpur",
+      "address": "House 93, Block F, Bahawalpur",
+      "bloodGroup": "B-",
+      "heightCm": 183,
+      "weightKg": 76,
+      "bmi": 22.7,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ali Hussain",
+        "relation": "Sibling",
+        "phone": "+92 305 205 3227"
+      },
+      "lastVisit": "2026-06-06",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-06",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-05-07",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-085",
+      "patientId": "PO-2026-085",
+      "name": "Hassan Abbas",
+      "age": 20,
+      "gender": "Female",
+      "phone": "+92 320 166 5196",
+      "email": "hassan.abbas4@email.pk",
+      "cnic": "35285-1011508-3",
+      "city": "Lahore",
+      "address": "House 94, Block A, Lahore",
+      "bloodGroup": "O+",
+      "heightCm": 184,
+      "weightKg": 77,
+      "bmi": 22.7,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Maryam Abbas",
+        "relation": "Spouse",
+        "phone": "+92 306 206 1146"
+      },
+      "lastVisit": "2026-06-05",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-05",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-05-06",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-086",
+      "patientId": "PO-2026-086",
+      "name": "Zainab Qureshi",
+      "age": 27,
+      "gender": "Male",
+      "phone": "+92 321 167 3115",
+      "email": "zainab.qureshi5@email.pk",
+      "cnic": "35286-1011645-4",
+      "city": "Kasur",
+      "address": "House 95, Block B, Kasur",
+      "bloodGroup": "O-",
+      "heightCm": 185,
+      "weightKg": 78,
+      "bmi": 22.8,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Omar Qureshi",
+        "relation": "Sibling",
+        "phone": "+92 307 206 9065"
+      },
+      "lastVisit": "2026-06-04",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-04",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-05-05",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-087",
+      "patientId": "PO-2026-087",
+      "name": "Usman Chaudhry",
+      "age": 34,
+      "gender": "Male",
+      "phone": "+92 322 168 1034",
+      "email": "usman.chaudhry6@email.pk",
+      "cnic": "35287-1011782-5",
+      "city": "Sheikhupura",
+      "address": "House 96, Block C, Sheikhupura",
+      "bloodGroup": "AB+",
+      "heightCm": 186,
+      "weightKg": 79,
+      "bmi": 22.8,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Sadia Chaudhry",
+        "relation": "Spouse",
+        "phone": "+92 308 207 6984"
+      },
+      "lastVisit": "2026-06-03",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-03",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-05-04",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-08",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-088",
+      "patientId": "PO-2026-088",
+      "name": "Sana Siddiqui",
+      "age": 41,
+      "gender": "Female",
+      "phone": "+92 323 168 8953",
+      "email": "sana.siddiqui7@email.pk",
+      "cnic": "35288-1011919-6",
+      "city": "Faisalabad",
+      "address": "House 97, Block D, Faisalabad",
+      "bloodGroup": "AB-",
+      "heightCm": 187,
+      "weightKg": 80,
+      "bmi": 22.9,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Imran Siddiqui",
+        "relation": "Sibling",
+        "phone": "+92 309 208 4903"
+      },
+      "lastVisit": "2026-06-02",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-06-02",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-05-03",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-09",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-089",
+      "patientId": "PO-2026-089",
+      "name": "Bilal Mirza",
+      "age": 48,
+      "gender": "Male",
+      "phone": "+92 324 169 6872",
+      "email": "bilal.mirza8@email.pk",
+      "cnic": "35289-1012056-7",
+      "city": "Islamabad",
+      "address": "House 98, Block E, Islamabad",
+      "bloodGroup": "A+",
+      "heightCm": 188,
+      "weightKg": 81,
+      "bmi": 22.9,
+      "condition": "Peptic Ulcer Disease",
+      "medicalHistory": [
+        "Peptic Ulcer Disease",
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Nadia Mirza",
+        "relation": "Spouse",
+        "phone": "+92 310 209 2822"
+      },
+      "lastVisit": "2026-06-01",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-06-01",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-05-02",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-10",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-090",
+      "patientId": "PO-2026-090",
+      "name": "Hina Akhtar",
+      "age": 55,
+      "gender": "Male",
+      "phone": "+92 325 170 4791",
+      "email": "hina.akhtar9@email.pk",
+      "cnic": "35201-1012193-8",
+      "city": "Rawalpindi",
+      "address": "House 99, Block F, Rawalpindi",
+      "bloodGroup": "A-",
+      "heightCm": 189,
+      "weightKg": 82,
+      "bmi": 23,
+      "condition": "IBS",
+      "medicalHistory": [
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Kamran Akhtar",
+        "relation": "Sibling",
+        "phone": "+92 311 210 0741"
+      },
+      "lastVisit": "2026-05-31",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-31",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-05-01",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-11",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-091",
+      "patientId": "PO-2026-091",
+      "name": "Ali Yousaf",
+      "age": 62,
+      "gender": "Female",
+      "phone": "+92 330 171 2710",
+      "email": "ali.yousaf0@email.pk",
+      "cnic": "35202-1012330-0",
+      "city": "Multan",
+      "address": "House 10, Block A, Multan",
+      "bloodGroup": "B+",
+      "heightCm": 145,
+      "weightKg": 83,
+      "bmi": 39.5,
+      "condition": "Hepatitis B",
+      "medicalHistory": [
+        "Hepatitis B"
+      ],
+      "diabetes": true,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Rabia Yousaf",
+        "relation": "Spouse",
+        "phone": "+92 312 210 8660"
+      },
+      "lastVisit": "2026-05-30",
+      "hospital": "Hameed Latif Hospital",
+      "hospitalId": "hos-001",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-05-30",
+          "type": "OPD",
+          "hospital": "Hameed Latif Hospital"
+        },
+        {
+          "date": "2026-04-30",
+          "type": "Follow-up",
+          "hospital": "Hameed Latif Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-12",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-092",
+      "patientId": "PO-2026-092",
+      "name": "Maryam Nawaz",
+      "age": 69,
+      "gender": "Male",
+      "phone": "+92 331 172 0629",
+      "email": "maryam.nawaz1@email.pk",
+      "cnic": "35203-1012467-1",
+      "city": "Sahiwal",
+      "address": "House 11, Block B, Sahiwal",
+      "bloodGroup": "B-",
+      "heightCm": 146,
+      "weightKg": 84,
+      "bmi": 39.4,
+      "condition": "Dyslipidemia",
+      "medicalHistory": [
+        "Dyslipidemia"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Tariq Nawaz",
+        "relation": "Sibling",
+        "phone": "+92 313 211 6579"
+      },
+      "lastVisit": "2026-05-29",
+      "hospital": "Mid City Hospital",
+      "hospitalId": "hos-002",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-29",
+          "type": "OPD",
+          "hospital": "Mid City Hospital"
+        },
+        {
+          "date": "2026-04-29",
+          "type": "Follow-up",
+          "hospital": "Mid City Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-13",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-093",
+      "patientId": "PO-2026-093",
+      "name": "Omar Bashir",
+      "age": 76,
+      "gender": "Male",
+      "phone": "+92 332 172 8548",
+      "email": "omar.bashir2@email.pk",
+      "cnic": "35204-1012604-2",
+      "city": "Okara",
+      "address": "House 12, Block C, Okara",
+      "bloodGroup": "O+",
+      "heightCm": 147,
+      "weightKg": 85,
+      "bmi": 39.3,
+      "condition": "Anemia",
+      "medicalHistory": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Amna Bashir",
+        "relation": "Spouse",
+        "phone": "+92 314 212 4498"
+      },
+      "lastVisit": "2026-05-28",
+      "hospital": "Niazi Medical Center",
+      "hospitalId": "hos-003",
+      "status": "active",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-28",
+          "type": "OPD",
+          "hospital": "Niazi Medical Center"
+        },
+        {
+          "date": "2026-04-28",
+          "type": "Follow-up",
+          "hospital": "Niazi Medical Center"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-14",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-094",
+      "patientId": "PO-2026-094",
+      "name": "Sadia Tahir",
+      "age": 11,
+      "gender": "Female",
+      "phone": "+92 333 173 6467",
+      "email": "sadia.tahir3@email.pk",
+      "cnic": "35205-1012741-3",
+      "city": "Gujranwala",
+      "address": "House 13, Block D, Gujranwala",
+      "bloodGroup": "O-",
+      "heightCm": 148,
+      "weightKg": 86,
+      "bmi": 39.3,
+      "condition": "Hypothyroidism",
+      "medicalHistory": [
+        "Hypothyroidism"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Muhammad Tahir",
+        "relation": "Sibling",
+        "phone": "+92 315 213 2417"
+      },
+      "lastVisit": "2026-05-27",
+      "hospital": "Doctors Hospital Lahore",
+      "hospitalId": "hos-004",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-27",
+          "type": "OPD",
+          "hospital": "Doctors Hospital Lahore"
+        },
+        {
+          "date": "2026-04-27",
+          "type": "Follow-up",
+          "hospital": "Doctors Hospital Lahore"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-15",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-095",
+      "patientId": "PO-2026-095",
+      "name": "Imran Javed",
+      "age": 18,
+      "gender": "Male",
+      "phone": "+92 334 174 4386",
+      "email": "imran.javed4@email.pk",
+      "cnic": "35206-1012878-4",
+      "city": "Sialkot",
+      "address": "House 14, Block E, Sialkot",
+      "bloodGroup": "AB+",
+      "heightCm": 149,
+      "weightKg": 87,
+      "bmi": 39.2,
+      "condition": "Obesity",
+      "medicalHistory": [
+        "Obesity"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Ahmed Javed",
+        "relation": "Spouse",
+        "phone": "+92 316 214 0336"
+      },
+      "lastVisit": "2026-05-26",
+      "hospital": "Farooq Hospital",
+      "hospitalId": "hos-005",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-26",
+          "type": "OPD",
+          "hospital": "Farooq Hospital"
+        },
+        {
+          "date": "2026-04-26",
+          "type": "Follow-up",
+          "hospital": "Farooq Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-16",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-096",
+      "patientId": "PO-2026-096",
+      "name": "Nadia Aslam",
+      "age": 25,
+      "gender": "Male",
+      "phone": "+92 335 175 2305",
+      "email": "nadia.aslam5@email.pk",
+      "cnic": "35207-1013015-5",
+      "city": "Bahawalpur",
+      "address": "House 15, Block F, Bahawalpur",
+      "bloodGroup": "AB-",
+      "heightCm": 150,
+      "weightKg": 88,
+      "bmi": 39.1,
+      "condition": "Chronic Kidney Disease Stage 2",
+      "medicalHistory": [
+        "Chronic Kidney Disease Stage 2"
+      ],
+      "diabetes": true,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Fatima Aslam",
+        "relation": "Sibling",
+        "phone": "+92 317 214 8255"
+      },
+      "lastVisit": "2026-05-25",
+      "hospital": "National Hospital",
+      "hospitalId": "hos-006",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-25",
+          "type": "OPD",
+          "hospital": "National Hospital"
+        },
+        {
+          "date": "2026-04-25",
+          "type": "Follow-up",
+          "hospital": "National Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-17",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-097",
+      "patientId": "PO-2026-097",
+      "name": "Kamran Farooq",
+      "age": 32,
+      "gender": "Female",
+      "phone": "+92 300 176 0224",
+      "email": "kamran.farooq6@email.pk",
+      "cnic": "35208-1013152-6",
+      "city": "Lahore",
+      "address": "House 16, Block A, Lahore",
+      "bloodGroup": "A+",
+      "heightCm": 151,
+      "weightKg": 89,
+      "bmi": 39,
+      "condition": "Type 2 Diabetes Mellitus",
+      "medicalHistory": [
+        "Type 2 Diabetes Mellitus",
+        "IBS"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [],
+      "insurance": "EFU Health Insurance",
+      "emergencyContact": {
+        "name": "Ayesha Farooq",
+        "relation": "Spouse",
+        "phone": "+92 318 215 6174"
+      },
+      "lastVisit": "2026-05-24",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "hospitalId": "hos-007",
+      "status": "inactive",
+      "riskLevel": "moderate",
+      "visitHistory": [
+        {
+          "date": "2026-05-24",
+          "type": "OPD",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        },
+        {
+          "date": "2026-04-24",
+          "type": "Follow-up",
+          "hospital": "Shaukat Khanum Memorial Cancer Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-18",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-098",
+      "patientId": "PO-2026-098",
+      "name": "Rabia Khan",
+      "age": 39,
+      "gender": "Male",
+      "phone": "+92 301 176 8143",
+      "email": "rabia.khan7@email.pk",
+      "cnic": "35209-1013289-7",
+      "city": "Kasur",
+      "address": "House 17, Block B, Kasur",
+      "bloodGroup": "A-",
+      "heightCm": 152,
+      "weightKg": 90,
+      "bmi": 39,
+      "condition": "Hypertension",
+      "medicalHistory": [
+        "Hypertension"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Hassan Khan",
+        "relation": "Sibling",
+        "phone": "+92 319 216 4093"
+      },
+      "lastVisit": "2026-05-23",
+      "hospital": "Services Hospital",
+      "hospitalId": "hos-008",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-23",
+          "type": "OPD",
+          "hospital": "Services Hospital"
+        },
+        {
+          "date": "2026-04-23",
+          "type": "Follow-up",
+          "hospital": "Services Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-19",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-099",
+      "patientId": "PO-2026-099",
+      "name": "Tariq Malik",
+      "age": 46,
+      "gender": "Male",
+      "phone": "+92 302 177 6062",
+      "email": "tariq.malik8@email.pk",
+      "cnic": "35210-1013426-8",
+      "city": "Sheikhupura",
+      "address": "House 18, Block C, Sheikhupura",
+      "bloodGroup": "B+",
+      "heightCm": 153,
+      "weightKg": 91,
+      "bmi": 38.9,
+      "condition": "Fatty Liver Disease",
+      "medicalHistory": [
+        "Fatty Liver Disease"
+      ],
+      "diabetes": false,
+      "hypertension": false,
+      "medications": [
+        "Metformin 500mg",
+        "Amlodipine 5mg"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Zainab Malik",
+        "relation": "Spouse",
+        "phone": "+92 320 217 2012"
+      },
+      "lastVisit": "2026-05-22",
+      "hospital": "Jinnah Hospital",
+      "hospitalId": "hos-009",
+      "status": "active",
+      "riskLevel": "low",
+      "visitHistory": [
+        {
+          "date": "2026-05-22",
+          "type": "OPD",
+          "hospital": "Jinnah Hospital"
+        },
+        {
+          "date": "2026-04-22",
+          "type": "Follow-up",
+          "hospital": "Jinnah Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-06",
+        "reason": "Routine review"
+      }
+    },
+    {
+      "id": "pat-100",
+      "patientId": "PO-2026-100",
+      "name": "Amna Butt",
+      "age": 53,
+      "gender": "Female",
+      "phone": "+92 303 178 3981",
+      "email": "amna.butt9@email.pk",
+      "cnic": "35211-1013563-0",
+      "city": "Faisalabad",
+      "address": "House 19, Block D, Faisalabad",
+      "bloodGroup": "B-",
+      "heightCm": 154,
+      "weightKg": 92,
+      "bmi": 38.8,
+      "condition": "GERD",
+      "medicalHistory": [
+        "GERD"
+      ],
+      "diabetes": false,
+      "hypertension": true,
+      "medications": [
+        "Omeprazole 20mg"
+      ],
+      "allergies": [],
+      "insurance": "Self-pay",
+      "emergencyContact": {
+        "name": "Usman Butt",
+        "relation": "Sibling",
+        "phone": "+92 321 217 9931"
+      },
+      "lastVisit": "2026-05-21",
+      "hospital": "Mayo Hospital",
+      "hospitalId": "hos-010",
+      "status": "active",
+      "riskLevel": "high",
+      "visitHistory": [
+        {
+          "date": "2026-05-21",
+          "type": "OPD",
+          "hospital": "Mayo Hospital"
+        },
+        {
+          "date": "2026-04-21",
+          "type": "Follow-up",
+          "hospital": "Mayo Hospital"
+        }
+      ],
+      "followUp": {
+        "date": "2026-07-07",
+        "reason": "Routine review"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "mr-001",
+      "patientName": "Muhammad Sheikh",
+      "patientId": "pat-001",
+      "title": "Diabetes Follow-up Visit",
+      "date": "2026-06-20",
+      "summary": "HbA1c 8.2%. Discussed diet adherence and medication adjustment. Plan: increase Metformin, review in 4 weeks.",
+      "hospital": "Hameed Latif Hospital",
+      "status": "active"
+    },
+    {
+      "id": "mr-002",
+      "patientName": "Ahmed Malik",
+      "patientId": "pat-002",
+      "title": "GERD Initial Consultation",
+      "date": "2026-06-18",
+      "summary": "6-month history of epigastric pain. Started PPI therapy. Upper GI endoscopy planned if no improvement.",
+      "hospital": "Mid City Hospital",
+      "status": "active"
+    }
+  ]
+}

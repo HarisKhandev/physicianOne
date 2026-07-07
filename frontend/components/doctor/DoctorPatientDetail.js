@@ -1,0 +1,1 @@
+export { DoctorPatientDetail } from './DoctorPatientsViews';

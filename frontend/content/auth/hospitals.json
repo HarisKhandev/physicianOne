@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hos-001",
+    "name": "Hameed Latif Hospital",
+    "clinics": [
+      {
+        "id": "hos-001-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-001-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-001-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-002",
+    "name": "Mid City Hospital",
+    "clinics": [
+      {
+        "id": "hos-002-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-002-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-002-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-003",
+    "name": "Niazi Medical Center",
+    "clinics": [
+      {
+        "id": "hos-003-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-003-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-003-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-004",
+    "name": "Doctors Hospital Lahore",
+    "clinics": [
+      {
+        "id": "hos-004-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-004-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-004-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-005",
+    "name": "Farooq Hospital",
+    "clinics": [
+      {
+        "id": "hos-005-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-005-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-005-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-006",
+    "name": "National Hospital",
+    "clinics": [
+      {
+        "id": "hos-006-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-006-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-006-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-007",
+    "name": "Shaukat Khanum Memorial Cancer Hospital",
+    "clinics": [
+      {
+        "id": "hos-007-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-007-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-007-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-008",
+    "name": "Services Hospital",
+    "clinics": [
+      {
+        "id": "hos-008-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-008-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-008-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-009",
+    "name": "Jinnah Hospital",
+    "clinics": [
+      {
+        "id": "hos-009-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-009-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-009-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  },
+  {
+    "id": "hos-010",
+    "name": "Mayo Hospital",
+    "clinics": [
+      {
+        "id": "hos-010-c1",
+        "name": "Internal Medicine OPD"
+      },
+      {
+        "id": "hos-010-c2",
+        "name": "Diabetes Clinic"
+      },
+      {
+        "id": "hos-010-c3",
+        "name": "Gastroenterology Clinic"
+      }
+    ]
+  }
+]

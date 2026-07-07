@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "id": "task-001",
+      "title": "Review HbA1c for Ahmed Raza",
+      "priority": "high",
+      "dueDate": "2026-06-29",
+      "status": "completed",
+      "category": "clinical"
+    },
+    {
+      "id": "task-002",
+      "title": "Approve student assignment batch",
+      "priority": "medium",
+      "dueDate": "2026-06-30",
+      "status": "pending",
+      "category": "education"
+    },
+    {
+      "id": "task-003",
+      "title": "Update Shaukat Khanum OPD schedule",
+      "priority": "low",
+      "dueDate": "2026-07-01",
+      "status": "pending",
+      "category": "scheduling"
+    },
+    {
+      "id": "task-004",
+      "title": "Respond to patient WhatsApp query",
+      "priority": "high",
+      "dueDate": "2026-07-02",
+      "status": "in-progress",
+      "category": "communication"
+    },
+    {
+      "id": "task-005",
+      "title": "Prepare Diabetes lecture slides",
+      "priority": "medium",
+      "dueDate": "2026-07-03",
+      "status": "completed",
+      "category": "clinical"
+    },
+    {
+      "id": "task-006",
+      "title": "Sign off lab reports — batch 12",
+      "priority": "low",
+      "dueDate": "2026-06-29",
+      "status": "pending",
+      "category": "education"
+    },
+    {
+      "id": "task-007",
+      "title": "Follow-up call — Maryam Nawaz",
+      "priority": "high",
+      "dueDate": "2026-06-30",
+      "status": "in-progress",
+      "category": "scheduling"
+    },
+    {
+      "id": "task-008",
+      "title": "Review broadcast template",
+      "priority": "medium",
+      "dueDate": "2026-07-01",
+      "status": "pending",
+      "category": "communication"
+    },
+    {
+      "id": "task-009",
+      "title": "MCQ bank quality check",
+      "priority": "low",
+      "dueDate": "2026-07-02",
+      "status": "completed",
+      "category": "clinical"
+    },
+    {
+      "id": "task-010",
+      "title": "Update PhysicianOne clinic fees",
+      "priority": "high",
+      "dueDate": "2026-07-03",
+      "status": "in-progress",
+      "category": "education"
+    },
+    {
+      "id": "task-011",
+      "title": "Coordinate with Mid City admin",
+      "priority": "medium",
+      "dueDate": "2026-06-29",
+      "status": "pending",
+      "category": "scheduling"
+    },
+    {
+      "id": "task-012",
+      "title": "Student mentorship session",
+      "priority": "low",
+      "dueDate": "2026-06-30",
+      "status": "pending",
+      "category": "communication"
+    },
+    {
+      "id": "task-013",
+      "title": "Publish gastroenterology article",
+      "priority": "high",
+      "dueDate": "2026-07-01",
+      "status": "completed",
+      "category": "clinical"
+    },
+    {
+      "id": "task-014",
+      "title": "Audit prescription templates",
+      "priority": "medium",
+      "dueDate": "2026-07-02",
+      "status": "pending",
+      "category": "education"
+    },
+    {
+      "id": "task-015",
+      "title": "Monthly analytics review",
+      "priority": "low",
+      "dueDate": "2026-07-03",
+      "status": "pending",
+      "category": "scheduling"
+    }
+  ]
+}

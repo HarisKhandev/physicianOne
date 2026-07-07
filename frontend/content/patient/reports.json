@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "id": "rep-001",
+      "title": "HbA1c",
+      "date": "2026-06-24",
+      "type": "Lab",
+      "hospital": "Hameed Latif Hospital",
+      "size": "120 KB",
+      "results": "7.2%",
+      "referenceRange": "4.0–5.6%",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-002",
+      "title": "CBC",
+      "date": "2026-06-06",
+      "type": "Lab",
+      "hospital": "Mid City Hospital",
+      "size": "165 KB",
+      "results": "Hb 12.8 g/dL",
+      "referenceRange": "12–16 g/dL",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-003",
+      "title": "LFT",
+      "date": "2026-05-19",
+      "type": "Lab",
+      "hospital": "Niazi Medical Center",
+      "size": "210 KB",
+      "results": "ALT 42 U/L",
+      "referenceRange": "< 40 U/L",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-004",
+      "title": "RFT",
+      "date": "2026-05-01",
+      "type": "Lab",
+      "hospital": "Doctors Hospital Lahore",
+      "size": "255 KB",
+      "results": "Creatinine 0.9 mg/dL",
+      "referenceRange": "0.7–1.2 mg/dL",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-005",
+      "title": "Lipid Profile",
+      "date": "2026-04-13",
+      "type": "Lab",
+      "hospital": "Farooq Hospital",
+      "size": "300 KB",
+      "results": "LDL 118 mg/dL",
+      "referenceRange": "< 100 mg/dL",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-006",
+      "title": "FBS",
+      "date": "2026-03-26",
+      "type": "Lab",
+      "hospital": "National Hospital",
+      "size": "345 KB",
+      "results": "142 mg/dL",
+      "referenceRange": "70–100 mg/dL",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-007",
+      "title": "RBS",
+      "date": "2026-03-08",
+      "type": "Lab",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "size": "390 KB",
+      "results": "198 mg/dL",
+      "referenceRange": "< 140 mg/dL",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-008",
+      "title": "Abdominal Ultrasound",
+      "date": "2026-02-18",
+      "type": "Imaging",
+      "hospital": "Services Hospital",
+      "size": "435 KB",
+      "results": "Grade I fatty liver",
+      "referenceRange": "—",
+      "orderedBy": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "rep-009",
+      "title": "Upper GI Endoscopy",
+      "date": "2026-01-31",
+      "type": "Procedure",
+      "hospital": "Jinnah Hospital",
+      "size": "480 KB",
+      "results": "Mild antral gastritis",
+      "referenceRange": "—",
+      "orderedBy": "Dr. Mohsin Masud"
+    }
+  ]
+}

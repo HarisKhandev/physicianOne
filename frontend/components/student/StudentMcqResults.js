@@ -1,0 +1,1 @@
+export { StudentMcqResults } from './StudentViews';

@@ -1,0 +1,132 @@
+{
+  "total": 250,
+  "items": [
+    {
+      "id": "mcq-001",
+      "question": "Diagnostic criterion for diabetes (fasting plasma glucose)?",
+      "options": [
+        "≥ 100 mg/dL",
+        "≥ 126 mg/dL",
+        "≥ 140 mg/dL",
+        "≥ 160 mg/dL"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Diabetes Mellitus practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Diabetes Mellitus",
+      "category": "Diabetes Mellitus",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-002",
+      "question": "First-line oral agent for type 2 diabetes without contraindication?",
+      "options": [
+        "Glimepiride",
+        "Metformin",
+        "Pioglitazone",
+        "Sitagliptin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Diabetes Mellitus practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Diabetes Mellitus",
+      "category": "Diabetes Mellitus",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-003",
+      "question": "Target HbA1c for most non-pregnant adults?",
+      "options": [
+        "< 5.5%",
+        "< 6.0%",
+        "< 7.0%",
+        "< 8.5%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Diabetes Mellitus practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Diabetes Mellitus",
+      "category": "Diabetes Mellitus",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-004",
+      "question": "Most common acute complication of uncontrolled diabetes?",
+      "options": [
+        "DKA",
+        "HHS",
+        "Hypoglycemia",
+        "Lactic acidosis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Diabetes Mellitus practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Diabetes Mellitus",
+      "category": "Diabetes Mellitus",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-005",
+      "question": "Diabetic nephropathy earliest detectable sign?",
+      "options": [
+        "Proteinuria",
+        "Elevated creatinine",
+        "Microalbuminuria",
+        "Hypertension"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Diabetes Mellitus practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Diabetes Mellitus",
+      "category": "Diabetes Mellitus",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    }
+  ],
+  "results": [
+    {
+      "id": "res-001",
+      "exam": "Diabetes Module Assessment",
+      "score": 38,
+      "total": 42,
+      "date": "2026-06-18",
+      "passed": true
+    },
+    {
+      "id": "res-002",
+      "exam": "Gastroenterology Practice Quiz",
+      "score": 36,
+      "total": 42,
+      "date": "2026-06-10",
+      "passed": true
+    },
+    {
+      "id": "res-003",
+      "exam": "Internal Medicine Midterm",
+      "score": 35,
+      "total": 42,
+      "date": "2026-05-22",
+      "passed": true
+    },
+    {
+      "id": "res-004",
+      "exam": "Emergency Medicine Timed Exam",
+      "score": 34,
+      "total": 40,
+      "date": "2026-05-08",
+      "passed": true
+    },
+    {
+      "id": "res-005",
+      "exam": "Hypertension Guidelines Quiz",
+      "score": 40,
+      "total": 42,
+      "date": "2026-04-28",
+      "passed": true
+    }
+  ]
+}

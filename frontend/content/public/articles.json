@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "art1",
+      "slug": "diabetic-neuropathy-screening",
+      "title": "Diabetic Neuropathy Screening: What Every GP Should Know",
+      "excerpt": "Insights from Dr. Masud's research on knowledge, attitudes, and screening practices among general practitioners in Pakistan.",
+      "category": "Diabetology",
+      "publishedAt": "2026-05-15",
+      "readTime": "6 min",
+      "image": { "src": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=500&fit=crop", "alt": "Diabetes and neuropathy awareness" },
+      "author": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "art2",
+      "slug": "gerd-and-dental-erosions",
+      "title": "GERD and Dental Erosions: A Clinical Connection",
+      "excerpt": "How gastroesophageal reflux disease can manifest beyond the gut — lessons from clinical research and endoscopy practice.",
+      "category": "Gastroenterology",
+      "publishedAt": "2026-04-28",
+      "readTime": "5 min",
+      "image": { "src": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=500&fit=crop", "alt": "GERD clinical care" },
+      "author": "Dr. Mohsin Masud"
+    },
+    {
+      "id": "art3",
+      "slug": "ai-in-medical-education",
+      "title": "AI in Medical Education: Opportunities for Pakistani Medical Colleges",
+      "excerpt": "How artificial intelligence is transforming teaching, assessment, and research — a perspective from an Associate Professor of Medicine.",
+      "category": "Medical Education",
+      "publishedAt": "2026-03-12",
+      "readTime": "7 min",
+      "image": { "src": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=800&h=500&fit=crop", "alt": "Medical education and technology" },
+      "author": "Dr. Mohsin Masud"
+    }
+  ]
+}

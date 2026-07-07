@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "vid-001",
+      "title": "Understanding Type 2 Diabetes — Patient Guide",
+      "category": "Patient Education",
+      "duration": "12:30",
+      "url": "https://www.youtube.com/watch?v=placeholder",
+      "views": 1240,
+      "status": "published"
+    },
+    {
+      "id": "vid-002",
+      "title": "Healthy Ramadan Fasting for Diabetics",
+      "category": "Patient Education",
+      "duration": "18:45",
+      "url": "https://www.youtube.com/watch?v=placeholder",
+      "views": 890,
+      "status": "published"
+    },
+    {
+      "id": "vid-003",
+      "title": "GERD — When to See a Gastroenterologist",
+      "category": "Patient Education",
+      "duration": "9:15",
+      "url": "",
+      "views": 0,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,1048 @@
+{
+  "items": [
+    {
+      "id": "ar-hos-001-monday",
+      "hospitalId": "hos-001",
+      "dayOfWeek": "monday",
+      "label": "Monday — Hameed Latif Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-001-tuesday",
+      "hospitalId": "hos-001",
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday — Hameed Latif Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-001-wednesday",
+      "hospitalId": "hos-001",
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday — Hameed Latif Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-001-thursday",
+      "hospitalId": "hos-001",
+      "dayOfWeek": "thursday",
+      "label": "Thursday — Hameed Latif Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-001-friday",
+      "hospitalId": "hos-001",
+      "dayOfWeek": "friday",
+      "label": "Friday — Hameed Latif Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-monday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "monday",
+      "label": "Monday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-tuesday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-wednesday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-thursday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "thursday",
+      "label": "Thursday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-friday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "friday",
+      "label": "Friday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-002-saturday",
+      "hospitalId": "hos-002",
+      "dayOfWeek": "saturday",
+      "label": "Saturday — Mid City Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-003-monday",
+      "hospitalId": "hos-003",
+      "dayOfWeek": "monday",
+      "label": "Monday — Niazi Medical Center",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-003-tuesday",
+      "hospitalId": "hos-003",
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday — Niazi Medical Center",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-003-wednesday",
+      "hospitalId": "hos-003",
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday — Niazi Medical Center",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-003-thursday",
+      "hospitalId": "hos-003",
+      "dayOfWeek": "thursday",
+      "label": "Thursday — Niazi Medical Center",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-003-friday",
+      "hospitalId": "hos-003",
+      "dayOfWeek": "friday",
+      "label": "Friday — Niazi Medical Center",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-monday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "monday",
+      "label": "Monday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-tuesday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-wednesday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-thursday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "thursday",
+      "label": "Thursday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-friday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "friday",
+      "label": "Friday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-004-saturday",
+      "hospitalId": "hos-004",
+      "dayOfWeek": "saturday",
+      "label": "Saturday — Doctors Hospital Lahore",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-005-monday",
+      "hospitalId": "hos-005",
+      "dayOfWeek": "monday",
+      "label": "Monday — Farooq Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-005-tuesday",
+      "hospitalId": "hos-005",
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday — Farooq Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-005-wednesday",
+      "hospitalId": "hos-005",
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday — Farooq Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-005-thursday",
+      "hospitalId": "hos-005",
+      "dayOfWeek": "thursday",
+      "label": "Thursday — Farooq Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": null,
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    },
+    {
+      "id": "ar-hos-005-friday",
+      "hospitalId": "hos-005",
+      "dayOfWeek": "friday",
+      "label": "Friday — Farooq Hospital",
+      "isActive": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30"
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "breaks": [
+        {
+          "type": "prayer",
+          "start": "12:30",
+          "end": "13:00",
+          "label": "Zuhr Prayer Break"
+        },
+        {
+          "type": "lunch",
+          "start": "13:00",
+          "end": "14:00",
+          "label": "Lunch Break"
+        }
+      ],
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatientsPerSession": 12,
+      "maxPatientsPerDay": 24,
+      "emergencySlotsReserved": 2,
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-003",
+        "ct-004"
+      ]
+    }
+  ]
+}

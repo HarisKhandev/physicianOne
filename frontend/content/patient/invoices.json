@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "inv-001",
+      "number": "INV-2026-0847",
+      "date": "2026-06-20",
+      "description": "Internal Medicine Consultation",
+      "amount": 3500,
+      "currency": "PKR",
+      "status": "paid",
+      "hospital": "Hameed Latif Hospital"
+    },
+    {
+      "id": "inv-002",
+      "number": "INV-2026-0723",
+      "date": "2026-05-15",
+      "description": "Follow-up Visit",
+      "amount": 2500,
+      "currency": "PKR",
+      "status": "paid",
+      "hospital": "Mid City Hospital"
+    },
+    {
+      "id": "inv-003",
+      "number": "INV-2026-0591",
+      "date": "2026-04-10",
+      "description": "Initial Consultation + Labs",
+      "amount": 8500,
+      "currency": "PKR",
+      "status": "paid",
+      "hospital": "Doctors Hospital Lahore"
+    },
+    {
+      "id": "inv-004",
+      "number": "INV-2026-0412",
+      "date": "2026-03-22",
+      "description": "Endoscopy Procedure",
+      "amount": 15000,
+      "currency": "PKR",
+      "status": "pending",
+      "hospital": "Farooq Hospital"
+    },
+    {
+      "id": "inv-005",
+      "number": "INV-2026-0318",
+      "date": "2026-02-14",
+      "description": "Diabetes Package",
+      "amount": 6200,
+      "currency": "PKR",
+      "status": "paid",
+      "hospital": "Niazi Medical Center"
+    },
+    {
+      "id": "inv-006",
+      "number": "INV-2026-0205",
+      "date": "2026-01-08",
+      "description": "Teleconsultation",
+      "amount": 2000,
+      "currency": "PKR",
+      "status": "paid",
+      "hospital": "PhysicianOne Clinic"
+    }
+  ]
+}

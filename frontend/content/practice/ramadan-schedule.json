@@ -1,0 +1,21 @@
+{
+  "year": 2026,
+  "startDate": "2026-02-18",
+  "endDate": "2026-03-19",
+  "adjustedHours": {
+    "morningSession": {
+      "start": "09:00",
+      "end": "12:00"
+    },
+    "eveningSession": {
+      "start": "20:30",
+      "end": "22:30"
+    },
+    "prayerBreak": {
+      "start": "12:00",
+      "end": "12:30"
+    },
+    "noLunchBreak": true
+  },
+  "notes": "Ramadan adjusted schedule — evening clinics after Iftar."
+}

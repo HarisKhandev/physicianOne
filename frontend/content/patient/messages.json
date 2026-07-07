@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "msg-001",
+      "from": "Dr. Mohsin Masud",
+      "subject": "Follow-up reminder",
+      "preview": "Please bring your latest HbA1c report for Monday appointment.",
+      "date": "2026-06-28",
+      "read": false
+    },
+    {
+      "id": "msg-002",
+      "from": "Hameed Latif Hospital Reception",
+      "subject": "Appointment confirmed",
+      "preview": "Your appointment on July 5 at 10:00 AM is confirmed.",
+      "date": "2026-06-25",
+      "read": true
+    },
+    {
+      "id": "msg-003",
+      "from": "Dr. Mohsin Masud",
+      "subject": "Prescription update",
+      "preview": "Metformin dose adjusted. Please review updated prescription.",
+      "date": "2026-06-20",
+      "read": true
+    },
+    {
+      "id": "msg-004",
+      "from": "PhysicianOne Support",
+      "subject": "Lab report uploaded",
+      "preview": "Your Lipid Profile report is now available in the portal.",
+      "date": "2026-06-18",
+      "read": true
+    },
+    {
+      "id": "msg-005",
+      "from": "Dr. Mohsin Masud",
+      "subject": "Ramadan health advisory",
+      "preview": "Guidelines for diabetes management during fasting.",
+      "date": "2026-03-01",
+      "read": true
+    }
+  ]
+}

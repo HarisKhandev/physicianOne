@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "g0", "title": "Dr. Mohsin Masud", "category": "Physician", "image": { "src": "/images/dr-mohsin-masud.jpg", "alt": "Dr. Mohsin Masud, Consultant Physician" } },
+    { "id": "g1", "title": "PhysicianOne Clinic — Gulberg", "category": "Facilities", "image": { "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop", "alt": "PhysicianOne Clinic" } },
+    { "id": "g2", "title": "Medical Education Lecture", "category": "Education", "image": { "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop", "alt": "Medical lecture" } },
+    { "id": "g3", "title": "Community Diabetes Camp — Lahore", "category": "Outreach", "image": { "src": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=600&h=400&fit=crop", "alt": "Diabetes screening camp" } },
+    { "id": "g4", "title": "Hospital OPD — Hameed Latif", "category": "Hospitals", "image": { "src": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop", "alt": "Hospital OPD" } },
+    { "id": "g5", "title": "Student Training Session", "category": "Education", "image": { "src": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&h=400&fit=crop", "alt": "Student training" } },
+    { "id": "g6", "title": "Doctors Hospital Lahore", "category": "Hospitals", "image": { "src": "https://images.unsplash.com/photo-1666214280557-f1b7372ebd5f?w=600&h=400&fit=crop", "alt": "Doctors Hospital" } }
+  ]
+}

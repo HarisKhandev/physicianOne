@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "id": "ct-001",
+      "name": "Physical Consultation",
+      "slug": "physical",
+      "duration": 20,
+      "buffer": 5,
+      "fee": 3500,
+      "color": "#3b82f6",
+      "mode": "clinic",
+      "prepInstructions": "Bring previous reports and CNIC."
+    },
+    {
+      "id": "ct-002",
+      "name": "Online Consultation",
+      "slug": "online",
+      "duration": 15,
+      "buffer": 5,
+      "fee": 2500,
+      "color": "#8b5cf6",
+      "mode": "online",
+      "prepInstructions": "Stable internet required. Join 5 min early."
+    },
+    {
+      "id": "ct-003",
+      "name": "Video Consultation",
+      "slug": "video",
+      "duration": 20,
+      "buffer": 5,
+      "fee": 3000,
+      "color": "#06b6d4",
+      "mode": "video",
+      "prepInstructions": "Camera and microphone required."
+    },
+    {
+      "id": "ct-004",
+      "name": "Diabetes Clinic",
+      "slug": "diabetes",
+      "duration": 30,
+      "buffer": 10,
+      "fee": 4000,
+      "color": "#f59e0b",
+      "mode": "clinic",
+      "prepInstructions": "Fasting blood sugar if advised."
+    },
+    {
+      "id": "ct-005",
+      "name": "Gastroenterology",
+      "slug": "gastro",
+      "duration": 25,
+      "buffer": 5,
+      "fee": 3800,
+      "color": "#10b981",
+      "mode": "clinic",
+      "prepInstructions": "Bring endoscopy reports if any."
+    },
+    {
+      "id": "ct-006",
+      "name": "Follow-up Visit",
+      "slug": "follow-up",
+      "duration": 15,
+      "buffer": 5,
+      "fee": 2000,
+      "color": "#6366f1",
+      "mode": "clinic",
+      "prepInstructions": "Bring medication list."
+    },
+    {
+      "id": "ct-007",
+      "name": "Emergency Consultation",
+      "slug": "emergency",
+      "duration": 15,
+      "buffer": 0,
+      "fee": 5000,
+      "color": "#ef4444",
+      "mode": "emergency",
+      "prepInstructions": "Emergency slots — limited availability."
+    },
+    {
+      "id": "ct-008",
+      "name": "Corporate Health Check",
+      "slug": "corporate",
+      "duration": 45,
+      "buffer": 15,
+      "fee": 6000,
+      "color": "#64748b",
+      "mode": "clinic",
+      "prepInstructions": "Corporate ID and prior lab work."
+    }
+  ]
+}

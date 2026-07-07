@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "dept-001",
+      "name": "Internal Medicine",
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-004"
+      ],
+      "head": "Dr. Mohsin Masud",
+      "status": "active"
+    },
+    {
+      "id": "dept-002",
+      "name": "Diabetology",
+      "hospitalIds": [
+        "hos-001",
+        "hos-003"
+      ],
+      "head": "Dr. Mohsin Masud",
+      "status": "active"
+    },
+    {
+      "id": "dept-003",
+      "name": "Gastroenterology",
+      "hospitalIds": [
+        "hos-002",
+        "hos-004"
+      ],
+      "head": "Dr. Mohsin Masud",
+      "status": "active"
+    },
+    {
+      "id": "dept-004",
+      "name": "General OPD",
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-003",
+        "hos-004",
+        "hos-005"
+      ],
+      "head": "OPD Coordinator",
+      "status": "active"
+    }
+  ]
+}

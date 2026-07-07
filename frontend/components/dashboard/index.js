@@ -1,0 +1,9 @@
+export { Sidebar } from './Sidebar';
+export { Topbar } from './Topbar';
+export { QuickSearch } from './QuickSearch';
+export { Notifications } from './Notifications';
+export { ProfileMenu } from './ProfileMenu';
+export { WorkspaceSwitcher } from './WorkspaceSwitcher';
+export { ThemeSwitch } from './ThemeSwitch';
+export { GlobalSearch } from './GlobalSearch';
+export { CommandPalette } from './CommandPalette';

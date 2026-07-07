@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "cert-001",
+      "title": "Emergency Medicine Essentials",
+      "date": "2026-05-20",
+      "courseId": "crs-004",
+      "credentialId": "PO-CERT-2026-0041"
+    },
+    {
+      "id": "cert-002",
+      "title": "Diabetes Clinical Workshop",
+      "date": "2026-04-15",
+      "courseId": "crs-002",
+      "credentialId": "PO-CERT-2026-0038"
+    },
+    {
+      "id": "cert-003",
+      "title": "MCQ Excellence Award — Q1 2026",
+      "date": "2026-03-30",
+      "courseId": "crs-001",
+      "credentialId": "PO-CERT-2026-0035"
+    }
+  ]
+}

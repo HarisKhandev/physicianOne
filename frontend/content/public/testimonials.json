@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "t1",
+      "name": "Fatima Hassan",
+      "location": "Lahore",
+      "rating": 5,
+      "text": "Dr. Mohsin Masud helped control my father's diabetes when other doctors could not. His clear explanations in Urdu and English gave our family confidence during a difficult time.",
+      "image": { "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop", "alt": "Patient testimonial from Fatima Hassan" }
+    },
+    {
+      "id": "t2",
+      "name": "Ahmed Raza",
+      "location": "Faisalabad",
+      "rating": 5,
+      "text": "After years of uncontrolled blood pressure and fatty liver, Dr. Masud's preventive approach transformed my health. Practical advice, no unnecessary tests, and genuine care.",
+      "image": { "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop", "alt": "Patient testimonial from Ahmed Raza" }
+    },
+    {
+      "id": "t3",
+      "name": "Ayesha Malik",
+      "location": "Islamabad",
+      "rating": 5,
+      "text": "My GERD symptoms improved within weeks under Dr. Mohsin's treatment. His gastroenterology expertise and clear explanations made a real difference.",
+      "image": { "src": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop", "alt": "Patient testimonial from Ayesha Malik" }
+    },
+    {
+      "id": "t4",
+      "name": "Usman Sheikh",
+      "location": "Multan",
+      "rating": 4,
+      "text": "Excellent diabetologist. The teleconsultation option saved me travel from Multan for follow-ups. Highly recommend PhysicianOne.",
+      "image": { "src": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop", "alt": "Patient testimonial from Usman Sheikh" }
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "items": [
+    {
+      "id": "mcq-169",
+      "question": "Normal resting heart rate range?",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-170",
+      "question": "STEMI management priority?",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-171",
+      "question": "Atrial fibrillation increases risk of?",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-172",
+      "question": "JVP reflects pressure in?",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-173",
+      "question": "First heart sound (S1) corresponds to?",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-174",
+      "question": "Normal resting heart rate range? (Case 2)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-175",
+      "question": "STEMI management priority? (Case 2)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-176",
+      "question": "Atrial fibrillation increases risk of? (Case 2)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-177",
+      "question": "JVP reflects pressure in? (Case 2)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-178",
+      "question": "First heart sound (S1) corresponds to? (Case 2)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-179",
+      "question": "Normal resting heart rate range? (Case 3)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-180",
+      "question": "STEMI management priority? (Case 3)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-181",
+      "question": "Atrial fibrillation increases risk of? (Case 3)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-182",
+      "question": "JVP reflects pressure in? (Case 3)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-183",
+      "question": "First heart sound (S1) corresponds to? (Case 3)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-184",
+      "question": "Normal resting heart rate range? (Case 4)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-185",
+      "question": "STEMI management priority? (Case 4)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-186",
+      "question": "Atrial fibrillation increases risk of? (Case 4)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-187",
+      "question": "JVP reflects pressure in? (Case 4)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-188",
+      "question": "First heart sound (S1) corresponds to? (Case 4)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-189",
+      "question": "Normal resting heart rate range? (Case 5)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-190",
+      "question": "STEMI management priority? (Case 5)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-191",
+      "question": "Atrial fibrillation increases risk of? (Case 5)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-192",
+      "question": "JVP reflects pressure in? (Case 5)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-193",
+      "question": "First heart sound (S1) corresponds to? (Case 5)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-194",
+      "question": "Normal resting heart rate range? (Case 6)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-195",
+      "question": "STEMI management priority? (Case 6)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-196",
+      "question": "Atrial fibrillation increases risk of? (Case 6)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-197",
+      "question": "JVP reflects pressure in? (Case 6)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-198",
+      "question": "First heart sound (S1) corresponds to? (Case 6)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-199",
+      "question": "Normal resting heart rate range? (Case 7)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-200",
+      "question": "STEMI management priority? (Case 7)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-201",
+      "question": "Atrial fibrillation increases risk of? (Case 7)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-202",
+      "question": "JVP reflects pressure in? (Case 7)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-203",
+      "question": "First heart sound (S1) corresponds to? (Case 7)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-204",
+      "question": "Normal resting heart rate range? (Case 8)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-205",
+      "question": "STEMI management priority? (Case 8)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-206",
+      "question": "Atrial fibrillation increases risk of? (Case 8)",
+      "options": [
+        "Seizure",
+        "Stroke",
+        "Pancreatitis",
+        "Cirrhosis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-207",
+      "question": "JVP reflects pressure in? (Case 8)",
+      "options": [
+        "Pulmonary artery",
+        "Right atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-208",
+      "question": "First heart sound (S1) corresponds to? (Case 8)",
+      "options": [
+        "Aortic valve closure",
+        "Mitral/tricuspid closure",
+        "Pulmonary closure",
+        "Ventricular filling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-209",
+      "question": "Normal resting heart rate range? (Case 9)",
+      "options": [
+        "40-60",
+        "60-100",
+        "100-120",
+        "120-140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-210",
+      "question": "STEMI management priority? (Case 9)",
+      "options": [
+        "Oral beta-blocker",
+        "Reperfusion therapy",
+        "Diuretics",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Cardiology Basics practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Cardiology Basics",
+      "category": "Cardiology Basics",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    }
+  ]
+}

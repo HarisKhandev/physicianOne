@@ -1,0 +1,5 @@
+import { PracticeWaitingList } from '@/components/practice';
+
+export default function Page() {
+  return <PracticeWaitingList  />;
+}

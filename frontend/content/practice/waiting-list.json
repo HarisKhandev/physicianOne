@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "wl-001",
+      "patientId": "pat-015",
+      "patientName": "Ahmed Malik",
+      "phone": "+92 300 215 4890",
+      "hospitalId": "hos-001",
+      "consultationTypeId": "ct-001",
+      "preferredDate": "2026-07-02",
+      "priority": 1,
+      "status": "waiting",
+      "addedAt": "2026-06-28T10:00:00+05:00"
+    },
+    {
+      "id": "wl-002",
+      "patientId": "pat-022",
+      "patientName": "Fatima Khan",
+      "phone": "+92 301 882 3341",
+      "hospitalId": "hos-001",
+      "consultationTypeId": "ct-004",
+      "preferredDate": "2026-07-02",
+      "priority": 2,
+      "status": "waiting",
+      "addedAt": "2026-06-28T14:30:00+05:00"
+    },
+    {
+      "id": "wl-003",
+      "patientId": "pat-031",
+      "patientName": "Hassan Raza",
+      "phone": "+92 302 991 2200",
+      "hospitalId": "hos-002",
+      "consultationTypeId": "ct-006",
+      "preferredDate": "2026-07-04",
+      "priority": 1,
+      "status": "waiting",
+      "addedAt": "2026-06-29T09:00:00+05:00"
+    }
+  ]
+}

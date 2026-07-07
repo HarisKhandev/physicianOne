@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "nr-001",
+      "event": "appointment_booked",
+      "channels": [
+        "whatsapp",
+        "email",
+        "in_app"
+      ],
+      "timing": "immediate",
+      "enabled": true
+    },
+    {
+      "id": "nr-002",
+      "event": "appointment_reminder",
+      "channels": [
+        "whatsapp",
+        "sms"
+      ],
+      "timing": "24h_before",
+      "enabled": true
+    },
+    {
+      "id": "nr-003",
+      "event": "appointment_cancelled",
+      "channels": [
+        "whatsapp",
+        "in_app"
+      ],
+      "timing": "immediate",
+      "enabled": true
+    },
+    {
+      "id": "nr-004",
+      "event": "follow_up_due",
+      "channels": [
+        "whatsapp"
+      ],
+      "timing": "7d_after_visit",
+      "enabled": true
+    }
+  ]
+}

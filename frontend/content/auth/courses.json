@@ -1,0 +1,22 @@
+[
+  {
+    "id": "course-1",
+    "name": "Clinical Medicine Foundations",
+    "description": "Core clinical skills and patient assessment"
+  },
+  {
+    "id": "course-2",
+    "name": "Advanced Cardiology",
+    "description": "In-depth study of cardiovascular medicine"
+  },
+  {
+    "id": "course-3",
+    "name": "Medical Research Methods",
+    "description": "Research design, ethics, and biostatistics"
+  },
+  {
+    "id": "course-4",
+    "name": "Community Health Practice",
+    "description": "Public health and community outreach"
+  }
+]

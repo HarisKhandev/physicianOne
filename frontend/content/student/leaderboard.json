@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "rank": 1,
+      "name": "Fatima Iqbal",
+      "score": 3200,
+      "coursesCompleted": 2,
+      "avatar": "FI"
+    },
+    {
+      "rank": 2,
+      "name": "Ayesha Hussain",
+      "score": 3167,
+      "coursesCompleted": 3,
+      "avatar": "AH"
+    },
+    {
+      "rank": 3,
+      "name": "Hassan Abbas",
+      "score": 3134,
+      "coursesCompleted": 4,
+      "avatar": "HA"
+    },
+    {
+      "rank": 4,
+      "name": "Zainab Qureshi",
+      "score": 3065,
+      "coursesCompleted": 2,
+      "avatar": "ZQ"
+    },
+    {
+      "rank": 5,
+      "name": "Usman Chaudhry",
+      "score": 3032,
+      "coursesCompleted": 3,
+      "avatar": "UC"
+    },
+    {
+      "rank": 6,
+      "name": "Sana Siddiqui",
+      "score": 2999,
+      "coursesCompleted": 4,
+      "avatar": "SS"
+    },
+    {
+      "rank": 7,
+      "name": "Bilal Mirza",
+      "score": 2930,
+      "coursesCompleted": 2,
+      "avatar": "BM"
+    },
+    {
+      "rank": 8,
+      "name": "Hina Akhtar",
+      "score": 2897,
+      "coursesCompleted": 3,
+      "avatar": "HA"
+    },
+    {
+      "rank": 9,
+      "name": "Ali Yousaf",
+      "score": 2864,
+      "coursesCompleted": 4,
+      "avatar": "AY"
+    },
+    {
+      "rank": 10,
+      "name": "Maryam Nawaz",
+      "score": 2795,
+      "coursesCompleted": 2,
+      "avatar": "MN"
+    },
+    {
+      "rank": 11,
+      "name": "Omar Bashir",
+      "score": 2762,
+      "coursesCompleted": 3,
+      "avatar": "OB"
+    },
+    {
+      "rank": 12,
+      "name": "Sadia Tahir",
+      "score": 2729,
+      "coursesCompleted": 4,
+      "avatar": "ST"
+    },
+    {
+      "rank": 13,
+      "name": "Imran Javed",
+      "score": 2660,
+      "coursesCompleted": 2,
+      "avatar": "IJ"
+    },
+    {
+      "rank": 14,
+      "name": "Nadia Aslam",
+      "score": 2627,
+      "coursesCompleted": 3,
+      "avatar": "NA"
+    },
+    {
+      "rank": 15,
+      "name": "Kamran Farooq",
+      "score": 2594,
+      "coursesCompleted": 4,
+      "avatar": "KF"
+    }
+  ]
+}

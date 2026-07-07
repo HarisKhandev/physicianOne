@@ -1,0 +1,718 @@
+{
+  "items": [
+    {
+      "id": "mcq-127",
+      "question": "Most common cause of community-acquired pneumonia?",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-128",
+      "question": "Iron deficiency anemia — first investigation?",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-129",
+      "question": "Fever of unknown origin duration criterion?",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-130",
+      "question": "Hypothyroidism most sensitive screening test?",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-131",
+      "question": "CKD stage 3 is eGFR?",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-132",
+      "question": "Most common cause of community-acquired pneumonia? (Case 2)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-133",
+      "question": "Iron deficiency anemia — first investigation? (Case 2)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-134",
+      "question": "Fever of unknown origin duration criterion? (Case 2)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-135",
+      "question": "Hypothyroidism most sensitive screening test? (Case 2)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-136",
+      "question": "CKD stage 3 is eGFR? (Case 2)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-137",
+      "question": "Most common cause of community-acquired pneumonia? (Case 3)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-138",
+      "question": "Iron deficiency anemia — first investigation? (Case 3)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-139",
+      "question": "Fever of unknown origin duration criterion? (Case 3)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-140",
+      "question": "Hypothyroidism most sensitive screening test? (Case 3)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-141",
+      "question": "CKD stage 3 is eGFR? (Case 3)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-142",
+      "question": "Most common cause of community-acquired pneumonia? (Case 4)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-143",
+      "question": "Iron deficiency anemia — first investigation? (Case 4)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-144",
+      "question": "Fever of unknown origin duration criterion? (Case 4)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-145",
+      "question": "Hypothyroidism most sensitive screening test? (Case 4)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-146",
+      "question": "CKD stage 3 is eGFR? (Case 4)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-147",
+      "question": "Most common cause of community-acquired pneumonia? (Case 5)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-148",
+      "question": "Iron deficiency anemia — first investigation? (Case 5)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-149",
+      "question": "Fever of unknown origin duration criterion? (Case 5)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-150",
+      "question": "Hypothyroidism most sensitive screening test? (Case 5)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-151",
+      "question": "CKD stage 3 is eGFR? (Case 5)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-152",
+      "question": "Most common cause of community-acquired pneumonia? (Case 6)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-153",
+      "question": "Iron deficiency anemia — first investigation? (Case 6)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-154",
+      "question": "Fever of unknown origin duration criterion? (Case 6)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-155",
+      "question": "Hypothyroidism most sensitive screening test? (Case 6)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-156",
+      "question": "CKD stage 3 is eGFR? (Case 6)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-157",
+      "question": "Most common cause of community-acquired pneumonia? (Case 7)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-158",
+      "question": "Iron deficiency anemia — first investigation? (Case 7)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-159",
+      "question": "Fever of unknown origin duration criterion? (Case 7)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-160",
+      "question": "Hypothyroidism most sensitive screening test? (Case 7)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-161",
+      "question": "CKD stage 3 is eGFR? (Case 7)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-162",
+      "question": "Most common cause of community-acquired pneumonia? (Case 8)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-163",
+      "question": "Iron deficiency anemia — first investigation? (Case 8)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-164",
+      "question": "Fever of unknown origin duration criterion? (Case 8)",
+      "options": [
+        "> 3 days",
+        "> 1 week",
+        "> 3 weeks",
+        "> 3 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-165",
+      "question": "Hypothyroidism most sensitive screening test? (Case 8)",
+      "options": [
+        "T3",
+        "T4",
+        "TSH",
+        "Anti-TPO only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-166",
+      "question": "CKD stage 3 is eGFR? (Case 8)",
+      "options": [
+        "≥ 90",
+        "60-89",
+        "30-59",
+        "< 30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-167",
+      "question": "Most common cause of community-acquired pneumonia? (Case 9)",
+      "options": [
+        "Viral",
+        "Streptococcus pneumoniae",
+        "Klebsiella",
+        "TB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-168",
+      "question": "Iron deficiency anemia — first investigation? (Case 9)",
+      "options": [
+        "Bone marrow",
+        "Serum ferritin",
+        "Hb electrophoresis",
+        "Coombs test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Internal Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Internal Medicine",
+      "category": "Internal Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    }
+  ]
+}

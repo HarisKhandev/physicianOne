@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "cln-001",
+      "name": "PhysicianOne Clinic",
+      "location": "Gulberg III, Lahore",
+      "address": "Lahore, Punjab 54000, Pakistan",
+      "phone": "+92 333 876 4248",
+      "email": "mohsinchaudhry85@gmail.com",
+      "hours": "By appointment — contact for availability",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "PhysicianOne Clinic reception"
+      },
+      "facilities": ["Private Consultation", "Internal Medicine", "Gastroenterology", "Teleconsultation", "Diabetes Review"]
+    },
+    {
+      "id": "cln-002",
+      "name": "Rashid Latif Medical College — Teaching Suite",
+      "location": "Lahore",
+      "address": "Rashid Latif Medical College, Lahore, Punjab, Pakistan",
+      "phone": "+92 333 876 4248",
+      "email": "mohsinchaudhry85@gmail.com",
+      "hours": "Weekdays during academic sessions",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=800&h=500&fit=crop",
+        "alt": "Medical education and teaching suite"
+      },
+      "facilities": ["Undergraduate Lectures", "Bedside Teaching", "MCQ Sessions", "OSCE Preparation", "Clinical Skills Training"]
+    }
+  ]
+}

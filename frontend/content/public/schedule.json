@@ -1,0 +1,21 @@
+{
+  "note": "Teaching and clinical schedules vary by academic term and hospital OPD. Contact +92 333 876 4248 to confirm availability.",
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Rashid Latif Medical College, Lahore",
+      "slots": [
+        { "day": "Weekdays", "time": "During academic sessions", "type": "Undergraduate & Postgraduate Teaching" },
+        { "day": "Weekdays", "time": "By schedule", "type": "Bedside Clinical Teaching & Ward Rounds" }
+      ]
+    },
+    {
+      "id": "loc2",
+      "name": "Mayo Hospital, Lahore",
+      "slots": [
+        { "day": "By appointment", "time": "Contact for OPD timings", "type": "Internal Medicine & Gastroenterology" },
+        { "day": "By appointment", "time": "Contact for availability", "type": "Endoscopy & Clinical Consultation" }
+      ]
+    }
+  ]
+}

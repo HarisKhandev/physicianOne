@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "brd-001",
+      "title": "Ramadan Diabetes Health Advisory",
+      "audience": "All Patients",
+      "sentAt": "2026-06-28T09:30:00",
+      "recipients": 892,
+      "status": "delivered",
+      "channel": "whatsapp"
+    },
+    {
+      "id": "brd-002",
+      "title": "Diabetes Case Study — Due Reminder",
+      "audience": "MBBS Batch 2022",
+      "sentAt": "2026-06-27T14:00:00",
+      "recipients": 40,
+      "status": "delivered",
+      "channel": "email"
+    },
+    {
+      "id": "brd-003",
+      "title": "Eid Holiday Schedule Update",
+      "audience": "All Patients",
+      "sentAt": "2026-06-20T10:00:00",
+      "recipients": 1842,
+      "status": "delivered",
+      "channel": "whatsapp"
+    },
+    {
+      "id": "brd-004",
+      "title": "New Lecture: Hepatitis Overview",
+      "audience": "Medical Students",
+      "sentAt": "2026-06-18T11:00:00",
+      "recipients": 40,
+      "status": "delivered",
+      "channel": "portal"
+    }
+  ]
+}

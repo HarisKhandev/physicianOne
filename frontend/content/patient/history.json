@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "hist-001",
+      "date": "2024-03-15",
+      "title": "Diagnosed Type 2 Diabetes",
+      "category": "Diagnosis",
+      "hospital": "Hameed Latif Hospital",
+      "notes": "HbA1c 8.1% at presentation"
+    },
+    {
+      "id": "hist-002",
+      "date": "2024-06-20",
+      "title": "Started Metformin therapy",
+      "category": "Treatment",
+      "hospital": "Hameed Latif Hospital",
+      "notes": "Lifestyle counselling provided"
+    },
+    {
+      "id": "hist-003",
+      "date": "2025-01-10",
+      "title": "Hypertension identified",
+      "category": "Diagnosis",
+      "hospital": "Mid City Hospital",
+      "notes": "BP 148/92 mmHg"
+    },
+    {
+      "id": "hist-004",
+      "date": "2025-04-05",
+      "title": "Fatty liver on ultrasound",
+      "category": "Investigation",
+      "hospital": "Doctors Hospital Lahore",
+      "notes": "Advised weight reduction"
+    },
+    {
+      "id": "hist-005",
+      "date": "2025-09-18",
+      "title": "GERD symptoms controlled",
+      "category": "Treatment",
+      "hospital": "Niazi Medical Center",
+      "notes": "PPI therapy effective"
+    },
+    {
+      "id": "hist-006",
+      "date": "2026-02-14",
+      "title": "Endoscopy — mild gastritis",
+      "category": "Procedure",
+      "hospital": "Farooq Hospital",
+      "notes": "H. pylori negative"
+    }
+  ]
+}

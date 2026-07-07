@@ -1,0 +1,58 @@
+{
+  "name": "Dr. Mohsin Masud",
+  "brandName": "PhysicianOne",
+  "tagline": "Trusted Care. Advanced Medicine.",
+  "poweredBy": "Dr. Mohsin Masud",
+  "description": "Associate Professor of Medicine and Internal Medicine physician offering trusted clinical care, gastroenterology expertise, and medical education across Lahore and Punjab. Book appointments, explore services, and access structured learning.",
+  "url": "https://www.physicianone.pk",
+  "locale": "en_PK",
+  "logo": "/images/logo.svg",
+  "ogImage": "/images/dr-mohsin-masud.jpg",
+  "social": {
+    "twitter": "@PhysicianOnePK",
+    "linkedin": "https://linkedin.com/in/dr-mohsin-masud",
+    "youtube": "https://youtube.com/@PhysicianOnePK",
+    "facebook": "https://facebook.com/PhysicianOnePK"
+  },
+  "navigation": [
+    { "label": "About", "href": "#about" },
+    { "label": "Expertise", "href": "#specializations" },
+    { "label": "Hospitals", "href": "#hospitals" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Schedule", "href": "#schedule" },
+    { "label": "Articles", "href": "#articles" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": "Practice",
+        "links": [
+          { "label": "About Dr. Mohsin Masud", "href": "#about" },
+          { "label": "Services", "href": "#services" },
+          { "label": "Consultation Fees", "href": "#fees" },
+          { "label": "Book Appointment", "href": "#appointment" }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          { "label": "Medical Articles", "href": "/articles" },
+          { "label": "Gallery", "href": "/gallery" },
+          { "label": "FAQ", "href": "#faq" },
+          { "label": "Research", "href": "#publications" }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          { "label": "Privacy Policy", "href": "#" },
+          { "label": "Terms of Service", "href": "#" },
+          { "label": "Accessibility", "href": "#" }
+        ]
+      }
+    ],
+    "copyright": "© {year} PhysicianOne — Dr. Mohsin Masud. All rights reserved.",
+    "disclaimer": "This website provides general health information and does not replace professional medical advice."
+  }
+}

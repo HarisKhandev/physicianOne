@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "dart-001",
+      "title": "Managing Type 2 Diabetes in Pakistani Adults",
+      "category": "Diabetology",
+      "status": "published",
+      "excerpt": "Evidence-based approach to glycemic control in South Asian population.",
+      "views": 1240,
+      "publishedAt": "2026-05-15"
+    },
+    {
+      "id": "dart-002",
+      "title": "NAFLD: From Diagnosis to Management",
+      "category": "Gastroenterology",
+      "status": "published",
+      "excerpt": "Practical guide for primary care and specialists.",
+      "views": 890,
+      "publishedAt": "2026-04-22"
+    },
+    {
+      "id": "dart-003",
+      "title": "Hypertension Guidelines — Pakistan Context",
+      "category": "Internal Medicine",
+      "status": "draft",
+      "excerpt": "Adapting international guidelines for local practice.",
+      "views": 0,
+      "publishedAt": null
+    }
+  ]
+}

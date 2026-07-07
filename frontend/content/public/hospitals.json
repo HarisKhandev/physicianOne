@@ -1,0 +1,552 @@
+{
+  "items": [
+    {
+      "id": "hos-001",
+      "name": "Hameed Latif Hospital",
+      "location": "DHA Phase 1, Lahore",
+      "address": "DHA Phase 1, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 111 456",
+      "emergency": "+92 42 111 111 457",
+      "reception": "+92 42 111 111 456",
+      "email": "reception@hameedlatifh.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Hameed Latif Hospital building"
+      },
+      "map": {
+        "lat": 31.4697,
+        "lng": 74.3574,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 3500,
+      "patientActionPolicy": {
+        "cancelNoticeHours": 24,
+        "rescheduleNoticeHours": 12
+      },
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 180,
+        "dailyOPD": 225,
+        "satisfaction": 4.25
+      }
+    },
+    {
+      "id": "hos-002",
+      "name": "Mid City Hospital",
+      "location": "Jail Road, Lahore",
+      "address": "Jail Road, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 000 200",
+      "emergency": "+92 42 111 000 201",
+      "reception": "+92 42 111 000 200",
+      "email": "reception@midcityhospi.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Mid City Hospital building"
+      },
+      "map": {
+        "lat": 31.5433,
+        "lng": 74.3056,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 3000,
+      "patientActionPolicy": {
+        "cancelNoticeHours": 48,
+        "rescheduleNoticeHours": 24
+      },
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 210,
+        "dailyOPD": 250,
+        "satisfaction": 4.3
+      }
+    },
+    {
+      "id": "hos-003",
+      "name": "Niazi Medical Center",
+      "location": "Gulberg III, Lahore",
+      "address": "Gulberg III, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 3575 0000",
+      "emergency": "+92 42 3575 0001",
+      "reception": "+92 42 3575 0000",
+      "email": "reception@niazimedical.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Niazi Medical Center building"
+      },
+      "map": {
+        "lat": 31.5102,
+        "lng": 74.3441,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 2800,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 240,
+        "dailyOPD": 275,
+        "satisfaction": 4.3500000000000005
+      }
+    },
+    {
+      "id": "hos-004",
+      "name": "Doctors Hospital Lahore",
+      "location": "Jail Road, Lahore",
+      "address": "Jail Road, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 000 044",
+      "emergency": "+92 42 111 000 045",
+      "reception": "+92 42 111 000 044",
+      "email": "reception@doctorshospi.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Doctors Hospital Lahore building"
+      },
+      "map": {
+        "lat": 31.5289,
+        "lng": 74.3123,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 4000,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 270,
+        "dailyOPD": 300,
+        "satisfaction": 4.4
+      }
+    },
+    {
+      "id": "hos-005",
+      "name": "Farooq Hospital",
+      "location": "West Wood Colony, Lahore",
+      "address": "West Wood Colony, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 000 377",
+      "emergency": "+92 42 111 000 378",
+      "reception": "+92 42 111 000 377",
+      "email": "reception@farooqhospit.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Farooq Hospital building"
+      },
+      "map": {
+        "lat": 31.4921,
+        "lng": 74.3812,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 2500,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 300,
+        "dailyOPD": 325,
+        "satisfaction": 4.45
+      }
+    },
+    {
+      "id": "hos-006",
+      "name": "National Hospital",
+      "location": "DHA Phase 2, Lahore",
+      "address": "DHA Phase 2, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 111 000 600",
+      "emergency": "+92 42 111 000 601",
+      "reception": "+92 42 111 000 600",
+      "email": "reception@nationalhosp.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "National Hospital building"
+      },
+      "map": {
+        "lat": 31.4621,
+        "lng": 74.4012,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 3200,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 330,
+        "dailyOPD": 350,
+        "satisfaction": 4.5
+      }
+    },
+    {
+      "id": "hos-007",
+      "name": "Shaukat Khanum Memorial Cancer Hospital",
+      "location": "Johar Town, Lahore",
+      "address": "Johar Town, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 3590 5000",
+      "emergency": "+92 42 3590 5001",
+      "reception": "+92 42 3590 5000",
+      "email": "reception@shaukatkhanu.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Shaukat Khanum Memorial Cancer Hospital building"
+      },
+      "map": {
+        "lat": 31.4678,
+        "lng": 74.2891,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 0,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 360,
+        "dailyOPD": 375,
+        "satisfaction": 4.55
+      }
+    },
+    {
+      "id": "hos-008",
+      "name": "Services Hospital",
+      "location": "Jail Road, Lahore",
+      "address": "Jail Road, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 9920 3800",
+      "emergency": "+92 42 9920 3801",
+      "reception": "+92 42 9920 3800",
+      "email": "reception@serviceshosp.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Services Hospital building"
+      },
+      "map": {
+        "lat": 31.5512,
+        "lng": 74.3211,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 1500,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 390,
+        "dailyOPD": 400,
+        "satisfaction": 4.6000000000000005
+      }
+    },
+    {
+      "id": "hos-009",
+      "name": "Jinnah Hospital",
+      "location": "Ferozepur Road, Lahore",
+      "address": "Ferozepur Road, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 9920 4000",
+      "emergency": "+92 42 9920 4001",
+      "reception": "+92 42 9920 4000",
+      "email": "reception@jinnahhospit.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Jinnah Hospital building"
+      },
+      "map": {
+        "lat": 31.4712,
+        "lng": 74.3012,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 1200,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 420,
+        "dailyOPD": 425,
+        "satisfaction": 4.65
+      }
+    },
+    {
+      "id": "hos-010",
+      "name": "Mayo Hospital",
+      "location": "Anarkali, Lahore",
+      "address": "Anarkali, Lahore, Punjab, Pakistan",
+      "phone": "+92 42 9920 4100",
+      "emergency": "+92 42 9920 4101",
+      "reception": "+92 42 9920 4100",
+      "email": "reception@mayohospital.pk",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=500&fit=crop",
+        "alt": "Mayo Hospital building"
+      },
+      "map": {
+        "lat": 31.5612,
+        "lng": 74.3123,
+        "placeholder": true
+      },
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD",
+        "Laboratory"
+      ],
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound",
+        "Emergency"
+      ],
+      "consultationTimings": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "consultationFeePKR": 1000,
+      "hours": "Mon–Sat: 9:00 AM – 5:00 PM",
+      "parking": "Available on-site",
+      "appointmentSlots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "statistics": {
+        "beds": 150,
+        "dailyOPD": 200,
+        "satisfaction": 4.2
+      }
+    }
+  ]
+}

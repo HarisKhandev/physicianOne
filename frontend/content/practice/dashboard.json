@@ -1,0 +1,195 @@
+{
+  "todayDate": "2026-06-29",
+  "stats": {
+    "todayAppointments": 8,
+    "availableSlots": 14,
+    "bookedSlots": 8,
+    "blockedSlots": 2,
+    "emergencySlots": 2,
+    "waitingListCount": 3,
+    "revenueTodayPKR": 28000,
+    "capacityUsedPercent": 57
+  },
+  "upcomingClinics": [
+    {
+      "id": "cln-001",
+      "hospitalId": "hos-001",
+      "name": "OPD Block A — Room 204",
+      "room": "204",
+      "floor": "2nd Floor",
+      "department": "Internal Medicine",
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-006"
+      ],
+      "feePKR": 3500,
+      "status": "active",
+      "nextDate": "2026-06-29",
+      "hospitalName": "Hameed Latif Hospital"
+    },
+    {
+      "id": "cln-002",
+      "hospitalId": "hos-001",
+      "name": "Diabetes Clinic — Room 108",
+      "room": "108",
+      "floor": "1st Floor",
+      "department": "Diabetology",
+      "consultationTypeIds": [
+        "ct-004"
+      ],
+      "feePKR": 4000,
+      "status": "active",
+      "nextDate": "2026-06-29",
+      "hospitalName": "Hameed Latif Hospital"
+    },
+    {
+      "id": "cln-003",
+      "hospitalId": "hos-002",
+      "name": "Gastro OPD — Room 312",
+      "room": "312",
+      "floor": "3rd Floor",
+      "department": "Gastroenterology",
+      "consultationTypeIds": [
+        "ct-005",
+        "ct-001"
+      ],
+      "feePKR": 3800,
+      "status": "active",
+      "nextDate": "2026-06-29",
+      "hospitalName": "Mid City Hospital"
+    }
+  ],
+  "recentAppointments": [
+    {
+      "id": "apt-pr-001",
+      "patientId": "pat-001",
+      "patientName": "Patient 1",
+      "hospitalId": "hos-001",
+      "hospitalName": "Hameed Latif Hospital",
+      "clinicId": "cln-001",
+      "consultationTypeId": "ct-001",
+      "consultationType": "Physical Consultation",
+      "date": "2026-06-29",
+      "start": "09:00",
+      "end": "09:20",
+      "status": "confirmed",
+      "mode": "clinic",
+      "feePKR": 3500,
+      "isFollowUp": false,
+      "isEmergency": false,
+      "isOnline": false
+    },
+    {
+      "id": "apt-pr-002",
+      "patientId": "pat-002",
+      "patientName": "Patient 2",
+      "hospitalId": "hos-002",
+      "hospitalName": "Mid City Hospital",
+      "clinicId": "cln-002",
+      "consultationTypeId": "ct-002",
+      "consultationType": "Online Consultation",
+      "date": "2026-06-29",
+      "start": "10:30",
+      "end": "10:45",
+      "status": "confirmed",
+      "mode": "online",
+      "feePKR": 2500,
+      "isFollowUp": false,
+      "isEmergency": false,
+      "isOnline": true
+    },
+    {
+      "id": "apt-pr-003",
+      "patientId": "pat-003",
+      "patientName": "Patient 3",
+      "hospitalId": "hos-003",
+      "hospitalName": "Niazi Medical Center",
+      "clinicId": "cln-003",
+      "consultationTypeId": "ct-003",
+      "consultationType": "Video Consultation",
+      "date": "2026-06-29",
+      "start": "12:00",
+      "end": "12:20",
+      "status": "confirmed",
+      "mode": "video",
+      "feePKR": 3000,
+      "isFollowUp": false,
+      "isEmergency": false,
+      "isOnline": true
+    },
+    {
+      "id": "apt-pr-004",
+      "patientId": "pat-004",
+      "patientName": "Patient 4",
+      "hospitalId": "hos-004",
+      "hospitalName": "Doctors Hospital Lahore",
+      "clinicId": "cln-004",
+      "consultationTypeId": "ct-004",
+      "consultationType": "Diabetes Clinic",
+      "date": "2026-06-29",
+      "start": "13:30",
+      "end": "13:60",
+      "status": "no-show",
+      "mode": "clinic",
+      "feePKR": 4000,
+      "isFollowUp": false,
+      "isEmergency": false,
+      "isOnline": false
+    },
+    {
+      "id": "apt-pr-005",
+      "patientId": "pat-005",
+      "patientName": "Patient 5",
+      "hospitalId": "hos-005",
+      "hospitalName": "Farooq Hospital",
+      "clinicId": "cln-005",
+      "consultationTypeId": "ct-005",
+      "consultationType": "Gastroenterology",
+      "date": "2026-06-29",
+      "start": "15:00",
+      "end": "15:25",
+      "status": "pending",
+      "mode": "clinic",
+      "feePKR": 3800,
+      "isFollowUp": false,
+      "isEmergency": false,
+      "isOnline": false
+    }
+  ],
+  "upcomingLeaves": [
+    {
+      "id": "lv-001",
+      "title": "Annual Leave",
+      "startDate": "2026-07-13",
+      "endDate": "2026-07-15",
+      "type": "annual",
+      "status": "approved",
+      "notes": "Family wedding in Islamabad"
+    },
+    {
+      "id": "lv-002",
+      "title": "Conference — APG",
+      "startDate": "2026-07-29",
+      "endDate": "2026-07-31",
+      "type": "conference",
+      "status": "approved",
+      "notes": "Asia Pacific Gastroenterology Week"
+    }
+  ],
+  "upcomingHolidays": [
+    {
+      "id": "hol-001",
+      "name": "Pakistan Independence Day",
+      "date": "2026-08-14",
+      "type": "public",
+      "recurring": true
+    },
+    {
+      "id": "hol-004",
+      "name": "Ashura",
+      "date": "2026-07-05",
+      "type": "public",
+      "recurring": false
+    }
+  ]
+}

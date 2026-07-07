@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "exc-001",
+      "date": "2026-07-06",
+      "hospitalId": "hos-001",
+      "type": "extended_hours",
+      "morningSession": null,
+      "eveningSession": {
+        "start": "16:00",
+        "end": "21:00"
+      },
+      "reason": "Extra clinic — high demand"
+    },
+    {
+      "id": "exc-002",
+      "date": "2026-07-09",
+      "hospitalId": null,
+      "type": "closed",
+      "reason": "National holiday observance"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "Dr. Mohsin Masud",
+  "title": "Physician · Internal Medicine · Medical Educator",
+  "titles": [
+    "Associate Professor of Medicine",
+    "Internal Medicine Physician",
+    "Medical Educator",
+    "Certified Supervisor MD Medicine (UHS)",
+    "AHA BLS Instructor"
+  ],
+  "tagline": "Trusted Care. Advanced Medicine.",
+  "medicalSpecialty": [
+    "Internal Medicine",
+    "Gastroenterology",
+    "Intensive Care (ICU) Management",
+    "Medical Education",
+    "Clinical Research"
+  ],
+  "portrait": {
+    "src": "/images/dr-mohsin-masud.jpg",
+    "alt": "Dr. Mohsin Masud, Internal Medicine Physician and Medical Educator"
+  },
+  "hero": {
+    "backgroundImage": {
+      "src": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1920&h=1080&fit=crop",
+      "alt": "Modern healthcare facility in Lahore"
+    },
+    "primaryCta": { "label": "Book Appointment", "href": "/patient/appointments/book" },
+    "secondaryCta": { "label": "View Schedule", "href": "#schedule" }
+  },
+  "bio": {
+    "short": "Dr. Mohsin Masud is an Internal Medicine physician and Associate Professor at Rashid Latif Medical College, Lahore — with extensive experience in complex medical care, gastroenterology, ICU management, and medical education.",
+    "long": "Dr. Mohsin Masud is a passionate and dedicated Internal Medicine physician with extensive experience diagnosing and managing complex medical conditions. Adept at building rapport with patients, delivering compassionate care, and effective treatment plans — driven by a strong interest in gastroenterology and interventional procedures. He combines clinical excellence with a proven record in medical education, curriculum development, and academic leadership.\n\nHe completed his MBBS from King Edward Medical University, Lahore, followed by FCPS in Internal Medicine from the College of Physicians & Surgeons Pakistan. With over 15 years of postgraduate clinical experience — including eight years as Senior Registrar at Mayo Hospital, Lahore — he has managed diverse caseloads of acute and chronic conditions, performed endoscopies and biopsies, and provided emergency and ICU care.\n\nAs Associate Professor of Medicine at Rashid Latif Medical College, Dr. Masud leads undergraduate and postgraduate teaching through lectures, bedside teaching, and case-based discussions. He is a Certified Supervisor of MD Medicine (UHS) and AHA BLS Instructor, with active research interests spanning diabetes, COVID-19, gastroenterology, and AI in medical education.\n\nThrough PhysicianOne, Dr. Masud unifies clinical practice, patient engagement, and medical education — bringing trusted care and advanced medicine to families across Punjab."
+  },
+  "qualifications": [
+    { "id": "q1", "title": "AHA BLS & ACLS Provider", "institution": "American Heart Association", "year": "Current" },
+    { "id": "q2", "title": "Certified Supervisor of MD Medicine", "institution": "University of Health Sciences (UHS)", "year": "Current" },
+    { "id": "q3", "title": "Certified AHA BLS Instructor", "institution": "American Heart Association", "year": "Current" },
+    { "id": "q4", "title": "Certificate in Medical Teaching", "institution": "Professional Development", "year": "Current" },
+    { "id": "q5", "title": "Certificate in AI in Education", "institution": "Professional Development", "year": "Current" },
+    { "id": "q6", "title": "Certificate in AI in Research", "institution": "Professional Development", "year": "Current" }
+  ],
+  "degrees": [
+    { "id": "d1", "degree": "Master's in Medical Education", "field": "Medical Education", "institution": "University of Lahore", "year": "2026" },
+    { "id": "d2", "degree": "FCPS", "field": "Internal Medicine", "institution": "College of Physicians & Surgeons Pakistan, Lahore", "year": "2017" },
+    { "id": "d3", "degree": "MBBS", "field": "Medicine", "institution": "King Edward Medical University, Lahore", "year": "2008" },
+    { "id": "d4", "degree": "FSc. Pre-Medical", "field": "Science", "institution": "Govt. Islamia College, Civil Lines, Lahore", "year": "2003" },
+    { "id": "d5", "degree": "Matriculation", "field": "Science", "institution": "The Radiant Way High School, Lahore", "year": "2001" }
+  ],
+  "specializations": [
+    { "id": "s1", "name": "Internal Medicine", "description": "Diagnosis and management of complex acute and chronic medical conditions with evidence-based, patient-centred care" },
+    { "id": "s2", "name": "Gastroenterology", "description": "GERD, peptic ulcer disease, hepatitis, fatty liver, endoscopy, and interventional gastroenterology procedures" },
+    { "id": "s3", "name": "Intensive Care (ICU) Management", "description": "Critical care for cardiac arrests, respiratory distress, severe infections, and multi-organ failure" },
+    { "id": "s4", "name": "Diabetes & Metabolic Medicine", "description": "Type 1 and type 2 diabetes management, diabetic neuropathy, and lifestyle intervention programmes" },
+    { "id": "s5", "name": "Medical Education", "description": "Undergraduate and postgraduate teaching, curriculum development, OSCEs, and modern teaching modalities" },
+    { "id": "s6", "name": "Clinical Research", "description": "Peer-reviewed research in diabetes, COVID-19, gastroenterology, and hepatology with active pipeline studies" }
+  ],
+  "experience": [
+    { "id": "e1", "role": "Associate Professor — Dept. of Medicine", "organization": "Rashid Latif Medical College, Lahore", "period": "2026 — Present", "description": "Undergraduate and postgraduate teaching, ward supervision, curriculum development, student assessment, and departmental academic leadership." },
+    { "id": "e2", "role": "Assistant Professor — Dept. of Medicine", "organization": "Rashid Latif Medical College, Lahore", "period": "2025 — 2026", "description": "Structured lectures, bedside clinical teaching, Academic In-Charge of 4th Year MBBS, and mentorship in case-based learning." },
+    { "id": "e3", "role": "Senior Registrar", "organization": "Mayo Hospital, Lahore", "period": "2017 — 2025", "description": "Independent clinical decision-making, endoscopies and biopsies, emergency and ICU care, and supervision of junior medical staff." },
+    { "id": "e4", "role": "Registrar", "organization": "Mayo Hospital, Lahore", "period": "2015 — 2017", "description": "Ward rounds, diagnosis and management under senior consultants, and supervision of junior doctors and medical students." },
+    { "id": "e5", "role": "Post Graduate Trainee", "organization": "Mayo Hospital, Lahore", "period": "2011 — 2014", "description": "Rotations in Internal Medicine, Pulmonology, Neurology, Cardiology, and ICU — including bronchoscopy assistance and ECG/echo interpretation." },
+    { "id": "e6", "role": "House Job", "organization": "Mayo Hospital, Lahore", "period": "2009 — 2010", "description": "General Surgery and General Medicine rotations with minor procedures under aseptic protocol." }
+  ],
+  "awards": [
+    { "id": "a1", "title": "Certified Supervisor of MD Medicine", "issuer": "University of Health Sciences (UHS)", "year": "Current" },
+    { "id": "a2", "title": "Certified AHA BLS Instructor", "issuer": "American Heart Association", "year": "Current" },
+    { "id": "a3", "title": "Certificate in AI in Education", "issuer": "Professional Development", "year": "Current" },
+    { "id": "a4", "title": "Certificate in Medical Editing", "issuer": "Professional Development", "year": "Current" }
+  ],
+  "research": [
+    { "id": "r1", "title": "Role of Sitagliptin in the Outcome of COVID-19 Patients with Type-2 Diabetes Mellitus", "year": "In Progress", "status": "Pipeline" },
+    { "id": "r2", "title": "Insulin Resistance as a Marker of Esophageal Varices in Chronic Liver Disease", "year": "In Progress", "status": "Pipeline" },
+    { "id": "r3", "title": "Knowledge, Attitudes, and Screening Practices for Diabetic Neuropathy Among General Practitioners in Pakistan", "year": "2026", "status": "Published" }
+  ],
+  "publications": [
+    { "id": "pub1", "title": "Knowledge, Attitudes, and Screening Practices for Diabetic Neuropathy Among General Practitioners in Pakistan", "journal": "Journal of Pakistan Society of Internal Medicine", "year": "2026" },
+    { "id": "pub2", "title": "Association of Platelet Count with Severity of COVID-19 Infection at Admission in Pakistan", "journal": "Pakistan Armed Forces Medical Journal", "year": "2024" },
+    { "id": "pub3", "title": "Impact of Lifestyle Interventions on Prevention and Management of Type 1 & 2 Diabetes", "journal": "Health Affairs", "year": "2024" }
+  ],
+  "conferences": [
+    { "id": "c1", "title": "Workshop on Advanced Research Methodology & Biostatistics", "location": "UHS, Lahore", "year": "2023", "role": "Participant" },
+    { "id": "c2", "title": "Symposium on Seoul International Digestive Disease", "location": "Korea", "year": "2022", "role": "Participant" },
+    { "id": "c3", "title": "Postgraduate Teaching Programme, 27th UEG Week", "location": "Barcelona, Spain", "year": "2019", "role": "Participant" },
+    { "id": "c4", "title": "Workshop on Basic & Advanced Endoscopy", "location": "LGH, Lahore", "year": "2018", "role": "Participant" },
+    { "id": "c5", "title": "Workshop on Supervisory Skills", "location": "CPSP, Lahore", "year": "2021", "role": "Participant" },
+    { "id": "c6", "title": "Workshop on Critical Care & Ventilator Operation", "location": "CMH, Lahore", "year": "2020", "role": "Participant" }
+  ],
+  "memberships": [
+    "College of Physicians & Surgeons Pakistan (CPSP)",
+    "University of Health Sciences — Certified MD Medicine Supervisor",
+    "American Heart Association — BLS & ACLS Provider",
+    "American Heart Association — Certified BLS Instructor"
+  ],
+  "languages": [
+    { "name": "Urdu", "level": "Native" },
+    { "name": "English", "level": "Fluent" },
+    { "name": "Punjabi", "level": "Fluent" }
+  ],
+  "medicalInterests": [
+    "AI in Medical Education",
+    "Interventional Gastroenterology",
+    "Internal Medicine",
+    "Diabetes & Diabetic Neuropathy",
+    "COVID-19 & Critical Care",
+    "Clinical Research"
+  ],
+  "clinicTimings": {
+    "private": "Hospital OPD and clinic timings vary — see schedule section",
+    "note": "Contact +92 333 876 4248 for appointment availability at your preferred location"
+  },
+  "social": {
+    "linkedin": "https://linkedin.com/in/dr-mohsin-masud",
+    "youtube": "https://youtube.com/@PhysicianOnePK",
+    "researchgate": "https://researchgate.net/profile/Mohsin-Masud",
+    "email": "mohsinchaudhry85@gmail.com"
+  },
+  "achievements": [
+    { "id": "ach1", "title": "12+ Peer-Reviewed Publications", "description": "Published research in national and international medical journals" },
+    { "id": "ach2", "title": "Associate Professor of Medicine", "description": "Leading teaching and academic activities at Rashid Latif Medical College" },
+    { "id": "ach3", "title": "8 Years Senior Registrar", "description": "Extensive clinical experience at Mayo Hospital, Lahore" },
+    { "id": "ach4", "title": "Certified MD Medicine Supervisor", "description": "UHS-certified supervisor training postgraduate physicians" }
+  ],
+  "stats": {
+    "yearsExperience": 17,
+    "patientsTreated": 12000,
+    "proceduresPerformed": 1500,
+    "hospitalsAffiliated": 2
+  },
+  "futurePlans": "Aiming to become a leading expert in Internal Medicine and Interventional Gastroenterology.",
+  "hobbies": ["Travelling", "Movies", "Reading"]
+}

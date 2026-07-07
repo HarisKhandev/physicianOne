@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "id": "apt-001",
+      "patientId": "pat-001",
+      "patientName": "Muhammad Sheikh",
+      "patientAge": 8,
+      "type": "Follow-up",
+      "status": "confirmed",
+      "mode": "online",
+      "hospitalId": "hos-001",
+      "hospital": "Hameed Latif Hospital",
+      "date": "2026-07-05",
+      "time": "09:00",
+      "duration": 20,
+      "reason": "Type 2 Diabetes Mellitus review",
+      "notes": "Fasting blood sample required"
+    },
+    {
+      "id": "papt-001",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-001",
+      "hospital": "Hameed Latif Hospital",
+      "date": "2026-07-05",
+      "time": "09:00",
+      "type": "Follow-up",
+      "status": "confirmed",
+      "reason": "Type 2 Diabetes Mellitus review"
+    },
+    {
+      "id": "papt-002",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-002",
+      "hospital": "Mid City Hospital",
+      "date": "2026-07-03",
+      "time": "09:15",
+      "type": "New Consultation",
+      "status": "checked-in",
+      "reason": "Hypertension review"
+    },
+    {
+      "id": "papt-003",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-003",
+      "hospital": "Niazi Medical Center",
+      "date": "2026-07-04",
+      "time": "09:30",
+      "type": "Urgent",
+      "status": "pending",
+      "reason": "Fatty Liver Disease review"
+    },
+    {
+      "id": "papt-004",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-004",
+      "hospital": "Doctors Hospital Lahore",
+      "date": "2026-06-20",
+      "time": "09:45",
+      "type": "Telehealth",
+      "status": "completed",
+      "reason": "GERD review"
+    },
+    {
+      "id": "papt-005",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-005",
+      "hospital": "Farooq Hospital",
+      "date": "2026-06-18",
+      "time": "10:00",
+      "type": "Clinic Visit",
+      "status": "cancelled",
+      "reason": "Peptic Ulcer Disease review"
+    },
+    {
+      "id": "papt-006",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-006",
+      "hospital": "National Hospital",
+      "date": "2026-06-15",
+      "time": "10:15",
+      "type": "Emergency",
+      "status": "no-show",
+      "reason": "IBS review"
+    },
+    {
+      "id": "papt-007",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-007",
+      "hospital": "Shaukat Khanum Memorial Cancer Hospital",
+      "date": "2026-07-08",
+      "time": "10:30",
+      "type": "Online",
+      "status": "confirmed",
+      "reason": "Hepatitis B review"
+    },
+    {
+      "id": "papt-008",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-008",
+      "hospital": "Services Hospital",
+      "date": "2026-07-02",
+      "time": "10:45",
+      "type": "Follow-up",
+      "status": "checked-in",
+      "reason": "Dyslipidemia review"
+    },
+    {
+      "id": "papt-009",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-009",
+      "hospital": "Jinnah Hospital",
+      "date": "2026-07-02",
+      "time": "11:00",
+      "type": "New Consultation",
+      "status": "pending",
+      "reason": "Anemia review"
+    },
+    {
+      "id": "papt-010",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-010",
+      "hospital": "Mayo Hospital",
+      "date": "2026-06-22",
+      "time": "11:15",
+      "type": "Urgent",
+      "status": "completed",
+      "reason": "Hypothyroidism review"
+    },
+    {
+      "id": "papt-011",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-001",
+      "hospital": "Hameed Latif Hospital",
+      "date": "2026-06-25",
+      "time": "11:30",
+      "type": "Telehealth",
+      "status": "cancelled",
+      "reason": "Obesity review"
+    },
+    {
+      "id": "papt-012",
+      "doctorName": "Dr. Mohsin Masud",
+      "hospitalId": "hos-002",
+      "hospital": "Mid City Hospital",
+      "date": "2026-07-02",
+      "time": "11:45",
+      "type": "Clinic Visit",
+      "status": "confirmed",
+      "reason": "Chronic Kidney Disease Stage 2 review"
+    }
+  ]
+}

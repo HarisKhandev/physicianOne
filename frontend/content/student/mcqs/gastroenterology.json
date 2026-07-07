@@ -1,0 +1,718 @@
+{
+  "items": [
+    {
+      "id": "mcq-085",
+      "question": "Most common cause of chronic liver disease in Pakistan?",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-086",
+      "question": "GERD diagnosis gold standard?",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-087",
+      "question": "H. pylori first-line eradication in Pakistan?",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-088",
+      "question": "IBS diagnosis is primarily?",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-089",
+      "question": "NAFLD associated most strongly with?",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-090",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 2)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-091",
+      "question": "GERD diagnosis gold standard? (Case 2)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-092",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 2)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-093",
+      "question": "IBS diagnosis is primarily? (Case 2)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-094",
+      "question": "NAFLD associated most strongly with? (Case 2)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-095",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 3)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-096",
+      "question": "GERD diagnosis gold standard? (Case 3)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-097",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 3)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-098",
+      "question": "IBS diagnosis is primarily? (Case 3)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-099",
+      "question": "NAFLD associated most strongly with? (Case 3)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-100",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 4)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-101",
+      "question": "GERD diagnosis gold standard? (Case 4)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-102",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 4)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-103",
+      "question": "IBS diagnosis is primarily? (Case 4)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-104",
+      "question": "NAFLD associated most strongly with? (Case 4)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-105",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 5)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-106",
+      "question": "GERD diagnosis gold standard? (Case 5)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-107",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 5)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-108",
+      "question": "IBS diagnosis is primarily? (Case 5)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-109",
+      "question": "NAFLD associated most strongly with? (Case 5)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-110",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 6)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-111",
+      "question": "GERD diagnosis gold standard? (Case 6)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-112",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 6)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-113",
+      "question": "IBS diagnosis is primarily? (Case 6)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-114",
+      "question": "NAFLD associated most strongly with? (Case 6)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-115",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 7)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-116",
+      "question": "GERD diagnosis gold standard? (Case 7)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-117",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 7)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-118",
+      "question": "IBS diagnosis is primarily? (Case 7)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-119",
+      "question": "NAFLD associated most strongly with? (Case 7)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-120",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 8)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-121",
+      "question": "GERD diagnosis gold standard? (Case 8)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-122",
+      "question": "H. pylori first-line eradication in Pakistan? (Case 8)",
+      "options": [
+        "Single antibiotic",
+        "Triple therapy",
+        "Quadruple therapy only",
+        "No treatment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-123",
+      "question": "IBS diagnosis is primarily? (Case 8)",
+      "options": [
+        "Radiological",
+        "Endoscopic",
+        "Clinical (Rome criteria)",
+        "Serological"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-124",
+      "question": "NAFLD associated most strongly with? (Case 8)",
+      "options": [
+        "Hypothyroidism",
+        "Metabolic syndrome",
+        "Celiac disease",
+        "IBD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-125",
+      "question": "Most common cause of chronic liver disease in Pakistan? (Case 9)",
+      "options": [
+        "Hepatitis C",
+        "Alcohol",
+        "Autoimmune",
+        "Wilson disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-126",
+      "question": "GERD diagnosis gold standard? (Case 9)",
+      "options": [
+        "Barium swallow",
+        "pH monitoring",
+        "Upper endoscopy",
+        "CT abdomen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Gastroenterology practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Gastroenterology",
+      "category": "Gastroenterology",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    }
+  ]
+}

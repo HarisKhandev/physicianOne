@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "wa-001",
+      "type": "appointment_confirmation",
+      "contact": "Muhammad Sheikh",
+      "phone": "+92 300 100 0000",
+      "direction": "outbound",
+      "timestamp": "2026-06-28T14:30:00",
+      "preview": "Assalam-o-Alaikum Muhammad Khan, your appointment with Dr. Mohsin Masud is confirmed for Mon 5 Jul, 10:00 AM at Hameed Latif Hospital. Reply YES to confirm.",
+      "status": "delivered"
+    },
+    {
+      "id": "wa-002",
+      "type": "reminder",
+      "contact": "Ahmed Raza",
+      "phone": "+92 301 100 7919",
+      "direction": "outbound",
+      "timestamp": "2026-06-29T08:00:00",
+      "preview": "Reminder: Your follow-up with Dr. Mohsin Masud is tomorrow at 10:30 AM, Mid City Hospital. Please bring recent lab reports.",
+      "status": "read"
+    },
+    {
+      "id": "wa-003",
+      "type": "rescheduled",
+      "contact": "Fatima Iqbal",
+      "phone": "+92 302 101 5838",
+      "direction": "outbound",
+      "timestamp": "2026-06-27T16:15:00",
+      "preview": "Your appointment has been rescheduled to Thu 3 Jul, 2:00 PM at Niazi Medical Center. — PhysicianOne",
+      "status": "delivered"
+    },
+    {
+      "id": "wa-004",
+      "type": "broadcast",
+      "contact": "All Patients",
+      "phone": "+92 333 876 4248",
+      "direction": "outbound",
+      "timestamp": "2026-06-28T09:30:00",
+      "preview": "PhysicianOne Health Tip: Monitor blood sugar during Ramadan. Book consultation for personalised advice. — Dr. Mohsin Masud",
+      "status": "delivered"
+    },
+    {
+      "id": "wa-005",
+      "type": "follow_up",
+      "contact": "Ayesha Hussain",
+      "phone": "+92 303 102 3757",
+      "direction": "outbound",
+      "timestamp": "2026-06-26T11:00:00",
+      "preview": "Hope you are feeling better. Please schedule your 2-week follow-up for GERD management via patient portal.",
+      "status": "delivered"
+    },
+    {
+      "id": "wa-006",
+      "type": "inbound",
+      "contact": "Hassan Abbas",
+      "phone": "+92 304 103 1676",
+      "direction": "inbound",
+      "timestamp": "2026-06-29T09:45:00",
+      "preview": "Doctor sahab, fasting ke dauraan medicine ka time change karna hai? Shukriya.",
+      "status": "received"
+    }
+  ]
+}

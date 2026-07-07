@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "mcq-doc-001",
+      "question": "First-line oral therapy for newly diagnosed T2DM without contraindications?",
+      "category": "Diabetes Mellitus",
+      "difficulty": "easy",
+      "status": "published"
+    },
+    {
+      "id": "mcq-doc-002",
+      "question": "Target HbA1c for most non-pregnant adults with T2DM?",
+      "category": "Diabetes Mellitus",
+      "difficulty": "medium",
+      "status": "published"
+    },
+    {
+      "id": "mcq-doc-003",
+      "question": "Most common cause of chronic liver disease in Pakistan?",
+      "category": "Gastroenterology",
+      "difficulty": "medium",
+      "status": "published"
+    },
+    {
+      "id": "mcq-doc-004",
+      "question": "First investigation for suspected GERD?",
+      "category": "Gastroenterology",
+      "difficulty": "easy",
+      "status": "draft"
+    }
+  ]
+}

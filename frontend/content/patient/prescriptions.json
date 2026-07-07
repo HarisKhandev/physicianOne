@@ -1,0 +1,138 @@
+{
+  "items": [
+    {
+      "id": "rx-001",
+      "date": "2026-06-20",
+      "diagnosis": "Type 2 Diabetes Mellitus",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 1,
+          "instructions": "After meals"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "2mg",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 0,
+          "instructions": "Before breakfast"
+        }
+      ],
+      "reviewDate": "2026-07-20"
+    },
+    {
+      "id": "rx-002",
+      "date": "2026-05-15",
+      "diagnosis": "Hypertension",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Amlodipine",
+          "dosage": "5mg",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 0,
+          "instructions": "Once daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "50mg",
+          "morning": 0,
+          "afternoon": 0,
+          "night": 1,
+          "instructions": "At bedtime"
+        }
+      ],
+      "reviewDate": "2026-06-15"
+    },
+    {
+      "id": "rx-003",
+      "date": "2026-04-10",
+      "diagnosis": "GERD",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Omeprazole",
+          "dosage": "20mg",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 0,
+          "instructions": "Before breakfast"
+        }
+      ],
+      "reviewDate": "2026-05-10"
+    },
+    {
+      "id": "rx-004",
+      "date": "2026-03-22",
+      "diagnosis": "Dyslipidemia",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "20mg",
+          "morning": 0,
+          "afternoon": 0,
+          "night": 1,
+          "instructions": "After dinner"
+        }
+      ],
+      "reviewDate": "2026-06-22"
+    },
+    {
+      "id": "rx-005",
+      "date": "2026-02-14",
+      "diagnosis": "Fatty Liver Disease",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Ursodeoxycholic Acid",
+          "dosage": "300mg",
+          "morning": 1,
+          "afternoon": 1,
+          "night": 1,
+          "instructions": "With meals"
+        },
+        {
+          "name": "Vitamin E",
+          "dosage": "400 IU",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 0,
+          "instructions": "Once daily"
+        }
+      ],
+      "reviewDate": "2026-05-14"
+    },
+    {
+      "id": "rx-006",
+      "date": "2026-01-08",
+      "diagnosis": "Peptic Ulcer Disease",
+      "doctor": "Dr. Mohsin Masud",
+      "medicines": [
+        {
+          "name": "Pantoprazole",
+          "dosage": "40mg",
+          "morning": 1,
+          "afternoon": 0,
+          "night": 0,
+          "instructions": "Empty stomach"
+        },
+        {
+          "name": "Sucralfate",
+          "dosage": "1g",
+          "morning": 1,
+          "afternoon": 1,
+          "night": 1,
+          "instructions": "Before meals"
+        }
+      ],
+      "reviewDate": "2026-02-08"
+    }
+  ]
+}

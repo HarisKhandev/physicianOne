@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "cln-001",
+      "hospitalId": "hos-001",
+      "name": "OPD Block A — Room 204",
+      "room": "204",
+      "floor": "2nd Floor",
+      "department": "Internal Medicine",
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-006"
+      ],
+      "feePKR": 3500,
+      "status": "active"
+    },
+    {
+      "id": "cln-002",
+      "hospitalId": "hos-001",
+      "name": "Diabetes Clinic — Room 108",
+      "room": "108",
+      "floor": "1st Floor",
+      "department": "Diabetology",
+      "consultationTypeIds": [
+        "ct-004"
+      ],
+      "feePKR": 4000,
+      "status": "active"
+    },
+    {
+      "id": "cln-003",
+      "hospitalId": "hos-002",
+      "name": "Gastro OPD — Room 312",
+      "room": "312",
+      "floor": "3rd Floor",
+      "department": "Gastroenterology",
+      "consultationTypeIds": [
+        "ct-005",
+        "ct-001"
+      ],
+      "feePKR": 3800,
+      "status": "active"
+    },
+    {
+      "id": "cln-004",
+      "hospitalId": "hos-003",
+      "name": "General OPD — Room 15",
+      "room": "15",
+      "floor": "Ground Floor",
+      "department": "General OPD",
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-002",
+        "ct-006"
+      ],
+      "feePKR": 2800,
+      "status": "active"
+    },
+    {
+      "id": "cln-005",
+      "hospitalId": "hos-004",
+      "name": "PhysicianOne Suite — Room 501",
+      "room": "501",
+      "floor": "5th Floor",
+      "department": "Internal Medicine",
+      "consultationTypeIds": [
+        "ct-001",
+        "ct-003",
+        "ct-007",
+        "ct-008"
+      ],
+      "feePKR": 4000,
+      "status": "active"
+    }
+  ]
+}

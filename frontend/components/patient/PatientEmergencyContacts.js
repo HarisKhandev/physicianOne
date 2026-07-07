@@ -1,0 +1,1 @@
+export { PatientEmergencyContacts } from './PatientViews';

@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "cap-001",
+      "hospitalId": "hos-001",
+      "maxDailyPatients": 30,
+      "maxPerSession": 15,
+      "emergencyReserve": 2,
+      "overbookingAllowed": false
+    },
+    {
+      "id": "cap-002",
+      "hospitalId": "hos-002",
+      "maxDailyPatients": 25,
+      "maxPerSession": 12,
+      "emergencyReserve": 2,
+      "overbookingAllowed": false
+    },
+    {
+      "id": "cap-003",
+      "hospitalId": null,
+      "maxDailyPatients": 50,
+      "maxPerSession": 20,
+      "emergencyReserve": 3,
+      "overbookingAllowed": false,
+      "label": "Global daily cap"
+    }
+  ]
+}

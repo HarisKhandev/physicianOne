@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "id": "hos-001",
+      "name": "Hameed Latif Hospital",
+      "branch": "Main Campus",
+      "address": "DHA Phase 1, Lahore",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "phone": "+92 42 1110111",
+      "emergency": "+92 42 1110112",
+      "email": "opd@hameedlati.pk",
+      "timezone": "Asia/Karachi",
+      "consultationFeePKR": 3500,
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "parking": "Available on-site",
+      "status": "active",
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound"
+      ]
+    },
+    {
+      "id": "hos-002",
+      "name": "Mid City Hospital",
+      "branch": "Jail Road",
+      "address": "Jail Road, Lahore",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "phone": "+92 42 1110222",
+      "emergency": "+92 42 1110223",
+      "email": "opd@midcityhos.pk",
+      "timezone": "Asia/Karachi",
+      "consultationFeePKR": 3000,
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "parking": "Available on-site",
+      "status": "active",
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound"
+      ]
+    },
+    {
+      "id": "hos-003",
+      "name": "Niazi Medical Center",
+      "branch": "Gulberg",
+      "address": "Gulberg III, Lahore",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "phone": "+92 42 1110333",
+      "emergency": "+92 42 1110334",
+      "email": "opd@niazimedic.pk",
+      "timezone": "Asia/Karachi",
+      "consultationFeePKR": 2800,
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "parking": "Available on-site",
+      "status": "active",
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound"
+      ]
+    },
+    {
+      "id": "hos-004",
+      "name": "Doctors Hospital Lahore",
+      "branch": "Main",
+      "address": "Jail Road, Lahore",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "phone": "+92 42 1110444",
+      "emergency": "+92 42 1110445",
+      "email": "opd@doctorshos.pk",
+      "timezone": "Asia/Karachi",
+      "consultationFeePKR": 4000,
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "parking": "Available on-site",
+      "status": "active",
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound"
+      ]
+    },
+    {
+      "id": "hos-005",
+      "name": "Farooq Hospital",
+      "branch": "West Wood",
+      "address": "West Wood Colony, Lahore",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "phone": "+92 42 1110555",
+      "emergency": "+92 42 1110556",
+      "email": "opd@farooqhosp.pk",
+      "timezone": "Asia/Karachi",
+      "consultationFeePKR": 2500,
+      "departments": [
+        "Internal Medicine",
+        "Diabetology",
+        "Gastroenterology",
+        "General OPD"
+      ],
+      "workingDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "parking": "Available on-site",
+      "status": "active",
+      "facilities": [
+        "Parking",
+        "Pharmacy",
+        "Laboratory",
+        "Ultrasound"
+      ]
+    }
+  ]
+}

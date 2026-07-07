@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "file-001",
+      "title": "Dr. Mohsin Masud — Digital Signature",
+      "category": "credentials",
+      "size": "124 KB",
+      "date": "2026-01-10",
+      "status": "active"
+    },
+    {
+      "id": "file-002",
+      "title": "PMDC Registration Certificate",
+      "category": "credentials",
+      "size": "890 KB",
+      "date": "2025-12-01",
+      "status": "active"
+    },
+    {
+      "id": "file-003",
+      "title": "Clinic Consent Form Template",
+      "category": "templates",
+      "size": "256 KB",
+      "date": "2026-03-15",
+      "status": "active"
+    }
+  ]
+}

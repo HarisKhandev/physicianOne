@@ -1,0 +1,1 @@
+export { StudentCourseDetail } from './StudentViews';

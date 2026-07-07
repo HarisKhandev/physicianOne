@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "lv-001",
+      "title": "Annual Leave — Mid City",
+      "hospitalId": "hos-002",
+      "startDate": "2026-07-01",
+      "endDate": "2026-07-15",
+      "type": "annual",
+      "status": "approved",
+      "notes": "Family wedding in Islamabad — Mid City OPD only"
+    },
+    {
+      "id": "lv-002",
+      "title": "Conference — APG",
+      "startDate": "2026-07-29",
+      "endDate": "2026-07-31",
+      "type": "conference",
+      "status": "approved",
+      "notes": "Asia Pacific Gastroenterology Week"
+    }
+  ]
+}

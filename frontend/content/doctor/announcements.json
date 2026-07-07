@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "ann-doc-001",
+      "title": "Ramadan Clinic Hours Updated",
+      "audience": "patients",
+      "hospitalId": "hos-001",
+      "body": "Adjusted OPD timings during Ramadan at Hameed Latif Hospital. Morning session 08:00–11:00, evening post-Iftar 20:30–22:30 PKT.",
+      "publishedAt": "2026-06-15",
+      "status": "published"
+    },
+    {
+      "id": "ann-doc-002",
+      "title": "New Diabetes Education Module",
+      "audience": "students",
+      "body": "Module 4 — Insulin Therapy is now available for MBBS Batch 2022.",
+      "publishedAt": "2026-06-20",
+      "status": "published"
+    },
+    {
+      "id": "ann-doc-003",
+      "title": "Eid-ul-Adha Holiday Schedule",
+      "audience": "all",
+      "body": "Clinics closed 16–18 July 2026. Emergency contacts via hospital reception.",
+      "publishedAt": "2026-06-25",
+      "status": "draft"
+    }
+  ]
+}

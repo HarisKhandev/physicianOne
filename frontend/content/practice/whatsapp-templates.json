@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": "wa-001",
+      "type": "appointment_confirmation",
+      "name": "Appointment Confirmation",
+      "body": "Assalam-o-Alaikum {{patient_name}}, your appointment with Dr. Mohsin Masud is confirmed for {{date}} at {{time}} at {{hospital}}. Fee: PKR {{fee}}. PhysicianOne",
+      "variables": [
+        "patient_name",
+        "date",
+        "time",
+        "hospital",
+        "fee"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-002",
+      "type": "appointment_reminder",
+      "name": "Appointment Reminder",
+      "body": "Reminder: You have an appointment tomorrow {{date}} at {{time}} with Dr. Mohsin Masud at {{hospital}}. Reply YES to confirm.",
+      "variables": [
+        "date",
+        "time",
+        "hospital"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-003",
+      "type": "rescheduled",
+      "name": "Appointment Rescheduled",
+      "body": "Your appointment has been rescheduled to {{new_date}} at {{new_time}} at {{hospital}}. — PhysicianOne",
+      "variables": [
+        "new_date",
+        "new_time",
+        "hospital"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-004",
+      "type": "doctor_on_leave",
+      "name": "Doctor On Leave",
+      "body": "Dr. Mohsin Masud will be unavailable from {{start_date}} to {{end_date}}. Please reschedule via PhysicianOne portal.",
+      "variables": [
+        "start_date",
+        "end_date"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-005",
+      "type": "cancelled",
+      "name": "Appointment Cancelled",
+      "body": "Your appointment on {{date}} at {{time}} has been cancelled. Book a new slot at physicianone.pk",
+      "variables": [
+        "date",
+        "time"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-006",
+      "type": "follow_up_reminder",
+      "name": "Follow-up Reminder",
+      "body": "Time for your follow-up visit with Dr. Mohsin Masud. Last visit: {{last_visit}}. Book at {{hospital}} — PhysicianOne",
+      "variables": [
+        "last_visit",
+        "hospital"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wa-007",
+      "type": "broadcast",
+      "name": "Health Broadcast",
+      "body": "{{message}} — Dr. Mohsin Masud | PhysicianOne",
+      "variables": [
+        "message"
+      ],
+      "status": "active"
+    }
+  ]
+}

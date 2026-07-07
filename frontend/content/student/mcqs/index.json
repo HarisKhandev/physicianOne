@@ -1,0 +1,41 @@
+{
+  "total": 250,
+  "topics": [
+    {
+      "slug": "diabetes-mellitus",
+      "topic": "Diabetes Mellitus",
+      "count": 42,
+      "file": "student/mcqs/diabetes-mellitus.json"
+    },
+    {
+      "slug": "hypertension",
+      "topic": "Hypertension",
+      "count": 42,
+      "file": "student/mcqs/hypertension.json"
+    },
+    {
+      "slug": "gastroenterology",
+      "topic": "Gastroenterology",
+      "count": 42,
+      "file": "student/mcqs/gastroenterology.json"
+    },
+    {
+      "slug": "internal-medicine",
+      "topic": "Internal Medicine",
+      "count": 42,
+      "file": "student/mcqs/internal-medicine.json"
+    },
+    {
+      "slug": "cardiology-basics",
+      "topic": "Cardiology Basics",
+      "count": 42,
+      "file": "student/mcqs/cardiology-basics.json"
+    },
+    {
+      "slug": "emergency-medicine",
+      "topic": "Emergency Medicine",
+      "count": 40,
+      "file": "student/mcqs/emergency-medicine.json"
+    }
+  ]
+}

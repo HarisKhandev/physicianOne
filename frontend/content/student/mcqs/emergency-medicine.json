@@ -1,0 +1,684 @@
+{
+  "items": [
+    {
+      "id": "mcq-211",
+      "question": "ABCDE approach — first priority?",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-212",
+      "question": "Anaphylaxis first-line treatment?",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-213",
+      "question": "GCS motor response — localizes pain scores?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-214",
+      "question": "Cardiac arrest — compression rate?",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-215",
+      "question": "Tension pneumothorax immediate management?",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-216",
+      "question": "ABCDE approach — first priority? (Case 2)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-217",
+      "question": "Anaphylaxis first-line treatment? (Case 2)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-218",
+      "question": "GCS motor response — localizes pain scores? (Case 2)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-219",
+      "question": "Cardiac arrest — compression rate? (Case 2)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-220",
+      "question": "Tension pneumothorax immediate management? (Case 2)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-221",
+      "question": "ABCDE approach — first priority? (Case 3)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-222",
+      "question": "Anaphylaxis first-line treatment? (Case 3)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-223",
+      "question": "GCS motor response — localizes pain scores? (Case 3)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-224",
+      "question": "Cardiac arrest — compression rate? (Case 3)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-225",
+      "question": "Tension pneumothorax immediate management? (Case 3)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-226",
+      "question": "ABCDE approach — first priority? (Case 4)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-227",
+      "question": "Anaphylaxis first-line treatment? (Case 4)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-228",
+      "question": "GCS motor response — localizes pain scores? (Case 4)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-229",
+      "question": "Cardiac arrest — compression rate? (Case 4)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-230",
+      "question": "Tension pneumothorax immediate management? (Case 4)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-231",
+      "question": "ABCDE approach — first priority? (Case 5)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-232",
+      "question": "Anaphylaxis first-line treatment? (Case 5)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-233",
+      "question": "GCS motor response — localizes pain scores? (Case 5)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-234",
+      "question": "Cardiac arrest — compression rate? (Case 5)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-235",
+      "question": "Tension pneumothorax immediate management? (Case 5)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-236",
+      "question": "ABCDE approach — first priority? (Case 6)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-237",
+      "question": "Anaphylaxis first-line treatment? (Case 6)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-238",
+      "question": "GCS motor response — localizes pain scores? (Case 6)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-239",
+      "question": "Cardiac arrest — compression rate? (Case 6)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-240",
+      "question": "Tension pneumothorax immediate management? (Case 6)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-241",
+      "question": "ABCDE approach — first priority? (Case 7)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-242",
+      "question": "Anaphylaxis first-line treatment? (Case 7)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-243",
+      "question": "GCS motor response — localizes pain scores? (Case 7)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-244",
+      "question": "Cardiac arrest — compression rate? (Case 7)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-245",
+      "question": "Tension pneumothorax immediate management? (Case 7)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-246",
+      "question": "ABCDE approach — first priority? (Case 8)",
+      "options": [
+        "Circulation",
+        "Airway",
+        "Disability",
+        "Exposure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-247",
+      "question": "Anaphylaxis first-line treatment? (Case 8)",
+      "options": [
+        "Antihistamine only",
+        "IM adrenaline",
+        "IV fluids only",
+        "Steroids alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-248",
+      "question": "GCS motor response — localizes pain scores? (Case 8)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-249",
+      "question": "Cardiac arrest — compression rate? (Case 8)",
+      "options": [
+        "60/min",
+        "80/min",
+        "100-120/min",
+        "150/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-250",
+      "question": "Tension pneumothorax immediate management? (Case 8)",
+      "options": [
+        "Chest X-ray first",
+        "Needle decompression",
+        "ABG",
+        "CT chest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Emergency Medicine practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Emergency Medicine",
+      "category": "Emergency Medicine",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    }
+  ]
+}

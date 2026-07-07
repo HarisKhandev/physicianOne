@@ -1,0 +1,1 @@
+export { DoctorArticles } from './DoctorMisc';

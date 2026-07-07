@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "act-001",
+      "type": "appointment",
+      "title": "Ahmed Raza checked in",
+      "time": "10:15 AM",
+      "dateTime": "2026-06-29T10:15:00"
+    },
+    {
+      "id": "act-002",
+      "type": "prescription",
+      "title": "Prescription issued — Muhammad Sheikh",
+      "time": "9:45 AM",
+      "dateTime": "2026-06-29T09:45:00"
+    },
+    {
+      "id": "act-003",
+      "type": "task",
+      "title": "Completed: Update Doctors Hospital schedule",
+      "time": "Yesterday",
+      "dateTime": "2026-06-28T16:00:00"
+    },
+    {
+      "id": "act-004",
+      "type": "education",
+      "title": "Uploaded lecture: Fatty Liver Disease",
+      "time": "Yesterday",
+      "dateTime": "2026-06-28T11:30:00"
+    },
+    {
+      "id": "act-005",
+      "type": "communication",
+      "title": "WhatsApp broadcast sent to 892 patients",
+      "time": "Jun 28",
+      "dateTime": "2026-06-28T09:30:00"
+    },
+    {
+      "id": "act-006",
+      "type": "appointment",
+      "title": "Zainab Qureshi — teleconsult completed",
+      "time": "Jun 27",
+      "dateTime": "2026-06-27T15:00:00"
+    }
+  ]
+}

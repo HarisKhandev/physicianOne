@@ -1,0 +1,718 @@
+{
+  "items": [
+    {
+      "id": "mcq-043",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as?",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-044",
+      "question": "First-line for uncomplicated hypertension in Pakistan context?",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-045",
+      "question": "Secondary hypertension workup indicated when?",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-046",
+      "question": "Hypertensive emergency requires BP reduction within?",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-047",
+      "question": "ACE inhibitor contraindicated in?",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-048",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 2)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-049",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 2)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-050",
+      "question": "Secondary hypertension workup indicated when? (Case 2)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-051",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 2)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-052",
+      "question": "ACE inhibitor contraindicated in? (Case 2)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-053",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 3)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-054",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 3)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-055",
+      "question": "Secondary hypertension workup indicated when? (Case 3)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-056",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 3)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-057",
+      "question": "ACE inhibitor contraindicated in? (Case 3)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-058",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 4)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-059",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 4)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-060",
+      "question": "Secondary hypertension workup indicated when? (Case 4)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-061",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 4)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-062",
+      "question": "ACE inhibitor contraindicated in? (Case 4)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-063",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 5)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-064",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 5)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-065",
+      "question": "Secondary hypertension workup indicated when? (Case 5)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-066",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 5)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-067",
+      "question": "ACE inhibitor contraindicated in? (Case 5)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-068",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 6)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-069",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 6)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-070",
+      "question": "Secondary hypertension workup indicated when? (Case 6)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-071",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 6)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-072",
+      "question": "ACE inhibitor contraindicated in? (Case 6)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-073",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 7)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-074",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 7)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-075",
+      "question": "Secondary hypertension workup indicated when? (Case 7)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-076",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 7)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-077",
+      "question": "ACE inhibitor contraindicated in? (Case 7)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-078",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 8)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-079",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 8)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-080",
+      "question": "Secondary hypertension workup indicated when? (Case 8)",
+      "options": [
+        "Age > 40",
+        "Resistant HTN",
+        "Family history",
+        "Mild elevation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-081",
+      "question": "Hypertensive emergency requires BP reduction within? (Case 8)",
+      "options": [
+        "24 hours",
+        "1 hour",
+        "1 week",
+        "1 month"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    },
+    {
+      "id": "mcq-082",
+      "question": "ACE inhibitor contraindicated in? (Case 8)",
+      "options": [
+        "Diabetes",
+        "Pregnancy",
+        "CKD",
+        "Heart failure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "easy",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-083",
+      "question": "Stage 1 hypertension (JNC/AHA) is defined as? (Case 9)",
+      "options": [
+        "< 120/80",
+        "120-129/<80",
+        "130-139 or 80-89",
+        "≥ 140/90"
+      ],
+      "correctIndex": 2,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "medium",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 1,
+      "estimatedTimeSeconds": 60
+    },
+    {
+      "id": "mcq-084",
+      "question": "First-line for uncomplicated hypertension in Pakistan context? (Case 9)",
+      "options": [
+        "Beta-blocker",
+        "Thiazide or CCB",
+        "Alpha-blocker",
+        "Clonidine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Per current clinical guidelines, the correct answer reflects standard Hypertension practice per Dr. Mohsin Masud's teaching modules.",
+      "difficulty": "hard",
+      "topic": "Hypertension",
+      "category": "Hypertension",
+      "marks": 2,
+      "estimatedTimeSeconds": 90
+    }
+  ]
+}

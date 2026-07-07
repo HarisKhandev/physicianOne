@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "crs-001",
+      "title": "Internal Medicine — Foundations",
+      "code": "MED-301",
+      "instructor": "Dr. Mohsin Masud",
+      "progress": 72,
+      "modules": 10,
+      "completedModules": 7,
+      "students": 40,
+      "status": "active",
+      "thumbnail": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=240&fit=crop"
+    },
+    {
+      "id": "crs-002",
+      "title": "Diabetes Mellitus — Clinical Approach",
+      "code": "MED-302",
+      "instructor": "Dr. Mohsin Masud",
+      "progress": 45,
+      "modules": 8,
+      "completedModules": 4,
+      "students": 38,
+      "status": "active",
+      "thumbnail": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=400&h=240&fit=crop"
+    },
+    {
+      "id": "crs-003",
+      "title": "Gastroenterology for Undergraduates",
+      "code": "MED-303",
+      "instructor": "Dr. Mohsin Masud",
+      "progress": 60,
+      "modules": 9,
+      "completedModules": 5,
+      "students": 35,
+      "status": "active",
+      "thumbnail": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=240&fit=crop"
+    },
+    {
+      "id": "crs-004",
+      "title": "Emergency Medicine Essentials",
+      "code": "MED-304",
+      "instructor": "Dr. Mohsin Masud",
+      "progress": 100,
+      "modules": 6,
+      "completedModules": 6,
+      "students": 42,
+      "status": "completed",
+      "thumbnail": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=400&h=240&fit=crop"
+    },
+    {
+      "id": "crs-005",
+      "title": "Cardiology Basics",
+      "code": "MED-305",
+      "instructor": "Dr. Mohsin Masud",
+      "progress": 30,
+      "modules": 7,
+      "completedModules": 2,
+      "students": 40,
+      "status": "active",
+      "thumbnail": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=400&h=240&fit=crop"
+    }
+  ]
+}

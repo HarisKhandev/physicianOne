@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "rx-001",
+      "patientName": "Muhammad Sheikh",
+      "patientId": "pat-001",
+      "date": "2026-06-20",
+      "diagnosis": "Type 2 Diabetes Mellitus — uncontrolled",
+      "medications": "Metformin 500mg BD, Glimepiride 2mg OD, Atorvastatin 20mg OD",
+      "status": "active"
+    },
+    {
+      "id": "rx-002",
+      "patientName": "Ahmed Malik",
+      "patientId": "pat-002",
+      "date": "2026-06-18",
+      "diagnosis": "GERD with dyspepsia",
+      "medications": "Omeprazole 20mg OD, Domperidone 10mg TDS PRN",
+      "status": "active"
+    },
+    {
+      "id": "rx-003",
+      "patientName": "Fatima Khan",
+      "patientId": "pat-003",
+      "date": "2026-06-15",
+      "diagnosis": "Essential Hypertension",
+      "medications": "Amlodipine 5mg OD, Losartan 50mg OD",
+      "status": "completed"
+    }
+  ]
+}

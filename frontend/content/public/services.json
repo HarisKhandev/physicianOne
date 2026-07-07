@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "svc1",
+      "title": "Internal Medicine",
+      "description": "Diagnosis and management of complex acute and chronic medical conditions with evidence-based, compassionate patient care.",
+      "icon": "heart-pulse",
+      "image": { "src": "https://images.unsplash.com/photo-1666214280557-f1b7372ebd5f?w=600&h=400&fit=crop", "alt": "Internal medicine consultation" }
+    },
+    {
+      "id": "svc2",
+      "title": "Gastroenterology",
+      "description": "GERD, peptic ulcer disease, hepatitis, fatty liver, endoscopy, and interventional gastroenterology procedures including biopsies.",
+      "icon": "stethoscope",
+      "image": { "src": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop", "alt": "Gastroenterology care" }
+    },
+    {
+      "id": "svc3",
+      "title": "Intensive Care (ICU) Management",
+      "description": "Emergency care for cardiac arrests, respiratory distress, severe infections, and multi-organ failure with critical-care decision-making.",
+      "icon": "shield-check",
+      "image": { "src": "https://images.unsplash.com/photo-1505751172878-fa1923c5c528?w=600&h=400&fit=crop", "alt": "ICU and critical care" }
+    },
+    {
+      "id": "svc4",
+      "title": "Teaching — Modern Modalities",
+      "description": "Structured lectures, bedside teaching, case-based discussions, OSCE preparation, and curriculum development for MBBS and postgraduate trainees.",
+      "icon": "graduation-cap",
+      "image": { "src": "https://images.unsplash.com/photo-1587351021759-3e566b6adf7c?w=600&h=400&fit=crop", "alt": "Medical teaching" }
+    },
+    {
+      "id": "svc5",
+      "title": "Advanced Diagnostic Acumen",
+      "description": "Comprehensive clinical examinations, ECG and echo interpretation, bronchoscopy assistance, and evidence-based diagnostic reasoning.",
+      "icon": "activity",
+      "image": { "src": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop", "alt": "Advanced diagnostics" }
+    },
+    {
+      "id": "svc6",
+      "title": "Patient Education & Communication",
+      "description": "Clear counselling in Urdu, English, and Punjabi — helping patients and families understand diagnoses, treatment plans, and follow-up care.",
+      "icon": "message-circle",
+      "image": { "src": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&h=400&fit=crop", "alt": "Patient education" }
+    },
+    {
+      "id": "svc7",
+      "title": "Interdisciplinary Collaboration",
+      "description": "Coordinated care with multidisciplinary teams for individualized, evidence-based treatment plans across hospital settings.",
+      "icon": "users",
+      "image": { "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop", "alt": "Team-based care" }
+    },
+    {
+      "id": "svc8",
+      "title": "Clinical Research",
+      "description": "12+ peer-reviewed publications in diabetes, COVID-19, gastroenterology, and hepatology with active pipeline studies.",
+      "icon": "flask-conical",
+      "image": { "src": "https://images.unsplash.com/photo-1532187863486-abf9db5811ce?w=600&h=400&fit=crop", "alt": "Clinical research" }
+    }
+  ]
+}

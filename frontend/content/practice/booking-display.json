@@ -1,0 +1,46 @@
+{
+  "hospitalTimings": [
+    {
+      "hospitalId": "hos-001",
+      "displayTiming": "9:00 AM – 12:30 PM, 4:00 PM – 7:00 PM",
+      "displayDays": "Mon–Sat",
+      "onLeave": false,
+      "leaveMessage": "",
+      "importantNote": "Ramadan OPD: morning 8:00–11:00 AM, evening post-Iftar 8:30–10:30 PM."
+    },
+    {
+      "hospitalId": "hos-002",
+      "displayTiming": "3:00 PM – 5:00 PM",
+      "displayDays": "Mon–Sat",
+      "onLeave": true,
+      "leaveStartDate": "2026-07-01",
+      "leaveEndDate": "2026-07-15",
+      "leaveMessage": "Dr. Masud is on leave at Mid City until 15 July. Please book at Niazi Medical Center.",
+      "importantNote": ""
+    },
+    {
+      "hospitalId": "hos-003",
+      "displayTiming": "8:00 PM – 11:00 PM",
+      "displayDays": "Mon–Sat",
+      "onLeave": false,
+      "leaveMessage": "",
+      "importantNote": "Evening OPD — use main reception desk, Gate 2."
+    },
+    {
+      "hospitalId": "hos-004",
+      "displayTiming": "10:00 AM – 1:00 PM",
+      "displayDays": "Mon, Wed, Fri",
+      "onLeave": false,
+      "leaveMessage": "",
+      "importantNote": ""
+    },
+    {
+      "hospitalId": "hos-005",
+      "displayTiming": "2:00 PM – 5:00 PM",
+      "displayDays": "Tue, Thu, Sat",
+      "onLeave": false,
+      "leaveMessage": "",
+      "importantNote": ""
+    }
+  ]
+}

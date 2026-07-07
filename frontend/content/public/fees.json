@@ -1,0 +1,14 @@
+{
+  "currency": "PKR",
+  "note": "Fees are indicative in Pakistani Rupees (Rs.). Final charges may vary based on hospital policies.",
+  "items": [
+    { "id": "f1", "service": "First Consultation (OPD)", "duration": "30 min", "fee": "Rs. 3,500" },
+    { "id": "f2", "service": "Follow-up Consultation", "duration": "20 min", "fee": "Rs. 2,500" },
+    { "id": "f3", "service": "PhysicianOne Clinic Consultation", "duration": "45 min", "fee": "Rs. 5,000" },
+    { "id": "f4", "service": "Second Opinion Review", "duration": "60 min", "fee": "Rs. 6,000" },
+    { "id": "f5", "service": "Teleconsultation", "duration": "20 min", "fee": "Rs. 2,500" },
+    { "id": "f6", "service": "Diabetes Comprehensive Package", "duration": "90 min", "fee": "Rs. 8,500" },
+    { "id": "f7", "service": "Gastroenterology Consultation", "duration": "30 min", "fee": "Rs. 4,000" },
+    { "id": "f8", "service": "Endoscopy (procedure fee separate)", "duration": "—", "fee": "Rs. 3,500" }
+  ]
+}

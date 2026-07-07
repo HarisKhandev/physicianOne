@@ -1,0 +1,79 @@
+{
+  "overview": {
+    "totalAppointments": 1247,
+    "noShowRate": 4.2,
+    "utilizationRate": 78,
+    "revenuePKR": 4850000,
+    "waitingListCount": 3,
+    "hospitalsActive": 5
+  },
+  "byHospital": [
+    {
+      "hospitalId": "hos-001",
+      "name": "Hameed Latif Hospital",
+      "appointments": 200,
+      "revenuePKR": 700000,
+      "utilization": 70
+    },
+    {
+      "hospitalId": "hos-002",
+      "name": "Mid City Hospital",
+      "appointments": 245,
+      "revenuePKR": 735000,
+      "utilization": 73
+    },
+    {
+      "hospitalId": "hos-003",
+      "name": "Niazi Medical Center",
+      "appointments": 290,
+      "revenuePKR": 812000,
+      "utilization": 76
+    },
+    {
+      "hospitalId": "hos-004",
+      "name": "Doctors Hospital Lahore",
+      "appointments": 335,
+      "revenuePKR": 1340000,
+      "utilization": 79
+    },
+    {
+      "hospitalId": "hos-005",
+      "name": "Farooq Hospital",
+      "appointments": 380,
+      "revenuePKR": 950000,
+      "utilization": 82
+    }
+  ],
+  "monthlyTrend": [
+    {
+      "month": "Jan",
+      "appointments": 180,
+      "revenuePKR": 540000
+    },
+    {
+      "month": "Feb",
+      "appointments": 195,
+      "revenuePKR": 585000
+    },
+    {
+      "month": "Mar",
+      "appointments": 210,
+      "revenuePKR": 630000
+    },
+    {
+      "month": "Apr",
+      "appointments": 225,
+      "revenuePKR": 675000
+    },
+    {
+      "month": "May",
+      "appointments": 240,
+      "revenuePKR": 720000
+    },
+    {
+      "month": "Jun",
+      "appointments": 197,
+      "revenuePKR": 591000
+    }
+  ]
+}

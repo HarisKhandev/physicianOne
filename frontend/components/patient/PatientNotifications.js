@@ -1,0 +1,1 @@
+export { PatientNotifications } from './PatientViews';

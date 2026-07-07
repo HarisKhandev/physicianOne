@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "id": "notif-001",
+      "title": "Appointment reminder",
+      "message": "Ahmed Raza checked in for 10:30 AM slot at Mid City Hospital",
+      "type": "appointment",
+      "read": false,
+      "time": "10:15 AM",
+      "date": "2026-06-29",
+      "portal": "doctor"
+    },
+    {
+      "id": "notif-002",
+      "title": "Task due today",
+      "message": "Review HbA1c results for Ahmed Raza",
+      "type": "task",
+      "read": false,
+      "time": "9:00 AM",
+      "date": "2026-06-29",
+      "portal": "doctor"
+    },
+    {
+      "id": "notif-003",
+      "title": "Assignment submitted",
+      "message": "18 students submitted Diabetes Case Study assignment",
+      "type": "education",
+      "read": true,
+      "time": "Yesterday",
+      "date": "2026-06-28",
+      "portal": "doctor"
+    },
+    {
+      "id": "notif-004",
+      "title": "Broadcast delivered",
+      "message": "Ramadan diabetes advisory sent to 892 patients via WhatsApp",
+      "type": "communication",
+      "read": true,
+      "time": "Yesterday",
+      "date": "2026-06-28",
+      "portal": "doctor"
+    },
+    {
+      "id": "notif-005",
+      "title": "Appointment confirmed",
+      "message": "Your appointment with Dr. Mohsin Masud on July 5 is confirmed",
+      "type": "appointment",
+      "read": false,
+      "time": "2:30 PM",
+      "date": "2026-06-28",
+      "portal": "patient"
+    },
+    {
+      "id": "notif-006",
+      "title": "Follow-up reminder",
+      "message": "HbA1c review due in 7 days",
+      "type": "reminder",
+      "read": true,
+      "time": "9:00 AM",
+      "date": "2026-06-27",
+      "portal": "patient"
+    },
+    {
+      "id": "notif-007",
+      "title": "Lecture uploaded",
+      "message": "New lecture: Fatty Liver Disease — now available",
+      "type": "education",
+      "read": false,
+      "time": "11:00 AM",
+      "date": "2026-06-29",
+      "portal": "student"
+    },
+    {
+      "id": "notif-008",
+      "title": "Assignment due soon",
+      "message": "Hypertension Protocol Review due July 3",
+      "type": "assignment",
+      "read": false,
+      "time": "8:00 AM",
+      "date": "2026-06-29",
+      "portal": "student"
+    },
+    {
+      "id": "notif-009",
+      "title": "Clinic timing changed",
+      "message": "Saturday PhysicianOne Clinic opens 11 AM – 4 PM this week",
+      "type": "schedule",
+      "read": true,
+      "time": "Yesterday",
+      "date": "2026-06-28",
+      "portal": "patient"
+    },
+    {
+      "id": "notif-010",
+      "title": "Hospital schedule updated",
+      "message": "Dr. Masud OPD at Shaukat Khanum moved to Wednesday 2–5 PM",
+      "type": "schedule",
+      "read": true,
+      "time": "Jun 25",
+      "date": "2026-06-25",
+      "portal": "doctor"
+    }
+  ]
+}

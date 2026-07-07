@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "v1",
+      "title": "Understanding Diabetes — Patient Guide",
+      "duration": "12:30",
+      "views": "8.2K",
+      "thumbnail": { "src": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=640&h=360&fit=crop", "alt": "Diabetes patient education video" },
+      "url": "https://www.youtube.com/watch?v=placeholder-diabetes"
+    },
+    {
+      "id": "v2",
+      "title": "GERD: Causes, Symptoms & Treatment",
+      "duration": "9:45",
+      "views": "5.6K",
+      "thumbnail": { "src": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=640&h=360&fit=crop", "alt": "GERD education video" },
+      "url": "https://www.youtube.com/watch?v=placeholder-gerd"
+    },
+    {
+      "id": "v3",
+      "title": "Fatty Liver — What You Need to Know",
+      "duration": "11:15",
+      "views": "4.1K",
+      "thumbnail": { "src": "https://images.unsplash.com/photo-1505751172878-fa1923c5c528?w=640&h=360&fit=crop", "alt": "Fatty liver education video" },
+      "url": "https://www.youtube.com/watch?v=placeholder-nafld"
+    }
+  ]
+}

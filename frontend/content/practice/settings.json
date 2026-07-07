@@ -1,0 +1,18 @@
+{
+  "timezone": "Asia/Karachi",
+  "currency": "PKR",
+  "defaultSlotDuration": 20,
+  "defaultBuffer": 5,
+  "bookingLeadTimeHours": 2,
+  "cancellationPolicyHours": 24,
+  "reschedulePolicyHours": 12,
+  "followUpIntervals": [
+    7,
+    15,
+    30,
+    60,
+    90
+  ],
+  "brandName": "PhysicianOne",
+  "doctorName": "Dr. Mohsin Masud"
+}

@@ -1,0 +1,198 @@
+{
+  "doctorId": "doc-001",
+  "timezone": "Asia/Karachi",
+  "days": [
+    {
+      "dayOfWeek": "monday",
+      "label": "Monday",
+      "isWorking": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": true
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002"
+      ]
+    },
+    {
+      "dayOfWeek": "tuesday",
+      "label": "Tuesday",
+      "isWorking": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": true
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-003"
+      ]
+    },
+    {
+      "dayOfWeek": "wednesday",
+      "label": "Wednesday",
+      "isWorking": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": true
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-003",
+        "hos-004"
+      ]
+    },
+    {
+      "dayOfWeek": "thursday",
+      "label": "Thursday",
+      "isWorking": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": true
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002"
+      ]
+    },
+    {
+      "dayOfWeek": "friday",
+      "label": "Friday",
+      "isWorking": true,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": false
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-003"
+      ]
+    },
+    {
+      "dayOfWeek": "saturday",
+      "label": "Saturday",
+      "isWorking": false,
+      "morningSession": {
+        "start": "09:00",
+        "end": "12:30",
+        "enabled": true
+      },
+      "eveningSession": {
+        "start": "16:00",
+        "end": "19:00",
+        "enabled": true
+      },
+      "prayerBreak": {
+        "start": "12:30",
+        "end": "13:00"
+      },
+      "lunchBreak": {
+        "start": "13:00",
+        "end": "14:00"
+      },
+      "slotDuration": 20,
+      "bufferMinutes": 5,
+      "maxPatients": 20,
+      "emergencySlots": 2,
+      "hospitalIds": [
+        "hos-001",
+        "hos-002",
+        "hos-003",
+        "hos-004"
+      ]
+    }
+  ]
+}
