@@ -33,7 +33,7 @@ export default function ForgotPasswordClient() {
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
           <FormField name="email" control={form.control} render={({ field }) => (
-            <FormItem><FormLabel>Email</FormLabel><FormControl><Input type="email" autoComplete="email" {...field} /></FormControl><FormMessage /></FormItem>
+            <FormItem><FormLabel> Email</FormLabel><FormControl><Input type="email" autoComplete="email" {...field} /></FormControl><FormMessage /></FormItem>
           )} />
           <Button type="submit" className="w-full" isLoading={isLoading}>Send reset link</Button>
         </form>
